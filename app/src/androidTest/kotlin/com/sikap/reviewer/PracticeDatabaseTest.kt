@@ -26,6 +26,12 @@ class PracticeDatabaseTest {
             assertEquals(1, history.record(attempt))
             assertEquals(1, history.record(attempt.copy(option = 0)))
             assertEquals(PracticeSummary(1, 1), history.summary.first())
+            assertEquals(1, history.latestAnswers.first().single().selected)
+            history.record(attempt.copy(runId = "second", option = 0))
+            assertEquals(false, history.latestAnswers.first().single().correct)
+            history.record(attempt.copy(runId = "third"))
+            assertEquals(true, history.latestAnswers.first().single().correct)
+            assertEquals(PracticeSummary(3, 2), history.summary.first())
         } finally {
             database.close()
         }

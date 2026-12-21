@@ -5,7 +5,7 @@
 | 1. Foundation | Android project, pinned Gradle catalog, Hilt, Compose navigation, English and Filipino resources, persistent system/light/dark themes, and CI workflow | Physical device and TalkBack verification |
 | 2. Auth and onboarding | Guest onboarding, email-code sign-up and recovery, sign-in/sign-out, Keystore session storage, and owner-scoped study profile sync | Hosted Auth and email delivery verification with two disposable test accounts |
 | 3. Curriculum and bank | Versioned catalog with 20 initial study profiles, PRC references, draft and published question schema, private answer-key storage | Full Table of Specifications dataset, editorial review, verified content and in-app catalog |
-| 4. Practice and mocks | Offline 12-question sample practice, two questions per guide topic, rationales, local attempt history and idempotent Room writes | Server-scored practice and timed mocks, bookmarks and mistake review in Android |
+| 4. Practice and mocks | Offline subject and lesson practice, quick samples, explanations, repeated sets, latest answers and mistake retries using local Room history | Server-scored practice, timed mocks, bookmarks and account sync |
 | 5. Adaptive and analytics | Sample flashcards with due dates, local practice progress, study goal and target-date countdown | Verified mastery, diagnostic selection, readiness and full study planner |
 | 6. AI | Authenticated tutor gateway with bounded inputs, supported languages and quota reservation | NVIDIA API setup, live calls, Android chat, quiz generation and moderation |
 | 7. PDF and RAG | Android PDF picker with external viewer handoff, document ownership and keyword search with page references | Private PDF ingestion and storage, in-app viewer, extraction, consent, AI citations and semantic retrieval |
@@ -19,6 +19,14 @@ The sample bank now supplies 12 bilingual flashcards and questions. Both mixed a
 Sample bank v2 debug APK SHA-256 is `7c6161dc3a41a2134caaeb3a749a5c2ee039c647adcb7b7f72648085dd02b4a2`. Both APKs built, 12 unit tests and five simulated gateway tests passed. Direct API 37 instrumentation passed six tests with the hosted account test skipped. All four Compose tests passed again with the Filipino app locale. Lint reported zero errors and 14 warnings, including two new fraction typography suggestions. No hosted or cross-account database checks ran for this local change.
 
 ## Migration and rollback notes
+
+### Subject lessons and repeat review
+
+Study groups the existing 500 questions into 15 subjects and 25 bilingual mini-lessons. Learners can practice one lesson, repeat a finished set or answer all lessons in a subject. All sets are unverified. The separate LEPT guide still has six short topics.
+
+The review query reads the latest insertion for each versioned question key on this device. Correcting a mistake removes it from the retry list. Progress retains all submitted attempts. Quick samples appear in the overall review. Subject review includes only drills from that subject. Room schema 1 and the backend are unchanged. Rollback can restore the previous Study UI without deleting any attempts.
+
+The subject review debug APK SHA-256 is `d0c1baa906fb7823224bca85ee66b0d3dae812026880e70a77514d8730e45708`. Both debug APKs built. Sixteen Android unit tests, nine API 37 emulator tests and five simulated gateway tests passed. The hosted account test skipped. The six Compose tests also passed with the Filipino locale. Lint reported zero errors and 20 warnings. Physical device, TalkBack and hosted cross-account checks remain pending.
 
 ### Phase 3 practice bank v1
 

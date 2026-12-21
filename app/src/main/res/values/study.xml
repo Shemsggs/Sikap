@@ -1,0 +1,61 @@
+<resources>
+    <string name="study_by_subject">Lessons by subject</string>
+    <string name="study_browse">Choose a subject to read offline lessons and practice at your own pace.</string>
+    <string name="study_count">%1$d questions</string>
+    <string name="study_whole">Practice the whole subject (%1$d)</string>
+    <string name="study_lesson">Practice this lesson (%1$d)</string>
+    <string name="study_review">Review my answers</string>
+    <string name="study_again">Repeat this set</string>
+    <string name="study_review_note">Your latest answer to each question on this device. Reading them again won’t change your score.</string>
+    <string name="study_empty">Answer a practice question first. You can come back here anytime to read the explanation.</string>
+    <string name="study_clean">No mistakes left in your latest answers.</string>
+    <string name="study_all">All answers (%1$d)</string>
+    <string name="study_wrong">Mistakes (%1$d)</string>
+    <string name="study_retry">Practice mistakes (%1$d)</string>
+    <string name="study_yours">Your answer — %1$s</string>
+    <string name="study_prev">Previous</string>
+    <string name="study_next">Next</string>
+    <string name="study_first">Read again</string>
+    <string name="study_source_note">These AI-written lessons await educator review. Source links need internet access.</string>
+    <string name="study_quick">Quick practice</string>
+    <string name="subject_english">English</string>
+    <string name="subject_filipino">Filipino</string>
+    <string name="subject_history">Philippine history</string>
+    <string name="subject_rizal">Life and works of Rizal</string>
+    <string name="subject_world">The contemporary world</string>
+    <string name="subject_arts">Art appreciation</string>
+    <string name="subject_science">Science and technology</string>
+    <string name="subject_math">Mathematics</string>
+    <string name="subject_ethics">Ethics</string>
+    <string name="subject_self">Understanding the self</string>
+    <string name="subject_teaching">Teaching profession</string>
+    <string name="subject_curriculum">Curriculum and teaching methods</string>
+    <string name="subject_learning">Learner development</string>
+    <string name="subject_assessment">Assessment of learning</string>
+    <string name="subject_internship">Field study and internship</string>
+    <string name="lesson_clauses">Find each subject and verb, then ask which clauses can stand alone. “Rina danced and sang” has one independent clause. “Rina danced while Ben sang” adds a dependent clause, making it complex.</string>
+    <string name="lesson_english">Ask what the reader should do next. “The gate closes at six” informs. “Close the gate at six” instructs. A reason to support a cause signals persuasion. A sequence of events tells a story.</string>
+    <string name="lesson_purpose">Nasa layunin ang susi sa uri ng teksto. Ang kuwento tungkol sa pagluluto ay naratibo, ang listahan ng hakbang ay prosidyural, ang paliwanag sa sustansiya ay impormatibo at ang panawagang kumain ng gulay ay persuweysib.</string>
+    <string name="lesson_grammar">“Mabilis ang tren. Umalis ito.” Tren names the object, mabilis describes it, umalis expresses an action and ito replaces tren. Classify the word by its role in the sentence.</string>
+    <string name="lesson_evidence">Separate what you see from what you infer. A torn corner is visible. Deliberate removal is a hypothesis. Ask who kept the letter and compare it with another copy to test that idea.</string>
+    <string name="lesson_rizal">Place four events on a timeline. Rizal was born in 1861. Noli Me Tangere appeared in 1887 and El Filibusterismo in 1891. Both exposed colonial oppression. His execution in 1896 helped inspire a stronger sense of nationhood.</string>
+    <string name="lesson_needs">Match a project to its direct objective. A feeding program at school targets hunger (SDG 2), while tutoring targets education (4). Safe drinking water belongs to goal 6 and clean electricity to goal 7.</string>
+    <string name="lesson_planet">Look for the problem being addressed. Reducing packaging concerns consumption (12). Preparing for a warmer climate concerns climate action (13). Protecting a reef concerns life below water (14), while restoring a forest concerns life on land (15).</string>
+    <string name="lesson_art">Follow a pencil stroke to see a line. Close it into a triangle to create a shape. Fill it with blue to add color. Shade it to suggest rough stone and you introduce visual texture.</string>
+    <string name="lesson_speed">Average speed uses the entire trip. A cyclist travels 36 km in two hours and rests for one more hour. For that three-hour period, divide 36 by 3 to get 12 km/h.</string>
+    <string name="lesson_density">Density tells how much mass fits in each unit of volume. A 45 g block occupying 15 cm³ has a density of 45 ÷ 15 = 3 g/cm³. Doubling both mass and volume leaves density unchanged.</string>
+    <string name="lesson_discount">Find the amount saved first. A 15 percent discount on ₱600 saves ₱90 because 600 × 15 ÷ 100 = 90. The buyer pays ₱600 − ₱90 = ₱510.</string>
+    <string name="lesson_unitcost">Divide total cost by quantity to find the cost of one item. If four pens cost ₱60, each costs ₱15. At that rate, seven pens cost 7 × ₱15 = ₱105.</string>
+    <string name="lesson_area">A triangle occupies half of a parallelogram with the same base and perpendicular height. With a base of 12 m and height of 5 m, the area is 12 × 5 ÷ 2 = 30 m². Use the perpendicular height, even when a side slopes.</string>
+    <string name="lesson_fence">A rectangle has two lengths and two widths. A 9 m by 4 m lot has a perimeter of 2 × (9 + 4) = 26 m. A 2 m gate leaves 24 m to fence.</string>
+    <string name="lesson_equation">Undo operations on both sides. In 3x + 7 = 28, subtract 7 to get 3x = 21. Divide by 3 to get x = 7. Check by substituting 7 into the original equation.</string>
+    <string name="lesson_ethics">The reason behind a choice reveals its ethical basis. Returning a lost wallet may follow a duty to respect property, a desire to prevent harm, a habit of honesty or concern for a person who depends on you.</string>
+    <string name="lesson_memory">Remembering a birthday party is episodic. Knowing what a birthday means is semantic. Cutting a cake by practiced movements uses procedural memory. Holding a new gate code for a few seconds uses short-term memory.</string>
+    <string name="lesson_profession">Identify the focus of the teacher’s action. Explaining ideas concerns PPST Domain 1. Organizing the room concerns Domain 2. Reporting progress concerns Domain 5. Setting a personal growth goal concerns Domain 7.</string>
+    <string name="lesson_planning">A lesson objective states what learners should demonstrate. In a map lesson, the atlas is a resource, paired comparison is a procedure and notes about what worked after class are reflection.</string>
+    <string name="lesson_learning">Ask two questions. Was something added or removed? Did the behavior increase or decrease? Adding praise that increases participation is positive reinforcement. Removing a privilege that reduces a behavior is negative punishment.</string>
+    <string name="lesson_mean">Add every score, including repeated values, then divide by the number of scores. For 6, 8, 8 and 10, the mean is 32 ÷ 4 = 8.</string>
+    <string name="lesson_median">Sort the scores first. For 9, 2, 7, 4, 8 the ordered list is 2, 4, 7, 8, 9. The middle value is 7. With an even count, average the two middle values.</string>
+    <string name="lesson_target">A mean of 85 across four equally weighted tests requires 340 points. If the first three total 250, the fourth must contribute 340 − 250 = 90.</string>
+    <string name="lesson_field">Write down what happened before interpreting it. “Two learners spoke” is an observation. “They may need more wait time” is a hypothesis. Ask your mentor to comment and plan one change for the next lesson.</string>
+</resources>

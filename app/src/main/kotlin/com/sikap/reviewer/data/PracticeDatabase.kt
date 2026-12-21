@@ -11,6 +11,8 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.Transaction
 import com.sikap.reviewer.domain.PracticeSummary
+import com.sikap.reviewer.domain.ReviewAnswer
+import com.sikap.reviewer.domain.SampleItem
 import com.sikap.reviewer.domain.SampleAttempt
 import com.sikap.reviewer.domain.SamplePracticeHistory
 import dagger.Binds
@@ -22,6 +24,7 @@ import dagger.hilt.components.SingletonComponent
 import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
 
 @Entity(tableName = "sample_attempts", primaryKeys = ["runId", "itemKey"])
 data class SampleAttemptRow(
@@ -48,6 +51,14 @@ interface SampleAttemptDao {
 
     @Query("SELECT COUNT(*) AS answered, COALESCE(SUM(correct), 0) AS correct FROM sample_attempts")
     fun summary(): Flow<PracticeSummary>
+
+    // Insertion order also distinguishes submissions with the same device timestamp.
+    @Query("""
+        SELECT * FROM sample_attempts
+        WHERE rowid IN (SELECT MAX(rowid) FROM sample_attempts GROUP BY itemKey)
+        ORDER BY rowid DESC
+    """)
+    fun latestAnswers(): Flow<List<SampleAttemptRow>>
 }
 
 @Database(entities = [SampleAttemptRow::class], version = 1, exportSchema = true)
@@ -60,6 +71,12 @@ class RoomSamplePracticeHistory @Inject constructor(
 ) : SamplePracticeHistory {
     private val attempts = database.sampleAttempts()
     override val summary = attempts.summary()
+    override val latestAnswers = attempts.latestAnswers().map { rows ->
+        rows.mapNotNull { row ->
+            val item = SampleItem.find(row.itemKey) ?: return@mapNotNull null
+            if (row.chosenOption in 0..3) ReviewAnswer(item, row.chosenOption) else null
+        }
+    }
 
     override suspend fun record(attempt: SampleAttempt): Int =
         attempts.record(

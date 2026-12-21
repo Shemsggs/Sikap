@@ -54,6 +54,9 @@ fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: ()
         item == null -> {
             val correct = state.correct
             Text(stringResource(R.string.practice_result, correct, state.submitted.size))
+            Button(onClick = viewModel::repeatSet, modifier = Modifier.heightIn(min = 48.dp)) {
+                Text(stringResource(R.string.study_again))
+            }
             Button(onClick = viewModel::close, modifier = Modifier.heightIn(min = 48.dp)) {
                 Text(stringResource(R.string.done))
             }

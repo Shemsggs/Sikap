@@ -3,8 +3,32 @@ package com.sikap.reviewer.domain
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import com.sikap.reviewer.ui.AnswerReviewState
 
 class DrillTest {
+    @Test
+    fun subjectReviewKeepsOnlyItsOwnDrills() {
+        val math = ReviewAnswer(DrillSet.Fence.questions().first(), 0)
+        val art = ReviewAnswer(DrillSet.Art.questions().first(), 1)
+        val quick = ReviewAnswer(SampleItem.Fraction, 0)
+        val review = AnswerReviewState(listOf(math, art, quick))
+        assertEquals(listOf(math), review.forSubject(StudySubject.Math))
+        assertEquals(listOf(math, art, quick), review.forSubject(null))
+        assertEquals(emptyList<ReviewAnswer>(), review.forSubject(StudySubject.English))
+    }
+
+    @Test
+    fun subjectLessonsCoverEachDrillExactlyOnce() {
+        assertEquals(10, StudySubject.entries.count { !it.elementaryProfEd })
+        assertEquals(5, StudySubject.entries.count { it.elementaryProfEd })
+        val questions = StudySubject.entries.flatMap { subject ->
+            assertTrue(subject.lessons.isNotEmpty())
+            subject.questions().also { assertEquals(subject.questionCount, it.size) }
+        }
+        assertEquals(500, questions.size)
+        assertEquals(DrillSet.entries.flatMap { it.questions() }.toSet(), questions.toSet())
+    }
+
     @Test
     fun allSetsRestoreWithStableAnswers() {
         val bank = DrillSet.entries.flatMap { set ->

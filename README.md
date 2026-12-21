@@ -19,7 +19,11 @@ On Linux or macOS, use `bash ./gradlew` with the same tasks. With an emulator or
 
 Guest mode supports study-profile setup, offline sample practice, flashcards, local progress, theme settings, and opening PDFs in an installed viewer. Sample questions are excluded from verified mastery. The NVIDIA API setup is deferred.
 
-In Study, choose Practice bank for 25 offline sets of 20 questions, start the original 12-question set or open the LEPT review guide for two questions per lesson. English and Filipino prompts and explanations work offline. Language exercises retain the language being studied. Source links need internet access. All drills await educator review. See [coverage and review instructions](docs/DRILL_BANK.md).
+In Study, open **Lessons by subject** for 10 General Education and five Elementary Professional Education subjects. Read the 25 short lessons offline, try 20 questions per lesson or practice the whole subject. You can repeat any finished set. The original 12-question practice, flashcards and six-topic LEPT guide remain available.
+
+Open **Review my answers** from Study for all saved answers or from a subject for its drills. Each question shows your latest choice on this device. Reading explanations again leaves progress unchanged. Practicing mistakes records new attempts and removes corrected questions from the mistakes list. The original attempts still count in local history.
+
+English and Filipino prompts and explanations work offline. Language exercises retain the language being studied. Source links need internet access. All drills await educator review. See [coverage and review instructions](docs/DRILL_BANK.md).
 
 ## Enable accounts with hosted Supabase
 

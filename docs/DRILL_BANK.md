@@ -1,6 +1,8 @@
 # Offline practice bank v1
 
-Study → Practice bank offers 25 sets of 20. The original 12 samples remain separate. General Education has 18 sets across ten areas. Elementary Professional Education has seven across five areas. Set sizes and difficulty labels are editorial estimates. This selection does not reproduce exam allocations or represent complete coverage of the outcomes. Secondary Professional Education and specializations remain open.
+Study → Lessons by subject offers 25 short lessons with 20 questions each. The original 12 samples remain separate. General Education has 18 sets across ten areas. Elementary Professional Education has seven across five areas. Set sizes and difficulty labels are editorial estimates. This selection does not reproduce exam allocations or represent complete coverage of the outcomes. Secondary Professional Education and specializations remain open.
+
+Each lesson uses the background reading listed for its set below. Include the English and Filipino lesson text in educator review alongside the item CSV. Review my answers reads the latest locally recorded choice per item. Its subject filter uses the same lesson membership as whole-subject practice. Reading an answer does not write to Room. A repeated set has a new run ID.
 
 ## Draft mapping
 

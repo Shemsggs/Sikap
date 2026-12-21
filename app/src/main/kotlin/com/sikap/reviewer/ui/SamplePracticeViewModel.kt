@@ -7,7 +7,10 @@ import androidx.lifecycle.viewModelScope
 import com.sikap.reviewer.domain.PracticeSummary
 import com.sikap.reviewer.domain.PracticeTopic
 import com.sikap.reviewer.domain.DrillSet
+import com.sikap.reviewer.domain.Drill
 import com.sikap.reviewer.domain.PracticeQuestion
+import com.sikap.reviewer.domain.ReviewAnswer
+import com.sikap.reviewer.domain.StudySubject
 import com.sikap.reviewer.domain.SampleAttempt
 import com.sikap.reviewer.domain.SampleItem
 import com.sikap.reviewer.domain.SamplePracticeHistory
@@ -17,6 +20,7 @@ import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 
 data class SamplePracticeState(
@@ -37,6 +41,17 @@ data class PracticeProgressState(
     val summary: PracticeSummary? = null,
     val failed: Boolean = false,
 )
+
+data class AnswerReviewState(
+    val answers: List<ReviewAnswer>? = null,
+    val failed: Boolean = false,
+) {
+    fun forSubject(subject: StudySubject?): List<ReviewAnswer>? =
+        if (subject == null) answers else answers?.filter { answer ->
+            val item = answer.question
+            item is Drill && item.set in subject.lessons
+        }
+}
 
 @HiltViewModel
 class SamplePracticeViewModel @Inject constructor(
@@ -61,6 +76,21 @@ class SamplePracticeViewModel @Inject constructor(
     val state = mutableState.asStateFlow()
     private val mutableProgress = MutableStateFlow(PracticeProgressState())
     val progress = mutableProgress.asStateFlow()
+    private val mutableReview = MutableStateFlow(AnswerReviewState())
+    val review = mutableReview.asStateFlow()
+    private var reviewJob: Job? = null
+
+    fun loadReview() {
+        if (reviewJob?.isActive == true) return
+        mutableReview.value = AnswerReviewState()
+        reviewJob = viewModelScope.launch {
+            try {
+                history.latestAnswers.collect { mutableReview.value = AnswerReviewState(answers = it) }
+            } catch (_: SQLException) {
+                mutableReview.value = AnswerReviewState(failed = true)
+            }
+        }
+    }
 
     init {
         loadProgress()
@@ -84,8 +114,20 @@ class SamplePracticeViewModel @Inject constructor(
 
     fun startDrill(set: DrillSet) = begin(set.questions())
 
+    fun startSubject(subject: StudySubject) = begin(subject.questions())
+
+    fun retryMistakes(subject: StudySubject?) =
+        begin(review.value.forSubject(subject).orEmpty().filterNot { it.correct }.map { it.question })
+
+    fun repeatSet() {
+        val current = state.value
+        if (current.runId != null && current.item == null && !current.saving) {
+            updateSession(SamplePracticeState(runId = UUID.randomUUID().toString(), items = current.items))
+        }
+    }
+
     private fun begin(items: List<PracticeQuestion>) {
-        if (state.value.runId != null) return
+        if (state.value.runId != null || items.isEmpty()) return
         updateSession(SamplePracticeState(runId = UUID.randomUUID().toString(), items = items))
     }
 

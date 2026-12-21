@@ -42,6 +42,7 @@ enum class DrillSet(val id: String, val level: Level) {
     fun questions(): List<Drill> = presentation.map { Drill(this, it) }
 
     companion object {
+        val size get() = presentation.size
         // Keep v1 cases interleaved so adjacent questions do not share a category.
         private val presentation = listOf(0, 12, 6, 18, 3, 15, 9, 11, 17, 5, 13, 2, 7, 19, 4, 10, 1, 14, 16, 8)
         private val byKey by lazy { entries.flatMap { it.questions() }.associateBy { it.key } }

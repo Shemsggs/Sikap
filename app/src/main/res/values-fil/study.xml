@@ -1,0 +1,61 @@
+<resources>
+    <string name="study_by_subject">Mga aralin bawat asignatura</string>
+    <string name="study_browse">Pumili ng asignatura para magbasa at magsanay offline sa sarili mong oras.</string>
+    <string name="study_count">%1$d tanong</string>
+    <string name="study_whole">Sagutan ang buong asignatura (%1$d)</string>
+    <string name="study_lesson">Sagutan ang araling ito (%1$d)</string>
+    <string name="study_review">Balikan ang mga sagot</string>
+    <string name="study_again">Ulitin ang set</string>
+    <string name="study_review_note">Pinakahuling sagot mo sa bawat tanong sa device na ito. Hindi magbabago ang marka mo sa muling pagbabasa.</string>
+    <string name="study_empty">Sumagot muna ng tanong. Maaari mong balikan dito ang paliwanag anumang oras.</string>
+    <string name="study_clean">Wala nang mali sa mga pinakahuli mong sagot.</string>
+    <string name="study_all">Lahat ng sagot (%1$d)</string>
+    <string name="study_wrong">Mga mali (%1$d)</string>
+    <string name="study_retry">Ulitin ang mga mali (%1$d)</string>
+    <string name="study_yours">Sagot mo — %1$s</string>
+    <string name="study_prev">Nakaraan</string>
+    <string name="study_next">Susunod</string>
+    <string name="study_first">Basahin muli</string>
+    <string name="study_source_note">Kailangan pa ng pagsusuri ng guro ang mga araling gawa ng AI. Kailangan ng internet para sa mga link.</string>
+    <string name="study_quick">Mabilisang pagsasanay</string>
+    <string name="subject_english">Ingles</string>
+    <string name="subject_filipino">Filipino</string>
+    <string name="subject_history">Kasaysayan ng Pilipinas</string>
+    <string name="subject_rizal">Buhay at mga akda ni Rizal</string>
+    <string name="subject_world">Ang daigdig ngayon</string>
+    <string name="subject_arts">Pagpapahalaga sa sining</string>
+    <string name="subject_science">Agham at teknolohiya</string>
+    <string name="subject_math">Matematika</string>
+    <string name="subject_ethics">Etika</string>
+    <string name="subject_self">Pag-unawa sa sarili</string>
+    <string name="subject_teaching">Propesyon ng pagtuturo</string>
+    <string name="subject_curriculum">Kurikulum at pamamaraan ng pagtuturo</string>
+    <string name="subject_learning">Pag-unlad ng mag-aaral</string>
+    <string name="subject_assessment">Pagtataya ng pagkatuto</string>
+    <string name="subject_internship">Field study at internship</string>
+    <string name="lesson_clauses">Hanapin ang simuno at pandiwa at tingnan kung aling sugnay ang makapag-iisa. Sa “Rina danced and sang,” isa lang ang sugnay. Sa “Rina danced while Ben sang,” may dagdag na sugnay na di-makapag-iisa kaya complex ito.</string>
+    <string name="lesson_english">Isipin ang layunin ng nagsasalita. Ang “The gate closes at six” ay naglalahad ng impormasyon. Ang “Close the gate at six” ay nag-uutos. Ang panghihikayat ay may ipinaglalabang ideya. Ang pagsasalaysay ay may daloy ng pangyayari.</string>
+    <string name="lesson_purpose">Nasa layunin ang susi sa uri ng teksto. Ang kuwento tungkol sa pagluluto ay naratibo, ang listahan ng hakbang ay prosidyural, ang paliwanag sa sustansiya ay impormatibo at ang panawagang kumain ng gulay ay persuweysib.</string>
+    <string name="lesson_grammar">“Mabilis ang tren. Umalis ito.” Pangngalan ang tren, pang-uri ang mabilis, pandiwa ang umalis at panghalip ang ito dahil pumapalit sa tren. Tingnan ang gamit ng salita sa pangungusap.</string>
+    <string name="lesson_evidence">Ihiwalay ang nakita sa hinuha. Nakikita ang punit sa sulok. Hinuha pa lamang na sinadya iyon. Alamin kung sino ang nag-ingat ng liham at ihambing ito sa ibang kopya upang masuri ang hinuha.</string>
+    <string name="lesson_rizal">Ihanay ang apat na pangyayari. Isinilang si Rizal noong 1861. Lumabas ang Noli Me Tangere noong 1887 at El Filibusterismo noong 1891. Inilantad ng mga nobela ang kolonyal na pang-aapi. Nagpalakas ng diwang makabayan ang pagbitay sa kanya noong 1896.</string>
+    <string name="lesson_needs">Itugma ang proyekto sa tuwirang layunin nito. Ang pagpapakain sa paaralan ay para sa gutom (SDG 2) at ang pagtuturo ay para sa edukasyon (4). Ang malinis na tubig ay saklaw ng layunin 6 at ang malinis na enerhiya ng 7.</string>
+    <string name="lesson_planet">Tukuyin ang suliranin. Ang pagbawas ng balot ay tungkol sa pagkonsumo (12). Ang paghahanda sa pag-init ay pagkilos para sa klima (13). Ang bahura ay saklaw ng buhay sa dagat (14), at ang gubat ng buhay sa lupa (15).</string>
+    <string name="lesson_art">Sundan ang guhit ng lapis upang makita ang linya. Isara ito bilang tatsulok upang makabuo ng hugis. Lagyan ng asul para sa kulay. Gawing mukhang magaspang na bato sa pamamagitan ng pagtatabing upang ipakita ang tekstura.</string>
+    <string name="lesson_speed">Isama ang buong oras ng biyahe. Nagbisikleta nang 36 km sa dalawang oras at nagpahinga ng isang oras. Sa kabuuang tatlong oras, hatiin ang 36 sa 3 upang makuha ang 12 km/h.</string>
+    <string name="lesson_density">Ang densidad ay masa sa bawat yunit ng bolyum. Ang bloke na 45 g at 15 cm³ ay may densidad na 45 ÷ 15 = 3 g/cm³. Kapag parehong dinoble ang masa at bolyum, pareho pa rin ang densidad.</string>
+    <string name="lesson_discount">Kuwentahin muna ang matitipid. Sa 15 porsiyentong diskuwento sa ₱600, ang bawas ay 600 × 15 ÷ 100 = ₱90. Ang babayaran ay ₱600 − ₱90 = ₱510.</string>
+    <string name="lesson_unitcost">Hatiin ang kabuuang halaga sa dami ng bagay. Kung ₱60 ang apat na bolpen, ₱15 ang isa. Sa parehong presyo, 7 × ₱15 = ₱105 ang pitong bolpen.</string>
+    <string name="lesson_area">Ang tatsulok ay kalahati ng paralelogramong kapareho ng base at perpendikular na taas. Kung 12 m ang base at 5 m ang taas, ang lawak ay 12 × 5 ÷ 2 = 30 m². Gamitin ang taas na patayo sa base kahit pahilis ang gilid.</string>
+    <string name="lesson_fence">May dalawang haba at dalawang lapad ang parihaba. Sa loteng 9 m por 4 m, ang palibot ay 2 × (9 + 4) = 26 m. Kung 2 m ang tarangkahan, 24 m ang babakuran.</string>
+    <string name="lesson_equation">Gawin ang parehong hakbang sa magkabilang panig. Sa 3x + 7 = 28, ibawas ang 7 para makuha ang 3x = 21. Hatiin sa 3 kaya x = 7. Ibalik ang 7 sa unang equation para masuri ang sagot.</string>
+    <string name="lesson_ethics">Ang dahilan ng pasya ang susi sa etika. Maaaring isauli ang pitaka dahil sa tungkulin, pag-iwas sa masamang bunga, katapatan bilang katangian o pagkalinga sa taong umaasa sa iyo.</string>
+    <string name="lesson_memory">Episodic ang pag-alala sa isang kaarawan at semantic ang kaalaman sa ibig sabihin nito. Procedural ang nakasanayang galaw sa paghiwa ng cake. Panandaliang memorya ang saglit na pagtanda sa bagong code.</string>
+    <string name="lesson_profession">Tukuyin ang pokus ng kilos ng guro. Saklaw ng PPST Domain 1 ang pagpapaliwanag ng konsepto, Domain 2 ang pagsasaayos ng silid, Domain 5 ang pag-uulat ng pag-unlad at Domain 7 ang sariling layuning propesyonal.</string>
+    <string name="lesson_planning">Ang layunin ay nagsasaad ng inaasahang magagawa ng bata. Sa aralin sa mapa, kagamitan ang atlas, pamamaraan ang paghahambing nang pares at pagninilay ang pagsusuri sa naging mabisa pagkatapos ng klase.</string>
+    <string name="lesson_learning">May idinagdag ba o inalis? Dumalas ba o nabawasan ang kilos? Positibong reinforcement ang papuring nagpadalas ng pakikilahok. Negatibong punishment ang pag-alis ng pribilehiyong nagpabawas ng kilos.</string>
+    <string name="lesson_mean">Pagsamahin ang lahat ng marka, pati ang paulit-ulit, at hatiin sa bilang ng marka. Sa 6, 8, 8 at 10, ang mean ay 32 ÷ 4 = 8.</string>
+    <string name="lesson_median">Ihanay muna ang mga marka. Ang 9, 2, 7, 4, 8 ay magiging 2, 4, 7, 8, 9. Ang nasa gitna ay 7. Kung pares ang bilang ng marka, kunin ang mean ng dalawang nasa gitna.</string>
+    <string name="lesson_target">Para sa mean na 85 sa apat na pagsusulit na magkakapantay ang bigat, kailangan ang 340 puntos. Kung 250 ang kabuuan ng unang tatlo, dapat 340 − 250 = 90 ang ikaapat.</string>
+    <string name="lesson_field">Itala muna ang nangyari bago magbigay ng kahulugan. Obserbasyon ang “Dalawang bata ang nagsalita.” Hinuha ang “Baka kailangan nila ng dagdag na oras.” Humingi ng puna sa mentor at magplano ng isang pagbabago sa susunod na aralin.</string>
+</resources>

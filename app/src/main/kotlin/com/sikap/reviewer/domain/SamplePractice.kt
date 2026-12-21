@@ -21,11 +21,14 @@ enum class SampleItem(override val key: String, override val correctOption: Int,
     companion object {
         fun forTopic(topic: PracticeTopic?) = entries.filter { topic == null || it.topic == topic }
 
+        private val catalog by lazy { entries.associateBy { it.key } }
+
+        fun find(key: String): PracticeQuestion? = catalog[key] ?: DrillSet.find(key)
+
         fun restore(keys: List<String>?): List<PracticeQuestion> {
             // Sessions created before topic practice used the original four items.
             if (keys == null) return listOf(Fraction, Reading, Formative, LearningOutcome)
-            val catalog = entries.associateBy { it.key }
-            return keys.map { catalog[it] ?: DrillSet.find(it) ?: return emptyList() }
+            return keys.map { find(it) ?: return emptyList() }
         }
     }
 
@@ -41,6 +44,7 @@ data class SampleAttempt(
 data class PracticeSummary(val answered: Int, val correct: Int)
 
 interface SamplePracticeHistory {
+    val latestAnswers: Flow<List<ReviewAnswer>>
     val summary: Flow<PracticeSummary>
     suspend fun record(attempt: SampleAttempt): Int
 }

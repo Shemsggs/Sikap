@@ -43,8 +43,10 @@ class MainActivityTest {
         val res = compose.activity.resources
         fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
         click(R.string.open_study)
-        click(R.string.drill_bank)
-        compose.onNodeWithText(res.getString(R.string.set_clauses), substring = true).performScrollTo().performClick()
+        click(R.string.study_by_subject)
+        click(R.string.subject_english)
+        compose.onNodeWithText(res.getString(R.string.lesson_clauses)).performScrollTo().assertIsDisplayed()
+        compose.onAllNodesWithText(res.getString(R.string.study_lesson, 20), substring = true)[0].performScrollTo().performClick()
         compose.onNodeWithText(res.getString(R.string.question_position, 1, 20)).assertIsDisplayed()
         compose.onNodeWithText(res.getStringArray(R.array.choices_clauses)[0]).performScrollTo().performClick()
         click(R.string.check_answer)
@@ -54,6 +56,35 @@ class MainActivityTest {
         compose.onNodeWithText(res.getString(R.string.ref_purdue)).performScrollTo().assertIsDisplayed()
         click(R.string.next_question)
         compose.onNodeWithText(res.getString(R.string.question_position, 2, 20)).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun wholeSubjectAndMistakeReview() {
+        val res = compose.activity.resources
+        fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
+        click(R.string.open_study)
+        click(R.string.study_by_subject)
+        click(R.string.subject_math)
+        compose.onNodeWithText(res.getString(R.string.study_whole, 100)).performScrollTo().performClick()
+        compose.onNodeWithText(res.getString(R.string.question_position, 1, 100)).assertIsDisplayed()
+        click(R.string.exit_practice)
+        click(R.string.study_by_subject)
+        click(R.string.back_to_study)
+        click(R.string.start_practice)
+        compose.onNodeWithText(res.getStringArray(R.array.options_fraction)[0]).performScrollTo().performClick()
+        click(R.string.check_answer)
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithText(res.getString(R.string.rationale_fraction)).fetchSemanticsNodes().isNotEmpty()
+        }
+        click(R.string.exit_practice)
+        click(R.string.study_review)
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithText(res.getString(R.string.rationale_fraction)).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText(res.getString(R.string.answer_incorrect)).performScrollTo().assertIsDisplayed()
+        val prefix = res.getString(R.string.study_retry, 1).substringBefore("(")
+        compose.onNodeWithText(prefix, substring = true).performScrollTo().performClick()
+        compose.onNodeWithText(res.getString(R.string.question_fraction)).performScrollTo().assertIsDisplayed()
     }
 
     @Test
@@ -75,7 +106,9 @@ class MainActivityTest {
         answer(R.array.options_departure, 1, R.string.next_question)
         answer(R.array.options_witness, 2, R.string.view_result)
         compose.onNodeWithText(res.getString(R.string.practice_result, 2, 2)).performScrollTo().assertIsDisplayed()
-        click(R.string.done)
+        click(R.string.study_again)
+        compose.onNodeWithText(res.getString(R.string.question_position, 1, 2)).assertIsDisplayed()
+        click(R.string.exit_practice)
         click(R.string.start_practice)
         compose.onNodeWithText(res.getString(R.string.question_position, 1, 12)).assertIsDisplayed()
     }
@@ -84,7 +117,7 @@ class MainActivityTest {
     fun sampleAnswerShowsRationaleAndUpdatesLocalProgress() {
         val resources = compose.activity.resources
         compose.onNodeWithText(resources.getString(R.string.open_study)).performClick()
-        compose.onNodeWithText(resources.getString(R.string.start_practice)).performClick()
+        compose.onNodeWithText(resources.getString(R.string.start_practice)).performScrollTo().performClick()
         compose.onNodeWithText(resources.getStringArray(R.array.options_fraction)[1]).performScrollTo().performClick()
         compose.onNodeWithText(resources.getString(R.string.check_answer)).performScrollTo().performClick()
         compose.waitUntil(10_000) {

@@ -2,6 +2,11 @@ package com.sikap.reviewer.ui
 
 import android.content.res.Resources
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Card
+import androidx.compose.material3.Button
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -18,6 +23,7 @@ import com.sikap.reviewer.domain.DrillSet
 import com.sikap.reviewer.domain.Level
 import com.sikap.reviewer.domain.PracticeQuestion
 import com.sikap.reviewer.domain.SampleItem
+import com.sikap.reviewer.domain.StudySubject
 
 internal data class QuestionCopy(val prompt: String, val options: List<String>, val explanation: String)
 
@@ -47,22 +53,99 @@ internal fun Resources.questionCopy(item: PracticeQuestion): QuestionCopy = when
 }
 
 @Composable
-internal fun DrillBank(start: (DrillSet) -> Unit) {
-    Text(stringResource(R.string.drill_intro))
+internal fun SubjectList(select: (StudySubject) -> Unit) {
+    Text(stringResource(R.string.study_browse))
+    Text(stringResource(R.string.drill_bank), style = MaterialTheme.typography.titleMedium)
+    Text(stringResource(R.string.drill_intro), style = MaterialTheme.typography.bodySmall)
     Text(stringResource(R.string.practice_disclaimer), color = MaterialTheme.colorScheme.onSurfaceVariant)
-    DrillSet.entries.forEach { set ->
-        if (set == DrillSet.Clauses || set == DrillSet.Profession) {
-            Text(
-                stringResource(if (set == DrillSet.Clauses) R.string.drill_base else R.string.drill_prof),
-                Modifier.semantics { heading() },
-                style = MaterialTheme.typography.titleLarge,
-            )
-        }
-        OutlinedButton(onClick = { start(set) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
-            Text(stringResource(set.spec().title) + " · " + stringResource(set.level.label()))
+    StudySubject.entries.groupBy { it.elementaryProfEd }.forEach { (prof, subjects) ->
+        Text(
+            stringResource(if (prof) R.string.drill_prof else R.string.drill_base),
+            Modifier.semantics { heading() },
+            style = MaterialTheme.typography.titleLarge,
+        )
+        subjects.forEach { subject ->
+            Card(onClick = { select(subject) }, modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(stringResource(subject.title()), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.study_count, subject.questionCount), color = MaterialTheme.colorScheme.primary)
+                }
+            }
         }
     }
 }
+
+@Composable
+internal fun SubjectLessons(subject: StudySubject, practice: SamplePracticeViewModel) {
+    Text(stringResource(R.string.study_source_note), color = MaterialTheme.colorScheme.onSurfaceVariant)
+    if (subject.lessons.size > 1) {
+        Button(onClick = { practice.startSubject(subject) }, modifier = Modifier.heightIn(min = 48.dp)) {
+            Text(stringResource(R.string.study_whole, subject.questionCount))
+        }
+    }
+    subject.lessons.forEach { set ->
+        val spec = set.spec()
+        Card(Modifier.fillMaxWidth()) {
+            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(stringResource(spec.title), Modifier.semantics { heading() }, style = MaterialTheme.typography.titleLarge)
+                Text(stringResource(set.lesson()))
+                SourceLink(spec.reading.label, spec.reading.url)
+                if (set == DrillSet.Ethics) SourceLink(Reading.Care.label, Reading.Care.url)
+                OutlinedButton(onClick = { practice.startDrill(set) }, modifier = Modifier.heightIn(min = 48.dp)) {
+                    Text(stringResource(R.string.study_lesson, DrillSet.size) + " · " + stringResource(set.level.label()))
+                }
+            }
+        }
+    }
+}
+
+internal fun StudySubject.title() = when (this) {
+    StudySubject.English -> R.string.subject_english
+    StudySubject.Filipino -> R.string.subject_filipino
+    StudySubject.History -> R.string.subject_history
+    StudySubject.Rizal -> R.string.subject_rizal
+    StudySubject.World -> R.string.subject_world
+    StudySubject.Arts -> R.string.subject_arts
+    StudySubject.Science -> R.string.subject_science
+    StudySubject.Math -> R.string.subject_math
+    StudySubject.Ethics -> R.string.subject_ethics
+    StudySubject.Self -> R.string.subject_self
+    StudySubject.Teaching -> R.string.subject_teaching
+    StudySubject.Curriculum -> R.string.subject_curriculum
+    StudySubject.Learning -> R.string.subject_learning
+    StudySubject.Assessment -> R.string.subject_assessment
+    StudySubject.Internship -> R.string.subject_internship
+}
+
+private fun DrillSet.lesson() = when (this) {
+    DrillSet.Clauses -> R.string.lesson_clauses
+    DrillSet.English -> R.string.lesson_english
+    DrillSet.Purpose -> R.string.lesson_purpose
+    DrillSet.Grammar -> R.string.lesson_grammar
+    DrillSet.Evidence -> R.string.lesson_evidence
+    DrillSet.Rizal -> R.string.lesson_rizal
+    DrillSet.Needs -> R.string.lesson_needs
+    DrillSet.Planet -> R.string.lesson_planet
+    DrillSet.Art -> R.string.lesson_art
+    DrillSet.Speed -> R.string.lesson_speed
+    DrillSet.Density -> R.string.lesson_density
+    DrillSet.Discount -> R.string.lesson_discount
+    DrillSet.Unitcost -> R.string.lesson_unitcost
+    DrillSet.Area -> R.string.lesson_area
+    DrillSet.Fence -> R.string.lesson_fence
+    DrillSet.Equation -> R.string.lesson_equation
+    DrillSet.Ethics -> R.string.lesson_ethics
+    DrillSet.Memory -> R.string.lesson_memory
+    DrillSet.Profession -> R.string.lesson_profession
+    DrillSet.Planning -> R.string.lesson_planning
+    DrillSet.Learning -> R.string.lesson_learning
+    DrillSet.Mean -> R.string.lesson_mean
+    DrillSet.Median -> R.string.lesson_median
+    DrillSet.Target -> R.string.lesson_target
+    DrillSet.Field -> R.string.lesson_field
+}
+
+internal fun DrillSet.topicTitle() = spec().title
 
 private fun Level.label() = when (this) {
     Level.Easy -> R.string.drill_easy

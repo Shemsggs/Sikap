@@ -76,7 +76,6 @@ private enum class Destination(
 
 private const val flashcardRoute = "flashcards"
 private const val guideRoute = "review-guide"
-private const val bankRoute = "practice-bank"
 
 @Composable
 fun SikapApp(
@@ -100,7 +99,7 @@ fun SikapApp(
     val entry by navController.currentBackStackEntryAsState()
     val currentRoute = when (val route = entry?.destination?.route) {
         null -> Destination.Home.route
-        flashcardRoute, guideRoute, bankRoute -> Destination.Study.route
+        flashcardRoute, guideRoute -> Destination.Study.route
         else -> route
     }
     val navigate: (Destination) -> Unit = { destination ->
@@ -184,33 +183,11 @@ fun SikapApp(
                         }
                     }
                     composable(Destination.Study.route) {
-                        val session by practice.state.collectAsStateWithLifecycle()
-                        Page(R.string.nav_study, session.runId to session.position) {
-                            SamplePracticeContent(practice) {
-                                navController.navigate(flashcardRoute) { launchSingleTop = true }
-                            }
-                            if (session.runId == null) {
-                                Button(
-                                    onClick = { navController.navigate(bankRoute) { launchSingleTop = true } },
-                                    modifier = Modifier.heightIn(min = 48.dp),
-                                ) { Text(stringResource(R.string.drill_bank)) }
-                                Button(onClick = { navController.navigate(guideRoute) { launchSingleTop = true } },
-                                    modifier = Modifier.heightIn(min = 48.dp)) {
-                                    Text(stringResource(R.string.guide_title))
-                                }
-                            }
-                        }
-                    }
-                    composable(bankRoute) {
-                        Page(R.string.drill_bank) {
-                            TextButton(onClick = { navController.popBackStack() }, modifier = Modifier.heightIn(min = 48.dp)) {
-                                Text(stringResource(R.string.back_to_study))
-                            }
-                            DrillBank { set ->
-                                practice.startDrill(set)
-                                navController.popBackStack()
-                            }
-                        }
+                        StudyPage(
+                            practice,
+                            openFlashcards = { navController.navigate(flashcardRoute) { launchSingleTop = true } },
+                            openGuide = { navController.navigate(guideRoute) { launchSingleTop = true } },
+                        )
                     }
                     composable(guideRoute) {
                         Page(R.string.guide_title) {
@@ -270,7 +247,7 @@ fun SikapApp(
 }
 
 @Composable
-private fun Page(@StringRes title: Int, resetScrollOn: Any? = null, content: @Composable () -> Unit) {
+internal fun Page(@StringRes title: Int, resetScrollOn: Any? = null, content: @Composable () -> Unit) {
     val scroll = rememberScrollState()
     LaunchedEffect(resetScrollOn) {
         if (resetScrollOn != null) scroll.scrollTo(0)
