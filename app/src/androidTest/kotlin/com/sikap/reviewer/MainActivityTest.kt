@@ -1,0 +1,100 @@
+package com.sikap.reviewer
+
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class MainActivityTest {
+    @get:Rule
+    val compose = createAndroidComposeRule<MainActivity>()
+
+    @Test
+    fun homeActionOpensStudy() {
+        compose.onNodeWithText(compose.activity.getString(R.string.open_study)).performClick()
+        compose.onNodeWithText(compose.activity.getString(R.string.sample_practice)).assertIsDisplayed()
+    }
+
+    @Test
+    fun reviewGuideShowsBothSectionsAndReturnsToStudy() {
+        val resources = compose.activity.resources
+        compose.onNodeWithText(resources.getString(R.string.open_study)).performClick()
+        compose.onNodeWithText(resources.getString(R.string.guide_title)).performScrollTo().performClick()
+        listOf(
+            R.string.guide_general, R.string.summary_link, R.string.history_link,
+            R.string.wind_link, R.string.fraction_link, R.string.guide_professional,
+            R.string.plan_link, R.string.assess_link,
+        ).forEach {
+            compose.onNodeWithText(resources.getString(it)).performScrollTo().assertIsDisplayed()
+        }
+        compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+        compose.onNodeWithText(resources.getString(R.string.start_practice)).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun practiceBankShowsSourceAfterCheckingAnAnswer() {
+        val res = compose.activity.resources
+        fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
+        click(R.string.open_study)
+        click(R.string.drill_bank)
+        compose.onNodeWithText(res.getString(R.string.set_clauses), substring = true).performScrollTo().performClick()
+        compose.onNodeWithText(res.getString(R.string.question_position, 1, 20)).assertIsDisplayed()
+        compose.onNodeWithText(res.getStringArray(R.array.choices_clauses)[0]).performScrollTo().performClick()
+        click(R.string.check_answer)
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithText(res.getString(R.string.ref_purdue)).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText(res.getString(R.string.ref_purdue)).performScrollTo().assertIsDisplayed()
+        click(R.string.next_question)
+        compose.onNodeWithText(res.getString(R.string.question_position, 2, 20)).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun historyLessonScoresOnlyItsTwoQuestions() {
+        val res = compose.activity.resources
+        fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
+        fun answer(options: Int, index: Int, next: Int) {
+            compose.onNodeWithText(res.getStringArray(options)[index]).performScrollTo().performClick()
+            click(R.string.check_answer)
+            compose.waitUntil(10_000) {
+                compose.onAllNodesWithText(res.getString(next)).fetchSemanticsNodes().isNotEmpty()
+            }
+            click(next)
+        }
+        click(R.string.open_study)
+        click(R.string.guide_title)
+        compose.onAllNodesWithText(res.getString(R.string.practice_topic, 2))[1].performScrollTo().performClick()
+        compose.onNodeWithText(res.getString(R.string.question_position, 1, 2)).assertIsDisplayed()
+        answer(R.array.options_departure, 1, R.string.next_question)
+        answer(R.array.options_witness, 2, R.string.view_result)
+        compose.onNodeWithText(res.getString(R.string.practice_result, 2, 2)).performScrollTo().assertIsDisplayed()
+        click(R.string.done)
+        click(R.string.start_practice)
+        compose.onNodeWithText(res.getString(R.string.question_position, 1, 12)).assertIsDisplayed()
+    }
+
+    @Test
+    fun sampleAnswerShowsRationaleAndUpdatesLocalProgress() {
+        val resources = compose.activity.resources
+        compose.onNodeWithText(resources.getString(R.string.open_study)).performClick()
+        compose.onNodeWithText(resources.getString(R.string.start_practice)).performClick()
+        compose.onNodeWithText(resources.getStringArray(R.array.options_fraction)[1]).performScrollTo().performClick()
+        compose.onNodeWithText(resources.getString(R.string.check_answer)).performScrollTo().performClick()
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithText(resources.getString(R.string.rationale_fraction)).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText(resources.getString(R.string.rationale_fraction)).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText(resources.getString(R.string.nav_progress)).performClick()
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithText(resources.getString(R.string.sample_practice_history)).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText(resources.getString(R.string.sample_practice_history)).assertIsDisplayed()
+    }
+}

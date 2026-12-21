@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Simula</string>
+    <string name="nav_study">Aral</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_progress">Progreso</string>
+    <string name="nav_profile">Profile</string>
+    <string name="home_description">Maghanda para sa Licensure Examination for Professional Teachers.</string>
+    <string name="open_study">Pumunta sa Aral</string>
+    <string name="ai_unavailable">Hindi pa magagamit ang AI tutor habang inihahanda ang serbisyo nito.</string>
+    <string name="progress_empty">Dito lalabas ang mga natapos mong pagsasanay.</string>
+    <string name="appearance">Hitsura</string>
+    <string name="theme_system">Sundin ang setting ng device</string>
+    <string name="theme_light">Maliwanag</string>
+    <string name="theme_dark">Madilim</string>
+    <string name="theme_loading">Binabasa ang setting ng hitsura…</string>
+    <string name="theme_read_failed">Hindi mabasa ang setting ng hitsura.</string>
+    <string name="theme_save_failed">Hindi na-save ang tema. Piliin ito ulit para subukang muli.</string>
+    <string name="retry">Subukan ulit</string>
+    <string name="set_up_study_profile">I-set up ang profile sa pag-aaral</string>
+    <string name="study_profile">Profile sa pag-aaral</string>
+    <string name="guest_profile_note">Guest mode. Dito sa device naka-save ang profile mo sa pag-aaral.</string>
+    <string name="elementary">Elementarya</string>
+    <string name="secondary">Sekondarya</string>
+    <string name="degree_specialization">Degree at espesyalisasyon</string>
+    <string name="target_date">Petsa ng target na pagsusulit (opsyonal)</string>
+    <string name="target_date_format">Gamitin ang YYYY-MM-DD.</string>
+    <string name="daily_goal">Minuto ng pag-aaral bawat araw</string>
+    <string name="daily_goal_range">Maglagay ng 5 hanggang 240 minuto.</string>
+    <string name="profile_save">I-save ang profile</string>
+    <string name="profile_saving">Sine-save…</string>
+    <string name="profile_saved">Naka-save na ang profile.</string>
+    <string name="profile_save_failed">Hindi na-save ang profile. Subukang i-save ulit.</string>
+    <string name="profile_read_failed">Hindi mabasa ang profile mo sa pag-aaral.</string>
+    <string name="specialization_ece">Edukasyon sa Maagang Pagkabata</string>
+    <string name="specialization_sne">Edukasyon para sa Espesyal na Pangangailangan</string>
+    <string name="specialization_english">Ingles</string>
+    <string name="specialization_filipino">Filipino</string>
+    <string name="specialization_math">Matematika</string>
+    <string name="specialization_science">Agham</string>
+    <string name="specialization_social">Araling Panlipunan</string>
+    <string name="specialization_values">Edukasyon sa Pagpapahalaga</string>
+    <string name="specialization_pe">Edukasyong Pisikal</string>
+    <string name="specialization_arts">Edukasyong Pangkultura at Pansining</string>
+    <string name="specialization_agri">Agrikultura at Pangisdaan</string>
+    <string name="specialization_he">Home Economics</string>
+    <string name="specialization_ict">Information and Communication Technology</string>
+    <string name="specialization_ia">Industrial Arts</string>
+    <string name="specialization_tvted">Edukasyong Teknikal at Bokasyonal para sa mga Guro</string>
+    <string name="sample_practice">Halimbawang pagsasanay</string>
+    <string name="sample_practice_note">Sagutan ang lahat ng 12 tanong offline o pumili ng paksa sa gabay sa LEPT. May mga tanong mula sa AI na hindi pa beripikado. Hindi kasama ang marka sa beripikadong mastery.</string>
+    <string name="sample_practice_history">Kasaysayan ng halimbawang pagsasanay</string>
+    <string name="practice_history_note">Naka-save sa device na ito ang mga sagot mo, kasama ang mga inulit.</string>
+    <string name="start_practice">Simulan ang pagsasanay</string>
+    <string name="done">Tapos na</string>
+    <string name="practice_result">%1$d ang tama sa %2$d na nasagutan</string>
+    <string name="question_position">Tanong %1$d sa %2$d</string>
+    <string name="answer_correct">Tama</string>
+    <string name="answer_incorrect">Mali</string>
+    <string name="view_result">Tingnan ang resulta</string>
+    <string name="next_question">Susunod na tanong</string>
+    <string name="practice_save_failed">Hindi na-save ang sagot. Subukan ulit.</string>
+    <string name="practice_read_failed">Hindi mabasa ang kasaysayan ng pagsasanay.</string>
+    <string name="check_answer">Suriin ang sagot</string>
+    <string name="exit_practice">Lumabas sa pagsasanay</string>
+    <string name="question_fraction">Nakabasa ang isang mag-aaral ng 18 pahina mula sa 24 na pahina ng isang buklet. Ano ang bahaging nabasa sa pinakasimpleng anyo?</string>
+    <string name="rationale_fraction">Hatiin sa 6 ang numerator at denominator ng 18/24 para makuha ang 3/4.</string>
+    <string name="question_reading">Dinidiligan tuwing umaga ang hardin ng klase, ngunit natutuyo bago magtanghali ang dalawang taniman. Sinubukan ng klase kung makatutulong ang paglipat ng mga ito sa lilim. Alin ang pinakamahusay na buod?</string>
+    <string name="rationale_reading">Binabanggit ng pinakamahusay na buod ang problema at ang ginawa ng klase nang walang inaangking resulta.</string>
+    <string name="question_formative">Sa kalagitnaan ng aralin sa paghahambing ng fraction, napagpapalit ng maraming mag-aaral ang numerator at denominator. Ano ang dapat unang gawin ng guro?</string>
+    <string name="rationale_formative">Maaaring malaman sa maikling pagtataya kung ano ang hindi naunawaan. Maaangkop ng guro ang pagtuturo habang nagpapatuloy ang aralin.</string>
+    <string name="question_outcome">Aling layunin sa pagkatuto ang direktang matataya ng guro gamit ang gawa ng mag-aaral?</string>
+    <string name="rationale_outcome">Makikita sa gawa ang paghahambing ng dalawang paraan at pagpapaliwanag ng pinili. Malawak ang ibang layunin at hindi tukoy ang ipapagawa.</string>
+    <string-array name="options_fraction">
+        <item>2/3</item>
+        <item>3/4</item>
+        <item>4/5</item>
+        <item>6/7</item>
+    </string-array>
+    <string-array name="options_reading">
+        <item>Tumigil ang klase sa pagdidilig ng hardin.</item>
+        <item>Natuyo ang hardin dahil mababaw ang lupa.</item>
+        <item>Sinubukan ng klase ang lilim para hindi matuyo ang dalawang taniman.</item>
+        <item>Nalutas ang problema nang ilipat ang lahat ng taniman.</item>
+    </string-array>
+    <string-array name="options_formative">
+        <item>Magbigay ng maikling paghahambing na may paliwanag, saka ituro muli ang bahaging hindi naunawaan.</item>
+        <item>Ipagpaliban ang feedback hanggang sa katapusan ng markahan.</item>
+        <item>Magpatuloy sa susunod na aralin ayon sa iskedyul.</item>
+        <item>Magbigay ng marka batay sa pagkalito.</item>
+    </string-array>
+    <string-array name="options_outcome">
+        <item>Maunawaan ang paglutas ng problema.</item>
+        <item>Mapahalagahan ang matematika.</item>
+        <item>Malaman ang ilang paraan.</item>
+        <item>Maihambing ang dalawang paraan at maipaliwanag kung alin ang angkop sa ibinigay na problema.</item>
+    </string-array>
+    <string name="flashcards">Mga flashcard</string>
+    <string name="back_to_study">Bumalik sa Aral</string>
+    <string name="flashcards_read_failed">Hindi mabasa ang mga flashcard mo.</string>
+    <string name="flashcards_empty">Narepaso mo na ang lahat ng flashcard para ngayong araw.</string>
+    <string name="cards_due">Mga card na dapat repasuhin ngayon: %1$d</string>
+    <string name="flashcards_rate">Gaano kahirap alalahanin ang sagot?</string>
+    <string name="card_again">Ulitin</string>
+    <string name="card_hard">Mahirap</string>
+    <string name="card_good">Katamtaman</string>
+    <string name="card_easy">Madali</string>
+    <string name="flashcards_save_failed">Hindi na-save ang review. Pumili ulit ng rating para subukan muli.</string>
+    <string name="show_card_answer">Ipakita ang sagot</string>
+    <string name="target_today">Ngayong araw ang target mong petsa ng pagsusulit.</string>
+    <string name="target_passed">Lumipas na ang target mong petsa ng pagsusulit.</string>
+    <string name="daily_goal_summary">Layunin sa pag-aaral bawat araw: %1$d min</string>
+    <string name="documents">Mga dokumento</string>
+    <string name="pdf_open_note">Pumili ng PDF para buksan sa naka-install na viewer. Walang kopyang ise-save ang SIKAP.</string>
+    <string name="pdf_choose">Pumili ng PDF</string>
+    <string name="pdf_choose_viewer">Buksan gamit ang PDF viewer</string>
+    <string name="pdf_viewer_missing">Walang naka-install na app na makapagbubukas ng PDF na ito.</string>
+    <string name="pdf_open_failed">Hindi mabuksan ang PDF. Piliin ulit ang file.</string>
+    <string name="pdf_picker_missing">Hindi magamit ang file picker ng device.</string>
+    <plurals name="days_until_target">
+        <item quantity="one">%1$d araw bago ang target mong petsa</item>
+        <item quantity="other">%1$d araw bago ang target mong petsa</item>
+    </plurals>
+    <string name="account_title">Account</string>
+    <string name="account_unconfigured">Hindi available ang account service sa build na ito.</string>
+    <string name="account_signed_in_as">Naka-sign in bilang %1$s</string>
+    <string name="account_sign_out">Mag-sign out</string>
+    <string name="account_email">Email address</string>
+    <string name="account_code">Anim na digit na code mula sa email</string>
+    <string name="account_new_password">Bagong password</string>
+    <string name="account_password">Password</string>
+    <string name="account_password_hint">Gumamit ng hindi bababa sa 8 character.</string>
+    <string name="account_sign_in">Mag-sign in</string>
+    <string name="account_sign_up">Gumawa ng account</string>
+    <string name="account_confirm">Kumpirmahin ang email</string>
+    <string name="account_send_recovery">Magpadala ng reset code</string>
+    <string name="account_reset">I-reset ang password</string>
+    <string name="account_forgot">Nakalimutan ang password?</string>
+    <string name="account_resend">Ipadala ulit ang confirmation code</string>
+    <string name="account_back_sign_in">Bumalik sa sign-in</string>
+    <string name="account_confirmation_sent">Tingnan ang email mo para sa confirmation code.</string>
+    <string name="account_recovery_sent">Kung may account ang email address, tingnan ang inbox para sa reset code.</string>
+    <string name="account_password_reset">Na-update ang password. Mag-sign in gamit ang bago mong password.</string>
+    <string name="account_signed_out">Naka-sign out ka na.</string>
+    <string name="account_signed_out_local">Naka-sign out ka na sa device na ito. Hindi natapos ang session sa server.</string>
+    <string name="account_offline">Hindi makontak ang account service. Suriin ang koneksyon at subukan ulit.</string>
+    <string name="account_credentials_invalid">Suriin ang email address at password mo.</string>
+    <string name="account_unconfirmed">Kumpirmahin ang email address mo bago mag-sign in.</string>
+    <string name="account_code_invalid">Hindi tama o expired na ang code. Tingnan ang email o humingi ng bagong code.</string>
+    <string name="account_password_weak">Pumili ng mas matibay na password.</string>
+    <string name="account_session_expired">Expired na ang session mo. Mag-sign in ulit.</string>
+    <string name="account_rate_limit">Masyadong maraming request. Maghintay sandali at subukan ulit.</string>
+    <string name="account_storage_failed">Hindi ma-update ang ligtas na storage ng session. Subukan ulit.</string>
+    <string name="account_request_failed">Hindi natapos ang account request. Suriin ang detalye at subukan ulit.</string>
+    <string name="account_profile_note">Naka-save sa account mo ang profile sa pag-aaral.</string>
+</resources>

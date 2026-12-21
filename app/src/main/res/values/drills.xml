@@ -1,0 +1,597 @@
+<resources>
+    <string name="drill_bank">Practice bank • 500</string>
+    <string name="drill_intro">Choose a set of 20. Includes 300 classification questions and 200 calculation variants. Difficulty estimates are for practice only. Open references online after answering.</string>
+    <string name="drill_base">General Education</string>
+    <string name="drill_prof">Professional Education • Elementary</string>
+    <string name="drill_easy">Easy</string>
+    <string name="drill_mid">Moderate</string>
+    <string name="drill_hard">Difficult</string>
+    <string name="drill_correct">Correct answer — %1$s</string>
+    <string name="set_clauses">English • Sentence structure</string>
+    <string name="ask_clauses">How is this sentence structured?</string>
+    <string-array name="choices_clauses">
+        <item>Simple</item>
+        <item>Compound</item>
+        <item>Complex</item>
+        <item>Compound-complex</item>
+    </string-array>
+    <string-array name="why_clauses">
+        <item>One independent clause can have several verbs or subjects.</item>
+        <item>Two independent clauses are joined without a dependent clause.</item>
+        <item>One independent clause is accompanied by a dependent clause.</item>
+        <item>At least two independent clauses appear with a dependent clause.</item>
+    </string-array>
+    <string-array name="cases_clauses">
+        <item>Mila reads aloud.</item>
+        <item>The tide rose and fell.</item>
+        <item>Lito and Anna shared a desk.</item>
+        <item>Before sunrise, the crew gathered quietly.</item>
+        <item>Carrying the books, Ben hurried home.</item>
+        <item>We waited, but nobody came.</item>
+        <item>The gate opened, and the pupils entered.</item>
+        <item>You may draw, or you may write.</item>
+        <item>The bell rang, yet the hall remained silent.</item>
+        <item>A storm approached, so we packed our tools.</item>
+        <item>I rested because I was tired.</item>
+        <item>When it rains, the path floods.</item>
+        <item>The painting that won depicts Manila.</item>
+        <item>Although the bus was late, we arrived on time.</item>
+        <item>Whoever finishes first may ring the bell.</item>
+        <item>When dawn broke, we rose and Luis cooked.</item>
+        <item>I stayed because it rained, but Mia left.</item>
+        <item>The team that won cheered, and we applauded.</item>
+        <item>If you call, I will answer and Tom will listen.</item>
+        <item>Lea sang while I played, and the crowd joined in.</item>
+    </string-array>
+    <string name="set_purpose">Filipino • Uri ng teksto</string>
+    <string name="ask_purpose">Ano ang pangunahing uri ng tekstong inilalarawan?</string>
+    <string-array name="choices_purpose">
+        <item>Naratibo</item>
+        <item>Impormatibo</item>
+        <item>Prosidyural</item>
+        <item>Persuweysib</item>
+    </string-array>
+    <string-array name="why_purpose">
+        <item>Nagsasalaysay ito ng magkakaugnay na pangyayari.</item>
+        <item>Pangunahing layunin nitong maglahad ng datos o kaalaman.</item>
+        <item>Nagbibigay ito ng mga hakbang upang makamit ang isang resulta.</item>
+        <item>Hinihikayat ang mambabasa na maniwala o kumilos.</item>
+    </string-array>
+    <string-array name="cases_purpose">
+        <item>Kuwento ng unang araw ni Pia sa paaralan</item>
+        <item>Salaysay ng paglalakbay ng isang mangingisda</item>
+        <item>Talaarawan tungkol sa pagkikita ng magkaibigan</item>
+        <item>Alamat ng pinagmulan ng isang lawa</item>
+        <item>Maikling kuwentong may tauhan at tunggalian</item>
+        <item>Ulat sa dami ng nagpatala bawat taon</item>
+        <item>Paliwanag sa pagbuo ng ulap</item>
+        <item>Tala ng populasyon sa bawat lalawigan</item>
+        <item>Artikulo tungkol sa mga bahagi ng selula</item>
+        <item>Paglalahad ng pagkakaiba ng klima at panahon</item>
+        <item>Sunod-sunod na hakbang sa paghahasik</item>
+        <item>Panuto sa pagbuo ng saranggola</item>
+        <item>Gabay sa pagsasauli ng hiniram na aklat</item>
+        <item>Resiping may pagkakasunod ng pagluluto</item>
+        <item>Manwal sa pagkabit ng baterya</item>
+        <item>Panawagang makilahok sa paglilinis</item>
+        <item>Editoryal na nangangatwirang dapat dagdagan ang aklat</item>
+        <item>Patalastas na nanghihikayat bumili</item>
+        <item>Liham na humihiling ng suporta sa proyekto</item>
+        <item>Talumpating nanghihikayat bumoto sa kandidato</item>
+    </string-array>
+    <string name="set_evidence">Philippine history • Reading records</string>
+    <string name="ask_evidence">What is the historian doing with this archival record?</string>
+    <string-array name="choices_evidence">
+        <item>Observation</item>
+        <item>Inference</item>
+        <item>Inquiry</item>
+        <item>Cross-checking</item>
+    </string-array>
+    <string-array name="why_evidence">
+        <item>The detail can be seen directly on the document.</item>
+        <item>The reader proposes a possible explanation beyond what is visible.</item>
+        <item>An uncertainty is framed as a question for investigation.</item>
+        <item>An independent record is consulted to test a claim.</item>
+    </string-array>
+    <string-array name="cases_evidence">
+        <item>The letter has a red seal.</item>
+        <item>Two signatures appear on the petition.</item>
+        <item>The map labels Manila in ink.</item>
+        <item>The last line is crossed out.</item>
+        <item>A date is stamped beside the name.</item>
+        <item>The seal may suggest official use.</item>
+        <item>The abrupt ending suggests urgency.</item>
+        <item>The costly paper suggests wealth.</item>
+        <item>The blank spaces may signal censorship.</item>
+        <item>The handwriting suggests a second author.</item>
+        <item>Who commissioned this map?</item>
+        <item>Why was the name erased?</item>
+        <item>Who received this telegram?</item>
+        <item>Where was this decree printed?</item>
+        <item>Which edition came first?</item>
+        <item>Compare the diary date with a port log.</item>
+        <item>Check a census against parish records.</item>
+        <item>Match a newspaper account to a witness letter.</item>
+        <item>Verify a route using a second map.</item>
+        <item>Compare the invoice with the town ledger.</item>
+    </string-array>
+    <string name="set_rizal">Rizal • Life and works</string>
+    <string name="ask_rizal">Which year fits the clue from the NHCP biography?</string>
+    <string-array name="choices_rizal">
+        <item>1861</item>
+        <item>1887</item>
+        <item>1891</item>
+        <item>1896</item>
+    </string-array>
+    <string-array name="why_rizal">
+        <item>Rizal was born on June 19, 1861.</item>
+        <item>The marker dates Noli Me Tangere to 1887, four years before El Filibusterismo.</item>
+        <item>El Filibusterismo appeared in 1891, five calendar years before his death.</item>
+        <item>Rizal was executed on December 30, 1896. The marker connects his martyrdom to growing nationhood.</item>
+    </string-array>
+    <string-array name="cases_rizal">
+        <item>Birth of José Rizal</item>
+        <item>The June 19 event that began his life</item>
+        <item>First year in the lifespan on the marker</item>
+        <item>26 calendar years before Noli appeared</item>
+        <item>30 calendar years before El Filibusterismo</item>
+        <item>Publication of Noli Me Tangere</item>
+        <item>Earlier of the two novels on the marker</item>
+        <item>Novel published four years before El Filibusterismo</item>
+        <item>First of the two novels exposing colonial oppression</item>
+        <item>Novel published nine calendar years before his execution</item>
+        <item>Publication of El Filibusterismo</item>
+        <item>Later novel listed by NHCP</item>
+        <item>Novel published four years after Noli</item>
+        <item>Novel published in the year Rizal turned 30</item>
+        <item>Novel published five calendar years before his execution</item>
+        <item>Execution of Rizal</item>
+        <item>The December 30 event on the marker</item>
+        <item>Revolution named on the NHCP marker</item>
+        <item>Martyrdom two years before the declaration of independence</item>
+        <item>Final year of the life described on the marker</item>
+    </string-array>
+    <string name="set_needs">Global issues • Basic needs</string>
+    <string name="ask_needs">Which UN goal most directly addresses this project?</string>
+    <string-array name="choices_needs">
+        <item>Zero hunger</item>
+        <item>Quality education</item>
+        <item>Clean water and sanitation</item>
+        <item>Affordable and clean energy</item>
+    </string-array>
+    <string-array name="why_needs">
+        <item>Goal 2 covers food security, nutrition and sustainable agriculture.</item>
+        <item>Goal 4 promotes inclusive learning throughout life.</item>
+        <item>Goal 6 includes safe water and hygienic sanitation.</item>
+        <item>Goal 7 promotes access to affordable, sustainable energy.</item>
+    </string-array>
+    <string-array name="cases_needs">
+        <item>School meals</item>
+        <item>Seed banks for food crops</item>
+        <item>Nutrition support for infants</item>
+        <item>Community rice reserves</item>
+        <item>Drought-resistant food farming</item>
+        <item>Adult literacy sessions</item>
+        <item>Accessible textbooks</item>
+        <item>Teacher training</item>
+        <item>Free preschool tuition</item>
+        <item>Scholarships for rural pupils</item>
+        <item>Village water filters</item>
+        <item>Public toilets</item>
+        <item>Sewage treatment</item>
+        <item>Protected drinking wells</item>
+        <item>School handwashing stations</item>
+        <item>Solar lamps for remote homes</item>
+        <item>Low-cost wind power</item>
+        <item>Efficient cookstoves</item>
+        <item>Renewable microgrids</item>
+        <item>Subsidized clean electricity</item>
+    </string-array>
+    <string name="set_planet">Global issues • Environment</string>
+    <string name="ask_planet">Which SDG best matches the stated aim?</string>
+    <string-array name="choices_planet">
+        <item>Responsible consumption</item>
+        <item>Climate action</item>
+        <item>Life below water</item>
+        <item>Life on land</item>
+    </string-array>
+    <string-array name="why_planet">
+        <item>Goal 12 addresses resource use and waste prevention.</item>
+        <item>Goal 13 addresses climate change and adaptation.</item>
+        <item>Goal 14 concerns oceans and marine resources.</item>
+        <item>Goal 15 protects terrestrial ecosystems and biodiversity.</item>
+    </string-array>
+    <string-array name="cases_planet">
+        <item>Prevent food waste</item>
+        <item>Repair instead of discarding electronics</item>
+        <item>Refill household containers</item>
+        <item>Reduce excess packaging</item>
+        <item>Recycle scrap metal</item>
+        <item>Plan for rising seas</item>
+        <item>Track greenhouse emissions</item>
+        <item>Teach climate adaptation</item>
+        <item>Assess future heat risks</item>
+        <item>Draft a local climate plan</item>
+        <item>Restore coral reefs</item>
+        <item>Protect sea turtles</item>
+        <item>Stop illegal ocean fishing</item>
+        <item>Monitor marine acidity</item>
+        <item>Create a marine sanctuary</item>
+        <item>Restore mountain forests</item>
+        <item>Protect native land mammals</item>
+        <item>Stop illegal logging</item>
+        <item>Reverse soil degradation</item>
+        <item>Create forest wildlife corridors</item>
+    </string-array>
+    <string name="set_art">Art appreciation • Visual elements</string>
+    <string name="ask_art">Which visual element is emphasized?</string>
+    <string-array name="choices_art">
+        <item>Line</item>
+        <item>Shape</item>
+        <item>Color</item>
+        <item>Texture</item>
+    </string-array>
+    <string-array name="why_art">
+        <item>The eye follows a path with direction and length.</item>
+        <item>A boundary encloses a flat area.</item>
+        <item>Hue distinguishes red, blue and other colors.</item>
+        <item>A surface can feel or appear rough, soft or smooth.</item>
+    </string-array>
+    <string-array name="cases_art">
+        <item>A continuous pen stroke</item>
+        <item>A zigzag tracing lightning</item>
+        <item>Parallel pencil strokes</item>
+        <item>A sweeping contour</item>
+        <item>A dotted route across a map</item>
+        <item>Flat triangle cutouts</item>
+        <item>Circular silhouettes</item>
+        <item>Interlocking flat squares</item>
+        <item>An oval paper window</item>
+        <item>A flat star stencil</item>
+        <item>A shift from blue to green</item>
+        <item>Red against yellow</item>
+        <item>Warm orange hues</item>
+        <item>Purple made by mixing pigments</item>
+        <item>A palette of cool blues</item>
+        <item>Gritty sand glued to paper</item>
+        <item>Painted illusion of velvet</item>
+        <item>Smooth polished stone</item>
+        <item>Raised ridges of paint</item>
+        <item>Rough woven fibers</item>
+    </string-array>
+    <string name="set_ethics">Ethics • Moral reasoning</string>
+    <string name="ask_ethics">Which approach most directly supports this reasoning?</string>
+    <string-array name="choices_ethics">
+        <item>Consequences</item>
+        <item>Duty</item>
+        <item>Virtue</item>
+        <item>Care</item>
+    </string-array>
+    <string-array name="why_ethics">
+        <item>The decision rests on the expected effects of the act.</item>
+        <item>A binding obligation guides the choice regardless of advantage.</item>
+        <item>The focus is the kind of person one becomes.</item>
+        <item>The needs of particular people in a relationship guide the response.</item>
+    </string-array>
+    <string-array name="cases_ethics">
+        <item>Choose the plan helping the most people.</item>
+        <item>Minimize total harm.</item>
+        <item>Compare the benefits of each choice.</item>
+        <item>Maximize overall well-being.</item>
+        <item>Rank policies by their predicted outcomes.</item>
+        <item>Keep a promise because it binds you.</item>
+        <item>Tell the truth even when lying would help.</item>
+        <item>Respect rights even at a cost.</item>
+        <item>Apply a rule you could require of everyone.</item>
+        <item>Honor confidentiality as an obligation.</item>
+        <item>Cultivate courage through practice.</item>
+        <item>Act as a generous person would.</item>
+        <item>Develop a habit of honesty.</item>
+        <item>Build a patient character.</item>
+        <item>Ask what a wise person would do.</item>
+        <item>Attend to the needs of a dependent sibling.</item>
+        <item>Listen to a lonely friend to sustain trust.</item>
+        <item>Respond to the needs of a child in your care.</item>
+        <item>Make room for a caregiver’s family responsibilities.</item>
+        <item>Ask how to nurture a strained relationship.</item>
+    </string-array>
+    <string name="set_memory">Understanding the self • Memory</string>
+    <string name="ask_memory">Which memory process is most evident?</string>
+    <string-array name="choices_memory">
+        <item>Episodic memory</item>
+        <item>Semantic memory</item>
+        <item>Procedural memory</item>
+        <item>Short-term memory</item>
+    </string-array>
+    <string-array name="why_memory">
+        <item>The memory concerns a personally experienced event.</item>
+        <item>General facts and meanings can be recalled apart from when they were learned.</item>
+        <item>A practiced skill runs with little conscious step-by-step recall.</item>
+        <item>A small amount of information is held for immediate use.</item>
+    </string-array>
+    <string-array name="cases_memory">
+        <item>My first day of class</item>
+        <item>The moment I received my diploma</item>
+        <item>My trip to Cebu last May</item>
+        <item>The day I met my mentor</item>
+        <item>My first teaching demonstration</item>
+        <item>Knowing the capital of Japan</item>
+        <item>Knowing what photosynthesis means</item>
+        <item>Knowing the number of sides of a triangle</item>
+        <item>Knowing the names of planets</item>
+        <item>Knowing the meaning of a proverb</item>
+        <item>Riding a bicycle automatically</item>
+        <item>Touch typing without looking</item>
+        <item>Tying shoelaces by habit</item>
+        <item>Playing familiar piano scales automatically</item>
+        <item>Swimming with practiced strokes</item>
+        <item>Holding a new code until typing it</item>
+        <item>Keeping a seat number in mind for seconds</item>
+        <item>Retaining a phone number until dialing</item>
+        <item>Briefly holding an unfamiliar name before repeating it</item>
+        <item>Remembering a page number just long enough to turn to it</item>
+    </string-array>
+    <string name="set_grammar">Filipino • Bahagi ng pananalita</string>
+    <string name="ask_grammar">Anong bahagi ng pananalita ang salitang nakasulat sa malalaking titik?</string>
+    <string-array name="choices_grammar">
+        <item>Pangngalan</item>
+        <item>Panghalip</item>
+        <item>Pandiwa</item>
+        <item>Pang-uri</item>
+    </string-array>
+    <string-array name="why_grammar">
+        <item>Ito ang ngalan ng tao, lugar, bagay o konsepto.</item>
+        <item>Pumapalit ito sa pangngalan.</item>
+        <item>Nagsasaad ito ng kilos o pangyayari.</item>
+        <item>Inilalarawan nito ang pangngalan.</item>
+    </string-array>
+    <string-array name="cases_grammar">
+        <item>Dumating si LINA.</item>
+        <item>Nasa mesa ang LAPIS.</item>
+        <item>Matahimik ang BAYAN.</item>
+        <item>Inalagaan nila ang PUSA.</item>
+        <item>Mahalaga ang KALAYAAN.</item>
+        <item>SIYA ang nanguna.</item>
+        <item>KAMI ang maghahanda.</item>
+        <item>Tinawag KO ang kapatid ko.</item>
+        <item>KAYO ang susunod.</item>
+        <item>Sila ang nagdala NITO.</item>
+        <item>TUMAKBO ang bata.</item>
+        <item>NAGBABASA si Lino.</item>
+        <item>MAGTATANIM kami bukas.</item>
+        <item>UMULAN kagabi.</item>
+        <item>BINUKSAN ni Ana ang pinto.</item>
+        <item>MATAAS ang puno.</item>
+        <item>MABAIT ang kapitbahay.</item>
+        <item>MAALIWALAS ang silid.</item>
+        <item>Bumili ako ng PULANG payong.</item>
+        <item>MATAMIS ang mangga.</item>
+    </string-array>
+    <string name="set_english">English • Sentence purpose</string>
+    <string name="ask_english">What is the primary function of this sentence?</string>
+    <string-array name="choices_english">
+        <item>Narrate</item>
+        <item>Inform</item>
+        <item>Instruct</item>
+        <item>Persuade</item>
+    </string-array>
+    <string-array name="why_english">
+        <item>The sentence recounts events in sequence.</item>
+        <item>The writer presents information about a subject.</item>
+        <item>The reader is given a step to perform.</item>
+        <item>A reason is offered to win support for an action.</item>
+    </string-array>
+    <string-array name="cases_english">
+        <item>I woke up, packed my bag and ran to school.</item>
+        <item>First we sailed to Cebu, then we drove home.</item>
+        <item>When the lights faded, the audience fell silent.</item>
+        <item>After the bell rang, Liza walked out.</item>
+        <item>I opened the envelope and found a key.</item>
+        <item>The library contains six reading rooms.</item>
+        <item>A triangle has three sides.</item>
+        <item>The museum opens at nine.</item>
+        <item>The survey included forty students.</item>
+        <item>Each kit contains a pencil and a ruler.</item>
+        <item>Fold the paper along the dotted line.</item>
+        <item>Enter your name in the first box.</item>
+        <item>Stir the mixture for two minutes.</item>
+        <item>Press the green button to start.</item>
+        <item>Underline the subject of each sentence.</item>
+        <item>Support the library because every child deserves books.</item>
+        <item>Vote for our plan to keep the park clean.</item>
+        <item>Choose reusable bags to reduce waste.</item>
+        <item>Join our reading club to build confidence.</item>
+        <item>Back the proposal so more children can attend.</item>
+    </string-array>
+    <string name="set_profession">Teaching profession • PPST</string>
+    <string name="ask_profession">Which PPST domain is the main focus?</string>
+    <string-array name="choices_profession">
+        <item>Content knowledge and pedagogy</item>
+        <item>Learning environment</item>
+        <item>Assessment and reporting</item>
+        <item>Personal growth and professional development</item>
+    </string-array>
+    <string-array name="why_profession">
+        <item>Domain 1 concerns subject knowledge and ways of teaching it.</item>
+        <item>Domain 2 covers classroom safety, routines and participation.</item>
+        <item>Domain 5 concerns evidence of progress, feedback and reporting.</item>
+        <item>Domain 7 includes reflection and continuing development as a teacher.</item>
+    </string-array>
+    <string-array name="cases_profession">
+        <item>Model fraction multiplication</item>
+        <item>Connect physics to mathematics</item>
+        <item>Use evidence-based reading strategies</item>
+        <item>Teach scientific vocabulary accurately</item>
+        <item>Use questions to develop critical thinking</item>
+        <item>Set up safe walking paths</item>
+        <item>Establish classroom routines</item>
+        <item>Encourage respectful discussion</item>
+        <item>Manage disruptive behavior constructively</item>
+        <item>Organize seating for group work</item>
+        <item>Design a scoring rubric</item>
+        <item>Report progress to families</item>
+        <item>Analyze quiz results</item>
+        <item>Give feedback on essays</item>
+        <item>Monitor achievement across terms</item>
+        <item>Set a professional growth goal</item>
+        <item>Reflect on teaching habits</item>
+        <item>Write a personal teaching philosophy</item>
+        <item>Review personal training needs</item>
+        <item>Build a professional learning network</item>
+    </string-array>
+    <string name="set_planning">Curriculum • Lesson design</string>
+    <string name="ask_planning">Which part of the lesson is specified?</string>
+    <string-array name="choices_planning">
+        <item>Objective</item>
+        <item>Learning resource</item>
+        <item>Learning procedure</item>
+        <item>Reflection</item>
+    </string-array>
+    <string-array name="why_planning">
+        <item>It describes an expected learner performance.</item>
+        <item>The description names materials for instruction.</item>
+        <item>It describes how the lesson unfolds.</item>
+        <item>The teacher looks back on the lesson to improve future instruction.</item>
+    </string-array>
+    <string-array name="cases_planning">
+        <item>By the end, learners can justify a claim.</item>
+        <item>Target skill is to compare two maps.</item>
+        <item>Pupils should be able to classify rocks.</item>
+        <item>Expected outcome is an accurate oral summary.</item>
+        <item>Learners will be able to solve a proportion.</item>
+        <item>A set of fraction strips</item>
+        <item>An atlas and a globe</item>
+        <item>A captioned video clip</item>
+        <item>A multilingual glossary</item>
+        <item>Recycled cardboard models</item>
+        <item>Pairs rehearse before sharing.</item>
+        <item>The teacher models a solution first.</item>
+        <item>Groups rotate through stations.</item>
+        <item>Start by recalling yesterday’s story.</item>
+        <item>Demonstrate folding before guided practice.</item>
+        <item>After class I noted why the model worked.</item>
+        <item>I realized my directions confused the group.</item>
+        <item>I recorded what I would change next time.</item>
+        <item>Looking back, I gave too little wait time.</item>
+        <item>I identified which strategy helped most today.</item>
+    </string-array>
+    <string name="set_learning">Learners • Behavior and consequences</string>
+    <string name="ask_learning">Classify the observed change in behavior. These are examples for analysis.</string>
+    <string-array name="choices_learning">
+        <item>Positive reinforcement</item>
+        <item>Negative reinforcement</item>
+        <item>Positive punishment</item>
+        <item>Negative punishment</item>
+    </string-array>
+    <string-array name="why_learning">
+        <item>Something is added and the behavior increases.</item>
+        <item>Something unpleasant stops and the behavior increases.</item>
+        <item>A consequence is added and the behavior decreases.</item>
+        <item>A valued benefit is removed and the behavior decreases.</item>
+    </string-array>
+    <string-array name="cases_learning">
+        <item>Praise follows sharing. Sharing increases.</item>
+        <item>Points follow practice. Practice increases.</item>
+        <item>A badge follows attendance. Attendance rises.</item>
+        <item>Applause follows singing. Singing increases.</item>
+        <item>Attention follows shouting. Shouting increases.</item>
+        <item>Buckling stops a buzzer. Buckling increases.</item>
+        <item>Closing the window blocks noise. Closing increases.</item>
+        <item>Submitting ends reminders. Submissions increase.</item>
+        <item>Using shade stops glare. Shade use increases.</item>
+        <item>Tidying stops complaints. Tidying increases.</item>
+        <item>A warning follows speeding. Speeding decreases.</item>
+        <item>A fine follows littering. Littering drops.</item>
+        <item>An alarm follows a wrong keypress. Errors decrease.</item>
+        <item>A penalty fee follows late returns. Delays decrease.</item>
+        <item>A reprimand follows interruption. Interruptions decrease.</item>
+        <item>Cheating costs game points. Cheating decreases.</item>
+        <item>Interruptions cost a turn. Interruptions fall.</item>
+        <item>Fouling costs playing time. Fouls decrease.</item>
+        <item>Misuse costs borrowing privileges. Misuse falls.</item>
+        <item>Breaking rules costs a bonus. Violations drop.</item>
+    </string-array>
+    <string name="set_field">Field study • Observation journal</string>
+    <string name="ask_field">What is the main function of this internship entry?</string>
+    <string-array name="choices_field">
+        <item>Record evidence</item>
+        <item>Interpret evidence</item>
+        <item>Seek mentor input</item>
+        <item>Plan a change</item>
+    </string-array>
+    <string-array name="why_field">
+        <item>It records a visible action or count without assigning a cause.</item>
+        <item>A possible reason is proposed and needs checking.</item>
+        <item>The intern requests feedback from a cooperating teacher.</item>
+        <item>It specifies a concrete action for a later lesson.</item>
+    </string-array>
+    <string-array name="cases_field">
+        <item>Six pupils raised their hands.</item>
+        <item>The teacher waited five seconds.</item>
+        <item>Three groups finished on time.</item>
+        <item>Two pupils asked for examples.</item>
+        <item>The class read in pairs.</item>
+        <item>The silence may reflect uncertainty.</item>
+        <item>The example may have reduced confusion.</item>
+        <item>The pace might explain the unfinished work.</item>
+        <item>Peer support may explain the improvement.</item>
+        <item>The small print may have slowed reading.</item>
+        <item>Ma’am, how could I improve my pacing?</item>
+        <item>Sir, could you review my rubric?</item>
+        <item>Mentor, what did you notice about my questioning?</item>
+        <item>Ma’am, which transition should I revise?</item>
+        <item>Sir, how clear were my directions?</item>
+        <item>Tomorrow I will shorten the introduction.</item>
+        <item>Next time I will enlarge the diagram.</item>
+        <item>I will add a pause after each question.</item>
+        <item>I will model one more example next class.</item>
+        <item>I will assign rotating roles tomorrow.</item>
+    </string-array>
+    <string name="set_discount">Math • Discounts</string>
+    <string name="ask_discount">A book costs ₱%1$d. What is the price in pesos after a %2$d%% discount?</string>
+    <string name="why_discount">Subtract the discount from the original price.</string>
+    <string name="set_unitcost">Math • Unit rates</string>
+    <string name="ask_unitcost">If %1$d notebooks cost ₱%2$d, how many pesos will %3$d cost at the same rate?</string>
+    <string name="why_unitcost">Divide by the original quantity before scaling up.</string>
+    <string name="set_area">Math • Area</string>
+    <string name="ask_area">A triangular plot has a base of %1$d m and perpendicular height of %2$d m. Find its area in m².</string>
+    <string name="why_area">Multiply base by height and halve the product.</string>
+    <string name="set_fence">Math • Perimeter</string>
+    <string name="ask_fence">A rectangular garden is %1$d m by %2$d m. How many meters of fencing are needed if a %3$d m gate is left open?</string>
+    <string name="why_fence">Add all four sides then subtract the gate width once.</string>
+    <string name="set_equation">Math • Linear equations</string>
+    <string name="ask_equation">Find x if %1$dx + %2$d = %3$d.</string>
+    <string name="why_equation">Subtract the constant from both sides then divide by the coefficient.</string>
+    <string name="set_speed">Science • Average speed</string>
+    <string name="ask_speed">A boat covers %1$d km in %2$d hours including stops. What is its average speed in km/h?</string>
+    <string name="why_speed">Use the total distance and the full elapsed time.</string>
+    <string name="set_density">Science • Density</string>
+    <string name="ask_density">A sample has mass %1$d g and volume %2$d cm³. Find its density in g/cm³.</string>
+    <string name="why_density">Density is mass per unit volume.</string>
+    <string name="set_mean">Assessment • Mean</string>
+    <string name="ask_mean">Four quiz scores are %1$d, %2$d, %3$d and %4$d. What is their arithmetic mean?</string>
+    <string name="why_mean">Divide the sum by the number of scores.</string>
+    <string name="set_median">Assessment • Median</string>
+    <string name="ask_median">Find the median of the scores %1$d, %2$d, %3$d, %4$d and %5$d.</string>
+    <string name="why_median">Arrange the five scores in order. Choose the third value.</string>
+    <string name="set_target">Assessment • Missing score</string>
+    <string name="ask_target">The first three scores are %1$d, %2$d and %3$d. What fourth score gives a mean of %4$d with equal weights?</string>
+    <string name="why_target">Multiply the target mean by four then subtract the known scores.</string>
+    <string name="ref_purdue" translatable="false">Purdue OWL</string>
+    <string name="ref_deped" translatable="false">DepEd • Mga Uri ng Teksto</string>
+    <string name="ref_grammar" translatable="false">DepEd • Bahagi ng Pananalita</string>
+    <string name="ref_loc" translatable="false">Library of Congress</string>
+    <string name="ref_nhcp" translatable="false">NHCP • José Rizal</string>
+    <string name="ref_un" translatable="false">UN • Sustainable Development Goals</string>
+    <string name="ref_nga" translatable="false">National Gallery of Art</string>
+    <string name="ref_ethics" translatable="false">OpenStax • Ethics §9.4</string>
+    <string name="ref_care" translatable="false">OpenStax • Ethics §9.6</string>
+    <string name="ref_memory" translatable="false">OpenStax • Psychology §8.1</string>
+    <string name="ref_operant" translatable="false">OpenStax • Psychology §6.3</string>
+    <string name="ref_ppst" translatable="false">DepEd • PPST</string>
+    <string name="ref_plan" translatable="false">DepEd • DO 42, s. 2016</string>
+    <string name="ref_algebra" translatable="false">OpenStax • Elementary Algebra §3</string>
+    <string name="ref_physics" translatable="false">OpenStax • Physics §2</string>
+    <string name="ref_chem" translatable="false">OpenStax • Chemistry §1.4</string>
+    <string name="ref_stats" translatable="false">OpenStax • Statistics §2.5</string>
+</resources>

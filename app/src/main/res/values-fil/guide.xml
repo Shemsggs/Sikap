@@ -1,0 +1,26 @@
+<resources>
+    <string name="guide_title">Gabay sa pagre-review para sa LEPT</string>
+    <string name="guide_note">Piling paksa mula sa TOS 2025. Gawa ng AI ang mga tala at kailangan pa ng pagsusuri ng guro. Walang pag-endorso mula sa PRC. Mababasa offline ang mga tala. Kailangan ng internet para sa mga link at maaaring kailanganing mag-sign in sa DepEd.</string>
+    <string name="guide_tos">PRC • Table of Specifications 2025 (PDF)</string>
+    <string name="guide_failed">Hindi mabuksan ang sanggunian. Suriin ang browser at subukan muli.</string>
+    <string name="guide_general">Pangkalahatang Edukasyon · Elementarya at Sekondarya</string>
+    <string name="summary_title">Ingles · Tumpak na pagbubuod</string>
+    <string name="summary_body">“Pupils planted ten seeds. Six sprouted. The class plans to test a new soil mix.” Isama sa buod ang resulta at susunod na hakbang. Plano pa lang ang pagsubok sa bagong timpla ng lupa kaya wala pang batayan na mas mabisa ito.</string>
+    <string name="summary_link">DepEd • Pagbubuod ng mahahalagang impormasyon</string>
+    <string name="history_title">Kasaysayan · Pagbasa ng panandang pangkasaysayan</string>
+    <string name="history_body">Ayon sa pananda sa Dapitan, umalis si Rizal patungong Maynila noong Hulyo 31, 1896. Taong 1998 ang petsa ng pananda. Sa timeline, ilagay ang pag-alis sa 1896 at ang paggunita rito sa 1998.</string>
+    <string name="history_link">NHCP • Pananda ni Rizal sa Dapitan</string>
+    <string name="wind_title">Agham · Pag-unawa sa babala sa hangin</string>
+    <string name="wind_body">Ipinapakita ng signal ang inaasahang lakas ng hangin sa isang lugar at kung kailan ito posibleng maranasan. Maaaring magkaiba ang signal sa dalawang bayan kahit iisa ang bagyo. Para maihambing ang inaasahang dami ng ulan, tingnan ang pagtataya sa pag-ulan.</string>
+    <string name="wind_link">PAGASA • Mga signal ng hangin sa bagyo</string>
+    <string name="fraction_title">Matematika · Magkasinghalagang fraction</string>
+    <string name="fraction_body">Sa 30 punla, 12 ang nagkaroon ng bagong dahon. Kung tig-aanim ang bawat pangkat, katumbas ito ng dalawa sa limang pangkat. Kaya 12/30 = 2/5. Parehong hinati sa 6 ang dalawang bilang kaya nanatili ang proporsiyon. Tanging 1 ang karaniwang positibong salik ng 2 at 5.</string>
+    <string name="fraction_link">DepEd • Pagpapasimple ng fraction</string>
+    <string name="guide_professional">Propesyonal na Edukasyon · Elementarya</string>
+    <string name="plan_title">Pagpaplano · Iangkop ang gawain sa layunin</string>
+    <string name="plan_body">Kung paghahambing ng fraction ang layunin, ipalagay ang 2/5 at 3/5 sa iisang number line at ipaliwanag kung alin ang mas malaki. Kulang ang pagtukoy lang sa numerator para makita kung kaya nilang maghambing.</string>
+    <string name="plan_link">DepEd • Kautusan Blg. 42, s. 2016 (PDF)</string>
+    <string name="assess_title">Pagtataya · Gamitin ang pagkakamali sa pagtuturo</string>
+    <string name="assess_body">Sabi ng bata, mas malaki ang 1/8 kaysa 1/4 dahil mas malaki ang 8 sa 4. Gumamit ng dalawang magkasinghabang piraso ng papel. Hatiin ang isa sa walong pantay na bahagi at ang isa sa apat. Ihambing ang tig-isang bahagi. Ipasubok ang 1/3 at 1/6 at pakinggan kung nagbago ang paliwanag niya.</string>
+    <string name="assess_link">DepEd • Kautusan Blg. 8, s. 2015 (PDF)</string>
+</resources>

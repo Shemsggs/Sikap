@@ -1,0 +1,68 @@
+<resources>
+    <string name="practice_topic">Practice this topic (%1$d)</string>
+    <string name="practice_disclaimer">Unverified AI practice • Excluded from verified mastery</string>
+    <string name="question_evidence">A library extended its hours for a month. Evening visits doubled. The librarian will survey visitors next week. Which summary stays within the evidence?</string>
+    <string-array name="options_evidence">
+        <item>The survey explains the increase.</item>
+        <item>More visitors passed their exams.</item>
+        <item>Longer hours doubled the book collection.</item>
+        <item>Evening visits doubled during the trial. Feedback is still pending.</item>
+    </string-array>
+    <string name="rationale_evidence">The count measures visits. The survey has yet to take place, so the reasons for the increase remain unknown.</string>
+    <string name="question_departure">A Dapitan marker installed in 1998 records that Rizal left for Manila on July 31, 1896. Which entry belongs in a timeline of his travels?</string>
+    <string-array name="options_departure">
+        <item>1896 — Arrival in Dapitan</item>
+        <item>1896 — Departure from Dapitan</item>
+        <item>1998 — Departure for Manila</item>
+        <item>1998 — Arrival in Dapitan</item>
+    </string-array>
+    <string name="rationale_departure">July 31, 1896 dates the journey from Dapitan. The year 1998 dates the marker that commemorates it.</string>
+    <string name="question_witness">A student wants a firsthand account of a voyage in 1896. Which source should the student examine first?</string>
+    <string-array name="options_witness">
+        <item>A textbook printed in 2010</item>
+        <item>A commemorative marker installed in 1998</item>
+        <item>An authenticated diary written aboard the ship by a passenger</item>
+        <item>A contemporary novel about an imaginary ship</item>
+    </string-array>
+    <string name="rationale_witness">A passenger experienced the voyage directly. Check the diary against other records because one witness may miss events.</string>
+    <string name="question_rainfall">Two towns have the same wind signal. Which information would help a class compare how much rain each town may receive tomorrow?</string>
+    <string-array name="options_rainfall">
+        <item>Rainfall forecasts for both towns</item>
+        <item>The name of the cyclone</item>
+        <item>The time each wind signal was issued</item>
+        <item>The number of previous storms</item>
+    </string-array>
+    <string name="rationale_rainfall">A rainfall forecast estimates precipitation. A wind signal alone cannot establish that the towns will receive equal rainfall.</string>
+    <string name="question_forecast">A weather bulletin places two provinces under different wind signals for one cyclone. What does this tell a reader?</string>
+    <string-array name="options_forecast">
+        <item>There must be two cyclones.</item>
+        <item>Both provinces will receive identical rainfall.</item>
+        <item>The cyclone has already crossed both provinces.</item>
+        <item>Expected wind conditions can vary by location.</item>
+    </string-array>
+    <string name="rationale_forecast">A signal describes wind expected in a specified area. Locations affected by one cyclone can have different wind forecasts.</string>
+    <string name="question_ratio">Of 42 learners, 18 walk to school. What fraction walk to school, in lowest terms?</string>
+    <string-array name="options_ratio">
+        <item>3/7</item>
+        <item>6/14</item>
+        <item>7/3</item>
+        <item>3/4</item>
+    </string-array>
+    <string name="rationale_ratio">Divide 18 and 42 by their greatest common factor, 6. The result is 3/7. The equivalent fraction 6/14 can still be reduced.</string>
+    <string name="question_alignment">The objective is to justify a comparison of two fractions. Which task best measures it?</string>
+    <string-array name="options_alignment">
+        <item>Copy the definition of a denominator.</item>
+        <item>Name the numerator of each fraction.</item>
+        <item>Mark both fractions on one number line and explain their order.</item>
+        <item>Recite the multiplication table.</item>
+    </string-array>
+    <string name="rationale_alignment">Locating the fractions shows their order. Explaining the positions supplies the justification required by the objective.</string>
+    <string name="question_feedback">A learner writes 12/20 = 3/20 after dividing only the numerator by four. Which feedback best supports immediate revision?</string>
+    <string-array name="options_feedback">
+        <item>Write more neatly next time.</item>
+        <item>You divided 12 by four. What must happen to 20 to keep the same value?</item>
+        <item>Memorize all the answers on the page.</item>
+        <item>This item will count toward your grade.</item>
+    </string-array>
+    <string name="rationale_feedback">The prompt identifies the step already taken and invites the learner to divide the denominator by four too, giving 3/5.</string>
+</resources>

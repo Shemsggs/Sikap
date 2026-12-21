@@ -1,0 +1,68 @@
+<resources>
+    <string name="practice_topic">Magsanay sa paksang ito (%1$d)</string>
+    <string name="practice_disclaimer">Hindi pa beripikadong pagsasanay mula sa AI • Hindi kasama sa beripikadong mastery</string>
+    <string name="question_evidence">Isang buwan na pinahaba ng aklatan ang oras ng serbisyo. Dumoble ang pagbisita sa gabi. Sa susunod na linggo pa magsasarbey ang librarian. Aling buod ang suportado ng datos?</string>
+    <string-array name="options_evidence">
+        <item>Ipinaliwanag ng sarbey ang pagdami ng bisita.</item>
+        <item>Mas maraming bisita ang pumasa sa pagsusulit.</item>
+        <item>Dumoble ang koleksiyon ng aklat dahil sa mas mahabang oras.</item>
+        <item>Dumoble ang pagbisita sa gabi habang sinusubok ang bagong oras. Hinihintay pa ang puna ng mga bisita.</item>
+    </string-array>
+    <string name="rationale_evidence">Pagbisita ang binilang. Dahil hindi pa nagaganap ang sarbey, hindi pa alam ang dahilan ng pagdami nito.</string>
+    <string name="question_departure">Ayon sa panandang inilagay sa Dapitan noong 1998, umalis si Rizal patungong Maynila noong Hulyo 31, 1896. Alin ang ilalagay sa talaan ng mga paglalakbay niya?</string>
+    <string-array name="options_departure">
+        <item>1896 — Pagdating sa Dapitan</item>
+        <item>1896 — Pag-alis sa Dapitan</item>
+        <item>1998 — Pag-alis patungong Maynila</item>
+        <item>1998 — Pagdating sa Dapitan</item>
+    </string-array>
+    <string name="rationale_departure">Hulyo 31, 1896 ang petsa ng pag-alis sa Dapitan. Taong 1998 inilagay ang pananda bilang paggunita rito.</string>
+    <string name="question_witness">Naghahanap ang mag-aaral ng salaysay ng mismong nakaranas ng paglalayag noong 1896. Alin ang dapat niyang suriin muna?</string>
+    <string-array name="options_witness">
+        <item>Aklat-aralin na inilimbag noong 2010</item>
+        <item>Panandang inilagay noong 1998</item>
+        <item>Talaarawang napatunayang isinulat ng pasahero habang nasa barko</item>
+        <item>Nobela tungkol sa isang kathang-isip na barko</item>
+    </string-array>
+    <string name="rationale_witness">Naranasan mismo ng pasahero ang paglalayag. Ihambing pa rin ang talaarawan sa ibang tala dahil maaaring may pangyayaring hindi niya nakita.</string>
+    <string name="question_rainfall">Magkapareho ang signal ng hangin sa dalawang bayan. Anong datos ang makatutulong upang maihambing ang inaasahang dami ng ulan bukas?</string>
+    <string-array name="options_rainfall">
+        <item>Taya ng dami ng ulan sa bawat bayan</item>
+        <item>Pangalan ng bagyo</item>
+        <item>Oras ng paglabas ng bawat signal</item>
+        <item>Bilang ng mga nakaraang bagyo</item>
+    </string-array>
+    <string name="rationale_rainfall">Ang pagtataya sa ulan ang nagbibigay ng inaasahang dami nito. Hindi sapat ang magkaparehong signal ng hangin upang masabing pareho rin ang dami ng ulan.</string>
+    <string name="question_forecast">Magkaiba ang signal ng hangin sa dalawang lalawigan para sa iisang bagyo. Ano ang ipinahihiwatig nito?</string>
+    <string-array name="options_forecast">
+        <item>Dalawa ang bagyo.</item>
+        <item>Magkapareho ang dami ng ulan sa mga lalawigan.</item>
+        <item>Nakatawid na ang bagyo sa dalawang lalawigan.</item>
+        <item>Maaaring magkaiba ang inaasahang hangin depende sa lugar.</item>
+    </string-array>
+    <string name="rationale_forecast">Para sa isang tiyak na lugar ang bawat signal. Maaaring magkaiba ang inaasahang hangin sa mga lugar na apektado ng iisang bagyo.</string>
+    <string name="question_ratio">Sa 42 mag-aaral, 18 ang naglalakad papuntang paaralan. Anong bahagi ang naglalakad kung isusulat sa pinakasimpleng anyo?</string>
+    <string-array name="options_ratio">
+        <item>3/7</item>
+        <item>6/14</item>
+        <item>7/3</item>
+        <item>3/4</item>
+    </string-array>
+    <string name="rationale_ratio">Hatiin ang 18 at 42 sa 6, ang pinakamalaking salik na pareho nila. Ang sagot ay 3/7. Katumbas din nito ang 6/14 ngunit maaari pa itong pasimplehin.</string>
+    <string name="question_alignment">Layunin ng aralin na maipaliwanag ang batayan ng paghahambing ng dalawang fraction. Aling gawain ang pinakaangkop?</string>
+    <string-array name="options_alignment">
+        <item>Kopyahin ang kahulugan ng denominator.</item>
+        <item>Tukuyin ang numerator ng bawat fraction.</item>
+        <item>Markahan ang dalawang fraction sa iisang number line at ipaliwanag ang pagkakasunod nito.</item>
+        <item>Bigkasin ang multiplication table.</item>
+    </string-array>
+    <string name="rationale_alignment">Makikita sa mga marka ang pagkakasunod ng mga fraction. Ang paliwanag sa posisyon ng mga marka ang hinihinging batayan ng paghahambing.</string>
+    <string name="question_feedback">Isinulat ng bata ang 12/20 = 3/20 matapos hatiin sa apat ang numerator lamang. Aling puna ang makatutulong upang maitama niya agad ito?</string>
+    <string-array name="options_feedback">
+        <item>Sumulat nang mas malinis sa susunod.</item>
+        <item>Hinati mo sa apat ang 12. Ano ang gagawin mo sa 20 para manatili ang halaga ng fraction?</item>
+        <item>Isaulo ang lahat ng sagot sa pahina.</item>
+        <item>Kasama ito sa grado mo.</item>
+    </string-array>
+    <string name="rationale_feedback">Tinukoy sa puna ang nagawang hakbang at ginabayan ang bata na hatiin din sa apat ang denominator. Makukuha ang 3/5.</string>
+</resources>

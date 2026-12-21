@@ -1,0 +1,580 @@
+<resources>
+    <string name="drill_bank">Bangko ng tanong • 500</string>
+    <string name="drill_intro">Pumili ng set na may 20 tanong. May 300 tanong sa pag-uuri at 200 bersiyon ng mga pagkukuwenta. Tantiya lamang ang antas ng hirap. Mabubuksan online ang sanggunian matapos sumagot.</string>
+    <string name="drill_base">Pangkalahatang Edukasyon</string>
+    <string name="drill_prof">Propesyonal na Edukasyon • Elementarya</string>
+    <string name="drill_easy">Madali</string>
+    <string name="drill_mid">Katamtaman</string>
+    <string name="drill_hard">Mahirap</string>
+    <string name="drill_correct">Tamang sagot — %1$s</string>
+    <string name="set_clauses">Ingles • Kayarian ng pangungusap</string>
+    <string name="ask_clauses">Ano ang kayarian ng pangungusap na ito?</string>
+    <string-array name="choices_clauses">
+        <item>Simple</item>
+        <item>Compound</item>
+        <item>Complex</item>
+        <item>Compound-complex</item>
+    </string-array>
+    <string-array name="why_clauses">
+        <item>May iisang sugnay na makapag-iisa kahit marami ang pandiwa o simuno.</item>
+        <item>May dalawang sugnay na makapag-iisa at walang sugnay na di-makapag-iisa.</item>
+        <item>May isang sugnay na makapag-iisa at may sugnay na di-makapag-iisa.</item>
+        <item>May dalawa o higit pang sugnay na makapag-iisa at may sugnay na di-makapag-iisa.</item>
+    </string-array>
+    <string-array name="cases_clauses">
+        <item>Mila reads aloud.</item>
+        <item>The tide rose and fell.</item>
+        <item>Lito and Anna shared a desk.</item>
+        <item>Before sunrise, the crew gathered quietly.</item>
+        <item>Carrying the books, Ben hurried home.</item>
+        <item>We waited, but nobody came.</item>
+        <item>The gate opened, and the pupils entered.</item>
+        <item>You may draw, or you may write.</item>
+        <item>The bell rang, yet the hall remained silent.</item>
+        <item>A storm approached, so we packed our tools.</item>
+        <item>I rested because I was tired.</item>
+        <item>When it rains, the path floods.</item>
+        <item>The painting that won depicts Manila.</item>
+        <item>Although the bus was late, we arrived on time.</item>
+        <item>Whoever finishes first may ring the bell.</item>
+        <item>When dawn broke, we rose and Luis cooked.</item>
+        <item>I stayed because it rained, but Mia left.</item>
+        <item>The team that won cheered, and we applauded.</item>
+        <item>If you call, I will answer and Tom will listen.</item>
+        <item>Lea sang while I played, and the crowd joined in.</item>
+    </string-array>
+    <string name="set_purpose">Filipino • Uri ng teksto</string>
+    <string name="ask_purpose">Ano ang pangunahing uri ng tekstong inilalarawan?</string>
+    <string-array name="choices_purpose">
+        <item>Naratibo</item>
+        <item>Impormatibo</item>
+        <item>Prosidyural</item>
+        <item>Persuweysib</item>
+    </string-array>
+    <string-array name="why_purpose">
+        <item>Nagsasalaysay ito ng magkakaugnay na pangyayari.</item>
+        <item>Pangunahing layunin nitong maglahad ng datos o kaalaman.</item>
+        <item>Nagbibigay ito ng mga hakbang upang makamit ang isang resulta.</item>
+        <item>Hinihikayat ang mambabasa na maniwala o kumilos.</item>
+    </string-array>
+    <string-array name="cases_purpose">
+        <item>Kuwento ng unang araw ni Pia sa paaralan</item>
+        <item>Salaysay ng paglalakbay ng isang mangingisda</item>
+        <item>Talaarawan tungkol sa pagkikita ng magkaibigan</item>
+        <item>Alamat ng pinagmulan ng isang lawa</item>
+        <item>Maikling kuwentong may tauhan at tunggalian</item>
+        <item>Ulat sa dami ng nagpatala bawat taon</item>
+        <item>Paliwanag sa pagbuo ng ulap</item>
+        <item>Tala ng populasyon sa bawat lalawigan</item>
+        <item>Artikulo tungkol sa mga bahagi ng selula</item>
+        <item>Paglalahad ng pagkakaiba ng klima at panahon</item>
+        <item>Sunod-sunod na hakbang sa paghahasik</item>
+        <item>Panuto sa pagbuo ng saranggola</item>
+        <item>Gabay sa pagsasauli ng hiniram na aklat</item>
+        <item>Resiping may pagkakasunod ng pagluluto</item>
+        <item>Manwal sa pagkabit ng baterya</item>
+        <item>Panawagang makilahok sa paglilinis</item>
+        <item>Editoryal na nangangatwirang dapat dagdagan ang aklat</item>
+        <item>Patalastas na nanghihikayat bumili</item>
+        <item>Liham na humihiling ng suporta sa proyekto</item>
+        <item>Talumpating nanghihikayat bumoto sa kandidato</item>
+    </string-array>
+    <string name="set_evidence">Kasaysayan • Pagsuri ng tala</string>
+    <string name="ask_evidence">Ano ang ginagawa ng historyador sa talang ito?</string>
+    <string-array name="choices_evidence">
+        <item>Pagmamasid</item>
+        <item>Paghihinuha</item>
+        <item>Pagtatanong</item>
+        <item>Paghahambing ng mga tala</item>
+    </string-array>
+    <string-array name="why_evidence">
+        <item>Direktang nakikita sa dokumento ang detalye.</item>
+        <item>May mungkahing paliwanag na lampas sa nakikita.</item>
+        <item>Tinutukoy sa tanong ang kailangan pang siyasatin.</item>
+        <item>Gumagamit ng hiwalay na tala upang suriin ang pahayag.</item>
+    </string-array>
+    <string-array name="cases_evidence">
+        <item>Pula ang selyo ng liham.</item>
+        <item>May dalawang lagda sa petisyon.</item>
+        <item>Tinta ang ginamit sa pangalang Maynila sa mapa.</item>
+        <item>May guhit na pambura sa huling linya.</item>
+        <item>May nakatatak na petsa sa tabi ng pangalan.</item>
+        <item>Baka opisyal ang gamit dahil sa selyo.</item>
+        <item>Maaaring nagmamadali dahil bitin ang wakas.</item>
+        <item>Maaaring mayaman dahil mahal ang papel.</item>
+        <item>Posibleng may sensura dahil sa mga puwang.</item>
+        <item>Baka may ikalawang may-akda batay sa sulat-kamay.</item>
+        <item>Sino ang nagpagawa ng mapa?</item>
+        <item>Bakit binura ang pangalan?</item>
+        <item>Sino ang tumanggap ng telegrama?</item>
+        <item>Saan inilimbag ang kautusan?</item>
+        <item>Aling edisyon ang nauna?</item>
+        <item>Ihambing ang petsa sa talaarawan at tala ng daungan.</item>
+        <item>Itapat ang sensus sa tala ng parokya.</item>
+        <item>Ihambing ang balita sa liham ng saksi.</item>
+        <item>Suriin ang ruta gamit ang ibang mapa.</item>
+        <item>Ihambing ang resibo sa aklat ng gastos ng bayan.</item>
+    </string-array>
+    <string name="set_rizal">Rizal • Buhay at mga akda</string>
+    <string name="ask_rizal">Aling taon ang tugma sa pahiwatig mula sa talambuhay ng NHCP?</string>
+    <string-array name="choices_rizal">
+        <item>1861</item>
+        <item>1887</item>
+        <item>1891</item>
+        <item>1896</item>
+    </string-array>
+    <string-array name="why_rizal">
+        <item>Isinilang si Rizal noong Hunyo 19, 1861.</item>
+        <item>Ayon sa pananda, lumabas ang Noli Me Tangere noong 1887, apat na taon bago ang El Filibusterismo.</item>
+        <item>Lumabas ang El Filibusterismo noong 1891, limang taon bago siya namatay.</item>
+        <item>Binitay si Rizal noong Disyembre 30, 1896. Iniugnay ng pananda ang pagkamartir niya sa pag-usbong ng pagkabansa.</item>
+    </string-array>
+    <string-array name="cases_rizal">
+        <item>Kapanganakan ni José Rizal</item>
+        <item>Pangyayari noong Hunyo 19 na simula ng kanyang buhay</item>
+        <item>Unang taon ng buhay sa pananda</item>
+        <item>26 na taon bago lumabas ang Noli</item>
+        <item>30 taon bago ang El Filibusterismo</item>
+        <item>Pagkalathala ng Noli Me Tangere</item>
+        <item>Mas nauna sa dalawang nobelang nasa pananda</item>
+        <item>Nobelang inilathala apat na taon bago ang El Filibusterismo</item>
+        <item>Una sa dalawang nobelang naglantad ng kolonyal na pang-aapi</item>
+        <item>Nobelang lumabas siyam na taon bago ang pagbitay</item>
+        <item>Pagkalathala ng El Filibusterismo</item>
+        <item>Huling nobelang nakatala sa NHCP sa dalawa</item>
+        <item>Nobelang lumabas apat na taon pagkaraan ng Noli</item>
+        <item>Nobelang lumabas sa taong naging 30 si Rizal</item>
+        <item>Nobelang lumabas limang taon bago ang pagbitay</item>
+        <item>Pagbitay kay Rizal</item>
+        <item>Pangyayari noong Disyembre 30 sa pananda</item>
+        <item>Himagsikang binanggit sa pananda</item>
+        <item>Pagkamartir dalawang taon bago ideklara ang kalayaan</item>
+        <item>Huling taon ng buhay na inilarawan sa pananda</item>
+    </string-array>
+    <string name="set_needs">Mga isyung pandaigdig • Pangangailangan</string>
+    <string name="ask_needs">Aling layunin ng UN ang pinakatugma sa proyekto?</string>
+    <string-array name="choices_needs">
+        <item>Walang gutom</item>
+        <item>De-kalidad na edukasyon</item>
+        <item>Malinis na tubig at sanitasyon</item>
+        <item>Abot-kaya at malinis na enerhiya</item>
+    </string-array>
+    <string-array name="why_needs">
+        <item>Saklaw ng Layunin 2 ang pagkain, nutrisyon at napapanatiling pagsasaka.</item>
+        <item>Itinataguyod ng Layunin 4 ang pag-aaral para sa lahat sa buong buhay.</item>
+        <item>Kasama sa Layunin 6 ang ligtas na tubig at sanitasyon.</item>
+        <item>Saklaw ng Layunin 7 ang abot-kaya at napapanatiling enerhiya.</item>
+    </string-array>
+    <string-array name="cases_needs">
+        <item>Pagkain sa paaralan</item>
+        <item>Imbakan ng binhi para sa pagkain</item>
+        <item>Nutrisyon ng sanggol</item>
+        <item>Imbak na bigas ng komunidad</item>
+        <item>Pagsasaka ng pananim na matibay sa tagtuyot</item>
+        <item>Klase sa pagbasa para sa matatanda</item>
+        <item>Aklat na magagamit ng may kapansanan</item>
+        <item>Pagsasanay ng guro</item>
+        <item>Libreng matrikula sa preschool</item>
+        <item>Iskolarship para sa batang taga-bukid</item>
+        <item>Pansala ng tubig sa nayon</item>
+        <item>Pampublikong palikuran</item>
+        <item>Paglilinis ng maruming tubig mula sa alkantarilya</item>
+        <item>Protektadong balon ng inumin</item>
+        <item>Hugasan ng kamay sa paaralan</item>
+        <item>Ilaw na solar sa liblib na tahanan</item>
+        <item>Murang kuryente mula sa hangin</item>
+        <item>Matipid na lutuan</item>
+        <item>Lokal na grid mula sa renewable energy</item>
+        <item>Suportang pinansiyal para sa malinis na kuryente</item>
+    </string-array>
+    <string name="set_planet">Mga isyung pandaigdig • Kalikasan</string>
+    <string name="ask_planet">Aling SDG ang pinakatugma sa layunin?</string>
+    <string-array name="choices_planet">
+        <item>Responsableng pagkonsumo</item>
+        <item>Pagkilos para sa klima</item>
+        <item>Buhay sa karagatan</item>
+        <item>Buhay sa lupa</item>
+    </string-array>
+    <string-array name="why_planet">
+        <item>Saklaw ng Layunin 12 ang paggamit ng yaman at pagbawas ng basura.</item>
+        <item>Tinutugunan ng Layunin 13 ang pagbabago ng klima at pag-angkop dito.</item>
+        <item>Karagatan at yamang-dagat ang saklaw ng Layunin 14.</item>
+        <item>Pinangangalagaan ng Layunin 15 ang ekosistema at sari-saring buhay sa lupa.</item>
+    </string-array>
+    <string-array name="cases_planet">
+        <item>Iwasan ang pagsasayang ng pagkain</item>
+        <item>Kumpunihin ang sirang elektronika</item>
+        <item>Gamitin muli ang lalagyan</item>
+        <item>Bawasan ang balot ng produkto</item>
+        <item>Iresiklo ang lumang metal</item>
+        <item>Magplano para sa pagtaas ng dagat</item>
+        <item>Subaybayan ang greenhouse emissions</item>
+        <item>Ituro ang pag-angkop sa klima</item>
+        <item>Tayahin ang panganib ng pag-init sa hinaharap</item>
+        <item>Bumuo ng lokal na plano sa klima</item>
+        <item>Panumbalikin ang bahura</item>
+        <item>Pangalagaan ang pawikan</item>
+        <item>Pigilan ang ilegal na pangingisda sa dagat</item>
+        <item>Sukatin ang asido sa dagat</item>
+        <item>Magtatag ng santuwaryo sa dagat</item>
+        <item>Panumbalikin ang gubat sa bundok</item>
+        <item>Pangalagaan ang katutubong mamalya sa lupa</item>
+        <item>Pigilan ang ilegal na pagtotroso</item>
+        <item>Ibalik ang kalidad ng lupa</item>
+        <item>Gumawa ng daanan ng hayop sa gubat</item>
+    </string-array>
+    <string name="set_art">Sining • Mga elemento</string>
+    <string name="ask_art">Aling elemento ng sining ang binibigyang-diin?</string>
+    <string-array name="choices_art">
+        <item>Linya</item>
+        <item>Hugis</item>
+        <item>Kulay</item>
+        <item>Tekstura</item>
+    </string-array>
+    <string-array name="why_art">
+        <item>Sinusundan ng mata ang direksiyon at haba ng guhit.</item>
+        <item>May hangganan ang patag na espasyo.</item>
+        <item>Sa hue nakikilala ang pula, asul at iba pang kulay.</item>
+        <item>Maaaring magaspang, malambot o makinis ang pakiramdam o anyo ng ibabaw.</item>
+    </string-array>
+    <string-array name="cases_art">
+        <item>Tuloy-tuloy na guhit</item>
+        <item>Pasikut-sikot na kidlat</item>
+        <item>Magkakapantay na guhit ng lapis</item>
+        <item>Mahabang kurbadong tabas</item>
+        <item>Tuldok-tuldok na ruta sa mapa</item>
+        <item>Patag na ginupit na tatsulok</item>
+        <item>Bilog na silweta</item>
+        <item>Magkakabit na parisukat</item>
+        <item>Hugis-itlog na butas sa papel</item>
+        <item>Patag na padron ng bituin</item>
+        <item>Paglipat mula asul tungong berde</item>
+        <item>Pula sa dilaw</item>
+        <item>Maiinit na tonong kahel</item>
+        <item>Lilang mula sa pinaghalong pintura</item>
+        <item>Koleksiyon ng malalamig na asul</item>
+        <item>Magaspang na buhangin sa papel</item>
+        <item>Ipinintang anyong pelus</item>
+        <item>Makinis na pinakintab na bato</item>
+        <item>Nakaumbok na pintura</item>
+        <item>Magaspang na hinabing hibla</item>
+    </string-array>
+    <string name="set_ethics">Etika • Pangangatwiran</string>
+    <string name="ask_ethics">Aling pananaw ang pinakabatayan ng pangangatwiran?</string>
+    <string-array name="choices_ethics">
+        <item>Bunga</item>
+        <item>Tungkulin</item>
+        <item>Mabuting katangian</item>
+        <item>Pagkalinga</item>
+    </string-array>
+    <string-array name="why_ethics">
+        <item>Ang inaasahang epekto ang batayan ng pasya.</item>
+        <item>Paninindigan sa obligasyon ang batayan kahit walang pakinabang.</item>
+        <item>Ang sentro ay ang paghubog ng pagkatao.</item>
+        <item>Pangangailangan ng taong kaugnay ang batayan ng pagtugon.</item>
+    </string-array>
+    <string-array name="cases_ethics">
+        <item>Piliin ang planong pinakamaraming matutulungan.</item>
+        <item>Paliitin ang kabuuang pinsala.</item>
+        <item>Ihambing ang pakinabang ng bawat pasya.</item>
+        <item>Palakihin ang kabuuang kagalingan.</item>
+        <item>Ihanay ang mga patakaran ayon sa inaasahang resulta.</item>
+        <item>Tuparin ang pangako dahil obligasyon ito.</item>
+        <item>Magsabi ng totoo kahit mas kapaki-pakinabang ang pagsisinungaling.</item>
+        <item>Igalang ang karapatan kahit may kapalit.</item>
+        <item>Sundin ang tuntuning maipatutupad sa lahat.</item>
+        <item>Panatilihin ang lihim bilang tungkulin.</item>
+        <item>Linangin ang tapang sa pagsasanay.</item>
+        <item>Kumilos gaya ng mapagbigay na tao.</item>
+        <item>Ugaliin ang katapatan.</item>
+        <item>Hubugin ang mapagpasensiyang pagkatao.</item>
+        <item>Isipin ang gagawin ng taong marunong.</item>
+        <item>Tugunan ang pangangailangan ng umaasang kapatid.</item>
+        <item>Pakinggan ang malungkot na kaibigan upang mapanatili ang tiwala.</item>
+        <item>Tumugon sa pangangailangan ng batang inaalagaan.</item>
+        <item>Isaalang-alang ang pananagutan ng tagapag-alaga sa pamilya.</item>
+        <item>Isipin kung paano aalagaan ang napipintong masirang ugnayan.</item>
+    </string-array>
+    <string name="set_memory">Pag-unawa sa sarili • Memorya</string>
+    <string name="ask_memory">Aling proseso ng memorya ang pinakakitang-kita?</string>
+    <string-array name="choices_memory">
+        <item>Alaala ng karanasan</item>
+        <item>Alaala ng kaalaman</item>
+        <item>Alaala ng kasanayan</item>
+        <item>Panandaliang memorya</item>
+    </string-array>
+    <string-array name="why_memory">
+        <item>Sariling karanasan ang naaalala.</item>
+        <item>Kaalaman ang naaalala kahit di matukoy kung kailan ito natutuhan.</item>
+        <item>Naisasagawa ang nakasanayang kilos nang halos awtomatiko.</item>
+        <item>Saglit na iniingatan ang kaunting impormasyon para magamit agad.</item>
+    </string-array>
+    <string-array name="cases_memory">
+        <item>Unang araw ko sa klase</item>
+        <item>Sandali ng pagtanggap ko ng diploma</item>
+        <item>Biyahe ko sa Cebu noong Mayo</item>
+        <item>Araw na nakilala ko ang mentor ko</item>
+        <item>Una kong demonstrasyon sa pagtuturo</item>
+        <item>Pag-alam sa kabisera ng Japan</item>
+        <item>Pag-alam sa kahulugan ng photosynthesis</item>
+        <item>Pag-alam sa bilang ng gilid ng tatsulok</item>
+        <item>Pag-alam sa pangalan ng mga planeta</item>
+        <item>Pag-alam sa kahulugan ng salawikain</item>
+        <item>Kusang pagbabalanse sa bisikleta</item>
+        <item>Pagta-type nang di tumitingin</item>
+        <item>Nakasanayang pagtatali ng sintas</item>
+        <item>Kusang pagtugtog ng pamilyar na iskala</item>
+        <item>Paglangoy gamit ang sanay na galaw</item>
+        <item>Pagtanda sa bagong code hanggang mai-type</item>
+        <item>Pagtanda sa numero ng upuan nang ilang segundo</item>
+        <item>Pagtanda sa numero hanggang matawagan</item>
+        <item>Sandaling pagtanda sa bagong pangalan bago ulitin</item>
+        <item>Pagtanda sa pahina hanggang mabuklat ito</item>
+    </string-array>
+    <string name="set_grammar">Filipino • Bahagi ng pananalita</string>
+    <string name="ask_grammar">Anong bahagi ng pananalita ang salitang nakasulat sa malalaking titik?</string>
+    <string-array name="choices_grammar">
+        <item>Pangngalan</item>
+        <item>Panghalip</item>
+        <item>Pandiwa</item>
+        <item>Pang-uri</item>
+    </string-array>
+    <string-array name="why_grammar">
+        <item>Ito ang ngalan ng tao, lugar, bagay o konsepto.</item>
+        <item>Pumapalit ito sa pangngalan.</item>
+        <item>Nagsasaad ito ng kilos o pangyayari.</item>
+        <item>Inilalarawan nito ang pangngalan.</item>
+    </string-array>
+    <string-array name="cases_grammar">
+        <item>Dumating si LINA.</item>
+        <item>Nasa mesa ang LAPIS.</item>
+        <item>Matahimik ang BAYAN.</item>
+        <item>Inalagaan nila ang PUSA.</item>
+        <item>Mahalaga ang KALAYAAN.</item>
+        <item>SIYA ang nanguna.</item>
+        <item>KAMI ang maghahanda.</item>
+        <item>Tinawag KO ang kapatid ko.</item>
+        <item>KAYO ang susunod.</item>
+        <item>Sila ang nagdala NITO.</item>
+        <item>TUMAKBO ang bata.</item>
+        <item>NAGBABASA si Lino.</item>
+        <item>MAGTATANIM kami bukas.</item>
+        <item>UMULAN kagabi.</item>
+        <item>BINUKSAN ni Ana ang pinto.</item>
+        <item>MATAAS ang puno.</item>
+        <item>MABAIT ang kapitbahay.</item>
+        <item>MAALIWALAS ang silid.</item>
+        <item>Bumili ako ng PULANG payong.</item>
+        <item>MATAMIS ang mangga.</item>
+    </string-array>
+    <string name="set_english">Ingles • Layunin ng pangungusap</string>
+    <string name="ask_english">Ano ang pangunahing gamit ng pangungusap?</string>
+    <string-array name="choices_english">
+        <item>Magsalaysay</item>
+        <item>Magbigay ng impormasyon</item>
+        <item>Magbigay ng panuto</item>
+        <item>Manghikayat</item>
+    </string-array>
+    <string-array name="why_english">
+        <item>May pagkakasunod ang mga pangyayari.</item>
+        <item>Naglalahad ng kaalaman tungkol sa paksa.</item>
+        <item>May hakbang na ipinagagawa sa mambabasa.</item>
+        <item>May ibinibigay na dahilan upang makakuha ng suporta.</item>
+    </string-array>
+    <string-array name="cases_english">
+        <item>I woke up, packed my bag and ran to school.</item>
+        <item>First we sailed to Cebu, then we drove home.</item>
+        <item>When the lights faded, the audience fell silent.</item>
+        <item>After the bell rang, Liza walked out.</item>
+        <item>I opened the envelope and found a key.</item>
+        <item>The library contains six reading rooms.</item>
+        <item>A triangle has three sides.</item>
+        <item>The museum opens at nine.</item>
+        <item>The survey included forty students.</item>
+        <item>Each kit contains a pencil and a ruler.</item>
+        <item>Fold the paper along the dotted line.</item>
+        <item>Enter your name in the first box.</item>
+        <item>Stir the mixture for two minutes.</item>
+        <item>Press the green button to start.</item>
+        <item>Underline the subject of each sentence.</item>
+        <item>Support the library because every child deserves books.</item>
+        <item>Vote for our plan to keep the park clean.</item>
+        <item>Choose reusable bags to reduce waste.</item>
+        <item>Join our reading club to build confidence.</item>
+        <item>Back the proposal so more children can attend.</item>
+    </string-array>
+    <string name="set_profession">Propesyon • PPST</string>
+    <string name="ask_profession">Aling domain ng PPST ang pangunahing tinutukoy?</string>
+    <string-array name="choices_profession">
+        <item>Kaalaman at pagtuturo</item>
+        <item>Kapaligiran sa pagkatuto</item>
+        <item>Pagtataya at pag-uulat</item>
+        <item>Pag-unlad ng sarili at propesyon</item>
+    </string-array>
+    <string-array name="why_profession">
+        <item>Saklaw ng Domain 1 ang kaalaman sa asignatura at paraan ng pagtuturo.</item>
+        <item>Saklaw ng Domain 2 ang kaligtasan, gawain at pakikilahok sa klase.</item>
+        <item>Saklaw ng Domain 5 ang ebidensiya ng pag-unlad, puna at ulat.</item>
+        <item>Saklaw ng Domain 7 ang pagninilay at patuloy na pag-unlad ng guro.</item>
+    </string-array>
+    <string-array name="cases_profession">
+        <item>Ipakita ang pagpaparami ng fraction</item>
+        <item>Iugnay ang pisika sa matematika</item>
+        <item>Gumamit ng subok na paraan sa pagbasa</item>
+        <item>Ituro nang wasto ang mga terminong pang-agham</item>
+        <item>Linangin ang kritikal na pag-iisip sa pagtatanong</item>
+        <item>Maglaan ng ligtas na daanan</item>
+        <item>Magtakda ng regular na gawain sa silid</item>
+        <item>Itaguyod ang magalang na talakayan</item>
+        <item>Pangasiwaan nang maayos ang panggugulo</item>
+        <item>Ayusin ang upuan para sa pangkat</item>
+        <item>Bumuo ng rubrik sa pagmamarka</item>
+        <item>Iulat sa pamilya ang pag-unlad</item>
+        <item>Suriin ang resulta ng pagsusulit</item>
+        <item>Magbigay ng puna sa sanaysay</item>
+        <item>Subaybayan ang pagganap bawat markahan</item>
+        <item>Magtakda ng layuning propesyonal</item>
+        <item>Pagnilayan ang nakagawiang pagtuturo</item>
+        <item>Isulat ang sariling pilosopiya sa pagtuturo</item>
+        <item>Suriin ang sariling pangangailangan sa pagsasanay</item>
+        <item>Bumuo ng ugnayan para sa pagkatutong propesyonal</item>
+    </string-array>
+    <string name="set_planning">Kurikulum • Pagbuo ng aralin</string>
+    <string name="ask_planning">Aling bahagi ng aralin ang tinutukoy?</string>
+    <string-array name="choices_planning">
+        <item>Layunin</item>
+        <item>Kagamitan</item>
+        <item>Pamamaraan</item>
+        <item>Pagninilay</item>
+    </string-array>
+    <string-array name="why_planning">
+        <item>Inilalarawan ang inaasahang magagawa ng mag-aaral.</item>
+        <item>Kagamitang panturo ang binabanggit.</item>
+        <item>Inilalahad ang daloy ng pagtuturo.</item>
+        <item>Binabalikan ng guro ang aralin upang mapahusay ang susunod.</item>
+    </string-array>
+    <string-array name="cases_planning">
+        <item>Sa pagtatapos, kayang ipagtanggol ng bata ang pahayag.</item>
+        <item>Target na kasanayan ang paghahambing ng dalawang mapa.</item>
+        <item>Inaasahang makapag-uuri ng bato ang mga bata.</item>
+        <item>Inaasahang makapagbubuod nang wasto sa pagsasalita.</item>
+        <item>Inaasahang kayang lutasin ang proporsiyon.</item>
+        <item>Mga strip para sa fraction</item>
+        <item>Atlas at globo</item>
+        <item>Video na may nakasulat na diyalogo</item>
+        <item>Talasalitaan sa maraming wika</item>
+        <item>Modelo mula sa lumang karton</item>
+        <item>Mag-eensayo ang magkapareha bago magbahagi.</item>
+        <item>Magpapakita muna ng solusyon ang guro.</item>
+        <item>Lilipat ang mga pangkat sa bawat istasyon.</item>
+        <item>Simulan sa pag-alala sa kuwento kahapon.</item>
+        <item>Ipakita ang pagtitiklop bago magsanay.</item>
+        <item>Pagkatapos ng klase, itinala ko kung bakit mabisa ang modelo.</item>
+        <item>Napansin kong nalito ang pangkat sa panuto ko.</item>
+        <item>Itinala ko ang babaguhin ko sa susunod.</item>
+        <item>Naisip kong kulang ang oras ng paghihintay ko.</item>
+        <item>Tinukoy ko ang pinakanakatulong kong estratehiya ngayon.</item>
+    </string-array>
+    <string name="set_learning">Mag-aaral • Kilos at bunga</string>
+    <string name="ask_learning">Uriin ang pagbabago ng kilos. Mga halimbawa ito para sa pagsusuri.</string>
+    <string-array name="choices_learning">
+        <item>Positibong reinforcement</item>
+        <item>Negatibong reinforcement</item>
+        <item>Positibong punishment</item>
+        <item>Negatibong punishment</item>
+    </string-array>
+    <string-array name="why_learning">
+        <item>May idinagdag at dumalas ang kilos.</item>
+        <item>May di-kanais-nais na nawala at dumalas ang kilos.</item>
+        <item>May idinagdag na bunga at nabawasan ang kilos.</item>
+        <item>May nawalang pinahahalagahan at nabawasan ang kilos.</item>
+    </string-array>
+    <string-array name="cases_learning">
+        <item>Pinuri ang pagbabahagi. Dumalas ito.</item>
+        <item>Binigyan ng puntos ang pagsasanay. Dumalas ito.</item>
+        <item>May badge sa pagpasok. Dumalas ang pagpasok.</item>
+        <item>Pinalakpakan ang pagkanta. Dumalas ito.</item>
+        <item>Pinansin ang pagsigaw. Dumalas ito.</item>
+        <item>Nawawala ang tunog kapag nagbibigkis ng sinturon. Dumalas ang pagbibigkis.</item>
+        <item>Nawawala ang ingay sa pagsara ng bintana. Dumalas ang pagsara.</item>
+        <item>Tumitigil ang paalala sa pagpasa. Dumalas ang pagpasa.</item>
+        <item>Nawawala ang silaw sa paggamit ng lilim. Dumalas ang paggamit.</item>
+        <item>Nawawala ang reklamo kapag naglilinis. Dumalas ang paglilinis.</item>
+        <item>May babala matapos magpatakbo nang mabilis. Nabawasan ito.</item>
+        <item>May multa sa pagkakalat. Nabawasan ito.</item>
+        <item>May alarma sa maling pindot. Nabawasan ang mali.</item>
+        <item>May dagdag na bayad sa huling pagsasauli. Nabawasan ang pagkaantala.</item>
+        <item>Sinita ang pagsabat. Nabawasan ito.</item>
+        <item>Nabawasan ang puntos sa pandaraya. Nabawasan ang pandaraya.</item>
+        <item>Nawalan ng pagkakataon sa pagsabat. Nabawasan ang pagsabat.</item>
+        <item>Nabawasan ang oras sa laro dahil sa foul. Nabawasan ang foul.</item>
+        <item>Nawala ang pahintulot humiram sa maling paggamit. Nabawasan ang maling paggamit.</item>
+        <item>Inalis ang bonus sa paglabag. Nabawasan ang paglabag.</item>
+    </string-array>
+    <string name="set_field">Field study • Talaan ng obserbasyon</string>
+    <string name="ask_field">Ano ang pangunahing gamit ng talang ito sa internship?</string>
+    <string-array name="choices_field">
+        <item>Magtala ng ebidensiya</item>
+        <item>Bigyang-kahulugan</item>
+        <item>Humingi ng payo</item>
+        <item>Magplano ng pagbabago</item>
+    </string-array>
+    <string-array name="why_field">
+        <item>Kilos o bilang ang itinala nang walang hinuha sa dahilan.</item>
+        <item>Mungkahing dahilan ito na kailangan pang suriin.</item>
+        <item>Humihingi ng puna ang intern sa gurong gumagabay.</item>
+        <item>May tiyak na gagawin sa susunod na aralin.</item>
+    </string-array>
+    <string-array name="cases_field">
+        <item>Anim ang nagtaas ng kamay.</item>
+        <item>Limang segundo ang hinintay ng guro.</item>
+        <item>Tatlong pangkat ang natapos sa oras.</item>
+        <item>Dalawang bata ang humingi ng halimbawa.</item>
+        <item>Pares-pares na nagbasa ang klase.</item>
+        <item>Maaaring tanda ng pag-aalinlangan ang katahimikan.</item>
+        <item>Baka nakabawas sa kalituhan ang halimbawa.</item>
+        <item>Posibleng dahil sa bilis kaya di natapos.</item>
+        <item>Baka tulong ng kaklase ang dahilan ng pagbuti.</item>
+        <item>Baka pinabagal ng maliliit na letra ang pagbasa.</item>
+        <item>Ma’am, paano ko mapapabuti ang bilis ng pagtuturo?</item>
+        <item>Sir, maaari bang masuri ninyo ang rubrik ko?</item>
+        <item>Mentor, ano ang napansin ninyo sa pagtatanong ko?</item>
+        <item>Ma’am, aling paglipat ng gawain ang babaguhin ko?</item>
+        <item>Sir, gaano kalinaw ang mga panuto ko?</item>
+        <item>Bukas ay paiikliin ko ang panimula.</item>
+        <item>Sa susunod, palalakihin ko ang diyagram.</item>
+        <item>Maglalaan ako ng patlang matapos ang bawat tanong.</item>
+        <item>Magpapakita ako ng isa pang halimbawa sa susunod.</item>
+        <item>Magpapalit-palit ako ng tungkulin bukas.</item>
+    </string-array>
+    <string name="set_discount">Matematika • Diskuwento</string>
+    <string name="ask_discount">₱%1$d ang aklat. Ilang piso ang babayaran matapos ang %2$d%% na diskuwento?</string>
+    <string name="why_discount">Ibawas ang diskuwento mula sa orihinal na presyo.</string>
+    <string name="set_unitcost">Matematika • Presyo bawat isa</string>
+    <string name="ask_unitcost">Kung ₱%2$d ang %1$d kuwaderno, ilang piso ang %3$d sa parehong presyo bawat isa?</string>
+    <string name="why_unitcost">Hatiin sa orihinal na dami bago paramihin.</string>
+    <string name="set_area">Matematika • Lawak</string>
+    <string name="ask_area">Ang base ng tatsulok na lote ay %1$d m at ang perpendikular na taas ay %2$d m. Ilang m² ang lawak nito?</string>
+    <string name="why_area">Kunin ang kalahati ng produkto ng base at taas.</string>
+    <string name="set_fence">Matematika • Palibot</string>
+    <string name="ask_fence">Ang parihabang hardin ay %1$d m por %2$d m. Ilang metro ng bakod ang kailangan kung %3$d m ang puwang sa tarangkahan?</string>
+    <string name="why_fence">Pagsamahin ang apat na gilid at ibawas nang isang beses ang lapad ng tarangkahan.</string>
+    <string name="set_equation">Matematika • Linear na equation</string>
+    <string name="ask_equation">Hanapin ang x kung %1$dx + %2$d = %3$d.</string>
+    <string name="why_equation">Ibawas ang konstante sa magkabilang panig at hatiin sa koepisyente.</string>
+    <string name="set_speed">Agham • Bilis</string>
+    <string name="ask_speed">Bumiyahe ang bangka nang %1$d km sa loob ng %2$d oras kasama ang mga paghinto. Ano ang average na bilis sa km/h?</string>
+    <string name="why_speed">Gamitin ang kabuuang distansiya at buong oras ng biyahe.</string>
+    <string name="set_density">Agham • Densidad</string>
+    <string name="ask_density">May masang %1$d g at bolyum na %2$d cm³ ang sampol. Ano ang densidad sa g/cm³?</string>
+    <string name="why_density">Ang densidad ay masa sa bawat yunit ng bolyum.</string>
+    <string name="set_mean">Pagtataya • Mean</string>
+    <string name="ask_mean">Ang apat na marka ay %1$d, %2$d, %3$d at %4$d. Ano ang arithmetic mean?</string>
+    <string name="why_mean">Hatiin ang kabuuan sa bilang ng mga marka.</string>
+    <string name="set_median">Pagtataya • Median</string>
+    <string name="ask_median">Hanapin ang median ng mga markang %1$d, %2$d, %3$d, %4$d at %5$d.</string>
+    <string name="why_median">Ihanay ang limang marka mula sa pinakamababa. Piliin ang ikatlong halaga.</string>
+    <string name="set_target">Pagtataya • Kulang na marka</string>
+    <string name="ask_target">Ang unang tatlong marka ay %1$d, %2$d at %3$d. Anong ikaapat na marka ang magbibigay ng mean na %4$d kung pantay ang bigat?</string>
+    <string name="why_target">I-multiply sa apat ang target na mean at ibawas ang mga naunang marka.</string>
+</resources>

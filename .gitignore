@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+.idea/
+.android-sdk/
+.android-user/
+.gradle-user/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+debug.keystore
+.env
+.env.*
+!.env.example
+supabase/.temp/

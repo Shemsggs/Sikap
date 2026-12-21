@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SIKAP</string>
+    <string name="tagline" translatable="false">Magsikap ngayon. Magturo bukas.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+    <string name="home_description">Review for the Licensure Examination for Professional Teachers.</string>
+    <string name="open_study">Go to Study</string>
+    <string name="ai_unavailable">The AI tutor is unavailable while its service is being set up.</string>
+    <string name="progress_empty">Your completed practice sessions will appear here.</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_system">Use device setting</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_loading">Loading appearance settings…</string>
+    <string name="theme_read_failed">Couldn’t load appearance settings.</string>
+    <string name="theme_save_failed">Couldn’t save the theme. Choose it again to retry.</string>
+    <string name="retry">Try again</string>
+    <string name="set_up_study_profile">Set up study profile</string>
+    <string name="study_profile">Study profile</string>
+    <string name="guest_profile_note">Guest mode. Your study profile is saved on this device.</string>
+    <string name="elementary">Elementary</string>
+    <string name="secondary">Secondary</string>
+    <string name="degree_specialization">Degree and specialization</string>
+    <string name="target_date">Target exam date (optional)</string>
+    <string name="target_date_format">Use YYYY-MM-DD.</string>
+    <string name="daily_goal">Daily study goal in minutes</string>
+    <string name="daily_goal_range">Enter 5 to 240 minutes.</string>
+    <string name="profile_save">Save study profile</string>
+    <string name="profile_saving">Saving…</string>
+    <string name="profile_saved">Study profile saved.</string>
+    <string name="profile_save_failed">Couldn’t save your profile. Try saving it again.</string>
+    <string name="profile_read_failed">Couldn’t load your study profile.</string>
+    <string name="degree_with_specialization" translatable="false">%1$s · %2$s</string>
+    <string name="specialization_ece">Early Childhood Education</string>
+    <string name="specialization_sne">Special Needs Education</string>
+    <string name="specialization_english">English</string>
+    <string name="specialization_filipino">Filipino</string>
+    <string name="specialization_math">Mathematics</string>
+    <string name="specialization_science">Science</string>
+    <string name="specialization_social">Social Studies</string>
+    <string name="specialization_values">Values Education</string>
+    <string name="specialization_pe">Physical Education</string>
+    <string name="specialization_arts">Culture and Arts Education</string>
+    <string name="specialization_agri">Agriculture and Fishery Arts</string>
+    <string name="specialization_he">Home Economics</string>
+    <string name="specialization_ict">Information and Communication Technology</string>
+    <string name="specialization_ia">Industrial Arts</string>
+    <string name="specialization_tvted">Technical–Vocational Teacher Education</string>
+    <string name="sample_practice">Sample practice</string>
+    <string name="sample_practice_note">Try all 12 questions offline or choose a topic in the LEPT review guide. Includes unverified AI practice. Scores are excluded from verified mastery.</string>
+    <string name="sample_practice_history">Sample practice history</string>
+    <string name="practice_history_note">This device stores your sample practice answers, including repeats.</string>
+    <string name="start_practice">Start practice</string>
+    <string name="done">Done</string>
+    <string name="practice_result">%1$d correct out of %2$d answered</string>
+    <string name="question_position">Question %1$d of %2$d</string>
+    <string name="answer_correct">Correct</string>
+    <string name="answer_incorrect">Incorrect</string>
+    <string name="view_result">View result</string>
+    <string name="next_question">Next question</string>
+    <string name="practice_save_failed">Couldn’t save this answer. Try again.</string>
+    <string name="practice_read_failed">Couldn’t load your practice history.</string>
+    <string name="check_answer">Check answer</string>
+    <string name="exit_practice">Exit practice</string>
+    <string name="question_fraction">A learner reads 18 pages of a 24-page booklet. What fraction of the booklet has the learner read in lowest terms?</string>
+    <string name="rationale_fraction">Divide the numerator and denominator of 18/24 by 6 to get 3/4.</string>
+    <string name="question_reading">A class garden was watered every morning, but two planters dried out by noon. The class tested whether moving them into shade would help. Which statement is the best summary?</string>
+    <string name="rationale_reading">The best summary states the problem and the class’s response without claiming an outcome.</string>
+    <string name="question_formative">Halfway through a lesson on comparing fractions, many learners confuse numerator and denominator. What should the teacher do first?</string>
+    <string name="rationale_formative">A short check reveals the specific misunderstanding. The teacher can then adjust instruction while the lesson is still in progress.</string>
+    <string name="question_outcome">Which learning outcome can a teacher assess directly through student work?</string>
+    <string name="rationale_outcome">Comparing two strategies and explaining a choice produces observable evidence. The other outcomes describe broad intentions without a clear performance.</string>
+    <string-array name="options_fraction">
+        <item>2/3</item>
+        <item>3/4</item>
+        <item>4/5</item>
+        <item>6/7</item>
+    </string-array>
+    <string-array name="options_reading">
+        <item>The class stopped watering the garden.</item>
+        <item>The garden dried because the soil was too shallow.</item>
+        <item>The class tested shade to keep two planters from drying out.</item>
+        <item>Moving all the planters fixed the problem.</item>
+    </string-array>
+    <string-array name="options_formative">
+        <item>Ask for a quick comparison with reasons, then reteach the misconception.</item>
+        <item>Postpone feedback until the end of the quarter.</item>
+        <item>Continue to the next lesson on schedule.</item>
+        <item>Assign a grade based on the confusion.</item>
+    </string-array>
+    <string-array name="options_outcome">
+        <item>Understand problem solving.</item>
+        <item>Appreciate mathematics.</item>
+        <item>Know several strategies.</item>
+        <item>Compare two strategies and explain which one fits a given problem.</item>
+    </string-array>
+    <string name="flashcards">Flashcards</string>
+    <string name="back_to_study">Back to Study</string>
+    <string name="flashcards_read_failed">Couldn’t load your flashcards.</string>
+    <string name="flashcards_empty">You’ve reviewed all the cards due today.</string>
+    <string name="cards_due">Cards due today: %1$d</string>
+    <string name="flashcards_rate">How hard was it to recall the answer?</string>
+    <string name="card_again">Again</string>
+    <string name="card_hard">Hard</string>
+    <string name="card_good">Good</string>
+    <string name="card_easy">Easy</string>
+    <string name="flashcards_save_failed">Couldn’t save your review. Choose a rating again to retry.</string>
+    <string name="show_card_answer">Show answer</string>
+    <string name="target_today">Your target exam date is today.</string>
+    <string name="target_passed">Your target exam date has passed.</string>
+    <string name="daily_goal_summary">Daily study goal: %1$d min</string>
+    <string name="documents">Documents</string>
+    <string name="pdf_open_note">Choose a PDF to open in an installed viewer. SIKAP keeps no copy.</string>
+    <string name="pdf_choose">Choose PDF</string>
+    <string name="pdf_choose_viewer">Open with a PDF viewer</string>
+    <string name="pdf_viewer_missing">No installed app can open this PDF.</string>
+    <string name="pdf_open_failed">Couldn’t open this PDF. Choose the file again.</string>
+    <string name="pdf_picker_missing">The device file picker is unavailable.</string>
+    <plurals name="days_until_target">
+        <item quantity="one">%1$d day until your target date</item>
+        <item quantity="other">%1$d days until your target date</item>
+    </plurals>
+    <string name="account_title">Account</string>
+    <string name="account_unconfigured">Account services are unavailable on this build.</string>
+    <string name="account_signed_in_as">Signed in as %1$s</string>
+    <string name="account_sign_out">Sign out</string>
+    <string name="account_email">Email address</string>
+    <string name="account_code">Six-digit email code</string>
+    <string name="account_new_password">New password</string>
+    <string name="account_password">Password</string>
+    <string name="account_password_hint">Use at least 8 characters.</string>
+    <string name="account_sign_in">Sign in</string>
+    <string name="account_sign_up">Create account</string>
+    <string name="account_confirm">Confirm email</string>
+    <string name="account_send_recovery">Send a reset code</string>
+    <string name="account_reset">Reset password</string>
+    <string name="account_forgot">Forgot password?</string>
+    <string name="account_resend">Resend confirmation code</string>
+    <string name="account_back_sign_in">Back to sign in</string>
+    <string name="account_confirmation_sent">Check your email for a confirmation code.</string>
+    <string name="account_recovery_sent">If the address has an account, check your email for a reset code.</string>
+    <string name="account_password_reset">Password updated. Sign in with your new password.</string>
+    <string name="account_signed_out">Signed out.</string>
+    <string name="account_signed_out_local">Signed out from this device. The server session could not be ended.</string>
+    <string name="account_offline">Couldn’t reach the account service. Check your connection and try again.</string>
+    <string name="account_credentials_invalid">Check your email address and password.</string>
+    <string name="account_unconfirmed">Confirm your email address before you sign in.</string>
+    <string name="account_code_invalid">This code is invalid or expired. Check your email or request another code.</string>
+    <string name="account_password_weak">Choose a stronger password.</string>
+    <string name="account_session_expired">Your session expired. Sign in again.</string>
+    <string name="account_rate_limit">Too many requests. Wait a moment and try again.</string>
+    <string name="account_storage_failed">Couldn’t update secure session storage. Try again.</string>
+    <string name="account_request_failed">Couldn’t complete the account request. Check the details and try again.</string>
+    <string name="account_profile_note">Your study profile is saved to your account.</string>
+</resources>

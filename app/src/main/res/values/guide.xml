@@ -1,0 +1,26 @@
+<resources>
+    <string name="guide_title">LEPT review guide</string>
+    <string name="guide_note">Selected topics from the 2025 TOS. These AI-written notes await educator review and have no PRC endorsement. Read offline or go online to open sources. Some DepEd downloads may require sign-in.</string>
+    <string name="guide_tos">PRC • 2025 Table of Specifications (PDF)</string>
+    <string name="guide_failed">Unable to open the source. Check your browser and try again.</string>
+    <string name="guide_general">General Education · Elementary and Secondary</string>
+    <string name="summary_title">English · Keep a summary accurate</string>
+    <string name="summary_body">“Pupils planted ten seeds. Six sprouted. The class plans to test a new soil mix.” A summary should keep the result and the next step. Saying the new mix improved germination turns a plan into an unsupported conclusion.</string>
+    <string name="summary_link">DepEd • Summarizing key information</string>
+    <string name="history_title">History · Read a marker as evidence</string>
+    <string name="history_body">The Dapitan marker records that Rizal left for Manila on July 31, 1896. The marker itself dates to 1998. When building a timeline, use 1896 for the departure and 1998 for its commemoration.</string>
+    <string name="history_link">NHCP • Rizal marker in Dapitan</string>
+    <string name="wind_title">Science · Interpreting wind signals</string>
+    <string name="wind_body">A wind signal describes the winds expected in a particular area and how soon they may arrive. Two towns can have different signals during the same storm. To compare expected rainfall, look for a rainfall forecast.</string>
+    <string name="wind_link">PAGASA • Tropical cyclone wind signals</string>
+    <string name="fraction_title">Mathematics · Equivalent fractions</string>
+    <string name="fraction_body">Of 30 seedlings, 12 grew new leaves. Group the seedlings in sixes. Two of five groups represent the same share, so 12/30 = 2/5. Dividing both numbers by 6 preserves the ratio. Only 1 divides both 2 and 5 evenly.</string>
+    <string name="fraction_link">DepEd • Fractions in lowest terms</string>
+    <string name="guide_professional">Professional Education · Elementary</string>
+    <string name="plan_title">Lesson planning · Match the task to the goal</string>
+    <string name="plan_body">If learners must compare fractions, have them place 2/5 and 3/5 on one number line and explain which is greater. Naming the numerator alone gives no evidence that they can compare the two values.</string>
+    <string name="plan_link">DepEd • Order 42, s. 2016 (PDF)</string>
+    <string name="assess_title">Assessment · Use errors to guide teaching</string>
+    <string name="assess_body">A pupil says 1/8 is larger than 1/4 because 8 is larger than 4. Use two equal strips, fold one into eighths and the other into fourths, then compare one part of each. Check again with 1/3 and 1/6 to see whether the reasoning changed.</string>
+    <string name="assess_link">DepEd • Order 8, s. 2015 (PDF)</string>
+</resources>

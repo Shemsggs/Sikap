@@ -1,0 +1,88 @@
+package com.sikap.reviewer.data
+
+import android.content.Context
+import androidx.room.Dao
+import androidx.room.Database
+import androidx.room.Entity
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Room
+import androidx.room.RoomDatabase
+import androidx.room.Transaction
+import com.sikap.reviewer.domain.PracticeSummary
+import com.sikap.reviewer.domain.SampleAttempt
+import com.sikap.reviewer.domain.SamplePracticeHistory
+import dagger.Binds
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
+import dagger.hilt.components.SingletonComponent
+import javax.inject.Inject
+import javax.inject.Singleton
+import kotlinx.coroutines.flow.Flow
+
+@Entity(tableName = "sample_attempts", primaryKeys = ["runId", "itemKey"])
+data class SampleAttemptRow(
+    val runId: String,
+    val itemKey: String,
+    val chosenOption: Int,
+    val correct: Boolean,
+    val answeredAtMillis: Long,
+)
+
+@Dao
+interface SampleAttemptDao {
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(attempt: SampleAttemptRow)
+
+    @Query("SELECT chosenOption FROM sample_attempts WHERE runId = :runId AND itemKey = :itemKey")
+    suspend fun chosenOption(runId: String, itemKey: String): Int
+
+    @Transaction
+    suspend fun record(attempt: SampleAttemptRow): Int {
+        insert(attempt)
+        return chosenOption(attempt.runId, attempt.itemKey)
+    }
+
+    @Query("SELECT COUNT(*) AS answered, COALESCE(SUM(correct), 0) AS correct FROM sample_attempts")
+    fun summary(): Flow<PracticeSummary>
+}
+
+@Database(entities = [SampleAttemptRow::class], version = 1, exportSchema = true)
+abstract class PracticeDatabase : RoomDatabase() {
+    abstract fun sampleAttempts(): SampleAttemptDao
+}
+
+class RoomSamplePracticeHistory @Inject constructor(
+    database: PracticeDatabase,
+) : SamplePracticeHistory {
+    private val attempts = database.sampleAttempts()
+    override val summary = attempts.summary()
+
+    override suspend fun record(attempt: SampleAttempt): Int =
+        attempts.record(
+            SampleAttemptRow(
+                runId = attempt.runId,
+                itemKey = attempt.item.key,
+                chosenOption = attempt.option,
+                correct = attempt.item.isCorrect(attempt.option),
+                answeredAtMillis = attempt.answeredAtMillis,
+            ),
+        )
+}
+
+@Module
+@InstallIn(SingletonComponent::class)
+abstract class PracticeModule {
+    @Binds
+    abstract fun bindPracticeHistory(implementation: RoomSamplePracticeHistory): SamplePracticeHistory
+
+    companion object {
+        @Provides
+        @Singleton
+        fun providePracticeDatabase(@ApplicationContext context: Context): PracticeDatabase =
+            Room.databaseBuilder(context, PracticeDatabase::class.java, "practice.db").build()
+    }
+}

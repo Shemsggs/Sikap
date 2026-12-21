@@ -1,0 +1,2 @@
+# Initial Codex prompt
+Read AGENTS.md, docs/BLUEPRINT.md, docs/DEVELOPMENT_CHECKLIST.md and .agents/skills/sikap-development/SKILL.md. Inspect the repository, identify architectural inconsistencies, missing dependencies and unresolved requirements, verify the sequence, and propose Phase 1 tasks, acceptance criteria and necessary local tools. Do not write application code yet. Do not invent PRC requirements, introduce paid services, expose secrets or change architecture without explaining why. Stop after presenting the plan.
