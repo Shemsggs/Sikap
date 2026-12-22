@@ -1,0 +1,178 @@
+<resources>
+    <string name="cases_title">ProfEd • Classroom decisions</string>
+    <string name="cases_intro">Choose either round. Each has 10 questions, including seven classroom situations. You can leave after checking an answer and continue on this device.</string>
+    <string name="cases_assessment">1 · Assessment and feedback</string>
+    <string name="cases_inclusion">2 · Planning and participation</string>
+    <string name="cases_begin">Start round</string>
+    <string name="cases_continue">Continue at question %1$d</string>
+    <string name="cases_review">Review this round</string>
+    <string name="cases_hide">Hide answers</string>
+    <string name="cases_score">Completed • %1$d of %2$d correct</string>
+    <string name="cases_source">DepEd • Classroom Assessment (DO 8, s. 2015)</string>
+    <string name="cases_standards">DepEd • PPST (DO 42, s. 2017)</string>
+    <string name="cases_concept">Concept check</string>
+    <string name="cases_principle">Identify the principle</string>
+    <string name="cases_action">Choose the next step</string>
+
+    <!-- Each question is followed by four choices in key order and a rationale. -->
+    <string-array name="case_use">
+        <item>What makes a short quiz formative?</item>
+        <item>Learners mark one another’s papers.</item>
+        <item>The teacher uses responses to adjust instruction.</item>
+        <item>The quiz covers a single lesson.</item>
+        <item>The teacher gives it before the bell.</item>
+        <item>Using evidence to decide what to teach next gives the quiz a formative purpose. Its length, timing and marking arrangement alone cannot establish that purpose.</item>
+    </string-array>
+    <string-array name="case_scale">
+        <item>Pupils read graphs correctly when each line represents one unit. When a line represents five units, most count by ones. The teacher replaces the next warm-up with a scale-reading exercise. Which PPST domain directly addresses using results to change instruction?</item>
+        <item>Content Knowledge and Pedagogy</item>
+        <item>Learning Environment</item>
+        <item>Curriculum and Planning</item>
+        <item>Assessment and Reporting</item>
+        <item>PPST strand 5.5 links assessment data to changes in teaching. Planning is involved, but the deciding evidence is how the teacher uses the pattern of errors.</item>
+    </string-array>
+    <string-array name="case_decimals">
+        <item>Several pupils say 0.35 exceeds 0.4 because 35 exceeds 4. With five minutes left, how can the teacher address this reasoning and check whether it changes?</item>
+        <item>Show 0.4 as 40 hundredths on a grid, then ask pupils to compare 0.6 and 0.58.</item>
+        <item>Model the correct inequality, then have pupils copy it and read it aloud.</item>
+        <item>Give another exercise using decimals with the same number of digits.</item>
+        <item>Review the greater-than sign, then have pupils compare 35 and 4.</item>
+        <item>A common place value makes the quantities comparable. A fresh pair checks transfer. Equal-length decimals can hide the error, and copying gives little evidence of reasoning.</item>
+    </string-array>
+    <string-array name="case_criteria">
+        <item>What distinguishes a criterion-referenced judgment?</item>
+        <item>It compares a learner with the class average.</item>
+        <item>It places scores in rank order.</item>
+        <item>It compares work with a stated standard.</item>
+        <item>It compares this score with the previous one.</item>
+        <item>A criterion describes the performance expected. Class averages and ranks compare peers, while a previous score measures personal change.</item>
+    </string-array>
+    <string-array name="case_writing">
+        <item>A pupil writes a clear opinion but supplies no evidence. The rubric requires a claim supported by a detail from the passage. Which comment best guides revision?</item>
+        <item>Your view is clear. Rewrite the paragraph using more formal words.</item>
+        <item>Your position is clear. Add one detail from the passage and explain how it supports your view.</item>
+        <item>Your opinion is interesting. Read the passage again and improve the paragraph.</item>
+        <item>Your claim is strong. Add a concluding sentence that restates your position.</item>
+        <item>The feedback identifies a strength, the missing criterion and an action. Rereading alone leaves the pupil to guess what needs revision.</item>
+    </string-array>
+    <string-array name="case_journal">
+        <item>Before turning in a lab report, each learner checks their own work against the rubric, identifies a weak section and writes a plan to improve it. What process is most evident?</item>
+        <item>Self-assessment</item>
+        <item>Peer assessment</item>
+        <item>Teacher moderation</item>
+        <item>Class ranking</item>
+        <item>The learner applies criteria to their own work and chooses a next step. Peer assessment requires another learner to evaluate the work.</item>
+    </string-array>
+    <string-array name="case_units">
+        <item>A pupil reports 24 cm for the area of a 6 cm by 4 cm card. The teacher needs to distinguish a notation slip from confusion about area. What should the teacher ask first?</item>
+        <item>What is six times four?</item>
+        <item>What is the perimeter of the card?</item>
+        <item>Can you copy the unit from the board?</item>
+        <item>Can you draw what each of the 24 units represents?</item>
+        <item>A drawing can show whether the pupil means squares or lengths. Repeating the multiplication confirms arithmetic but leaves the meaning of the unit unclear.</item>
+    </string-array>
+    <string-array name="case_rubric">
+        <item>What is the defining feature of an analytic rubric?</item>
+        <item>One overall judgment for the entire task</item>
+        <item>A checklist showing only presence or absence</item>
+        <item>Separate performance ratings for individual criteria</item>
+        <item>An ordered list of learners by total score</item>
+        <item>An analytic rubric rates each criterion at a performance level. A holistic rubric combines the work into one judgment.</item>
+    </string-array>
+    <string-array name="case_portfolio">
+        <item>A teacher keeps dated speech recordings from June, August and October. She uses the same descriptors to trace changes in clarity for each pupil. What is the main purpose?</item>
+        <item>Selecting a class representative</item>
+        <item>Monitoring progress over time</item>
+        <item>Assigning a starting group before instruction</item>
+        <item>Comparing the difficulty of three tasks</item>
+        <item>Repeated observations with common descriptors reveal individual change. A starting assessment would establish a baseline without showing the later trend.</item>
+    </string-array>
+    <string-array name="case_transfer">
+        <item>After a lesson on identifying bias, everyone can explain the advertisement used in class. Which quick check gives the strongest evidence that each learner can apply the skill independently?</item>
+        <item>Ask the class to repeat the definition of bias together.</item>
+        <item>Invite a volunteer to summarize the original advertisement.</item>
+        <item>Have pairs improve the explanation from the board.</item>
+        <item>Give each pupil an unfamiliar ad and ask for a biased phrase with a reason.</item>
+        <item>A new example and individual justification test independent application. A group response can conceal who still needs support.</item>
+    </string-array>
+    <string-array name="case_alignment">
+        <item>Which question best checks alignment between an objective and its assessment?</item>
+        <item>Will the task fit on one sheet?</item>
+        <item>Will all groups use the same materials?</item>
+        <item>Does the task elicit the performance in the objective?</item>
+        <item>Can the teacher score the task quickly?</item>
+        <item>Alignment depends on what learners must demonstrate. A convenient task may still measure a different skill.</item>
+    </string-array>
+    <string-array name="case_voices">
+        <item>During discussion the same three pupils answer first. The teacher now gives everyone time to write, rehearse with a partner and share in turns. Which concern in PPST Domain 2 is addressed most directly?</item>
+        <item>Support for learner participation</item>
+        <item>Physical classroom safety</item>
+        <item>Management of disruptive behavior</item>
+        <item>Arranging equipment for experiments</item>
+        <item>The routine gives more pupils a way into the discussion. The case describes unequal opportunities to speak, with no evidence of disruptive behavior.</item>
+    </string-array>
+    <string-array name="case_map">
+        <item>A learner with low vision cannot read the small labels on a map. The goal is to use the legend to plan a route. Which adjustment preserves the goal?</item>
+        <item>Give the learner a written route to copy.</item>
+        <item>Have a partner plan the route and explain it afterward.</item>
+        <item>Replace the map task with a list of place names.</item>
+        <item>Provide a high-contrast enlarged map and legend for independent use.</item>
+        <item>The enlarged map removes the visual barrier while retaining the route decision. A partner completing that step would hide the learner’s skill.</item>
+    </string-array>
+    <string-array name="case_support">
+        <item>What characterizes instructional scaffolding?</item>
+        <item>Replacing the target with an easier skill</item>
+        <item>Withdrawing temporary help as competence grows</item>
+        <item>Keeping every hint in place throughout the term</item>
+        <item>Assigning the same number of exercises each day</item>
+        <item>Scaffolding supports a learner toward independence on the original task. Permanent hints do not show when a learner can proceed unaided.</item>
+    </string-array>
+    <string-array name="case_group">
+        <item>In a group investigation, one confident pupil handles every tool. Each member must demonstrate how to measure volume. How should the teacher organize the next trial?</item>
+        <item>Keep the fastest pupil measuring and have the others record.</item>
+        <item>Assign permanent roles based on current strengths.</item>
+        <item>Rotate the measuring role and observe each pupil using the scale.</item>
+        <item>Ask the group leader to describe the procedure to everyone.</item>
+        <item>Rotation gives each pupil a chance to perform the target skill. Fixed roles may produce an accurate report without evidence that everyone can measure.</item>
+    </string-array>
+    <string-array name="case_context">
+        <item>To teach ratios, a teacher in a weaving community uses patterns from local mats. Pupils still justify equivalent ratios using the same criteria as before. What changed?</item>
+        <item>The standard of performance</item>
+        <item>The mathematical operation required</item>
+        <item>The weight of the assessment</item>
+        <item>The context used to teach the concept</item>
+        <item>The local material makes the example familiar. Both the reasoning required and the success criteria remain the same.</item>
+    </string-array>
+    <string-array name="case_language">
+        <item>A pupil explains evaporation accurately in a familiar language but struggles with English terms. Today’s objective is to explain the change of state. What response best reveals understanding while building vocabulary?</item>
+        <item>Accept an annotated drawing and explanation, then connect the labels to English terms.</item>
+        <item>Delay the science task until the pupil can recite the English definitions.</item>
+        <item>Ask a fluent classmate to explain the process on the pupil’s behalf.</item>
+        <item>Score only the spelling of the English terms in a word list.</item>
+        <item>The drawing and explanation show the science concept. Linking terms afterward supports language development. A spelling score alone measures a different skill.</item>
+    </string-array>
+    <string-array name="case_readiness">
+        <item>What is the most useful starting point for grouping learners by readiness for a specific task?</item>
+        <item>Their permanent seating arrangement</item>
+        <item>Recent evidence of the prerequisite skill</item>
+        <item>Their overall rank across all subjects</item>
+        <item>The order in which they joined the class</item>
+        <item>Readiness depends on the skill needed now. Overall rank can hide a specific strength or gap, so groups should be revisited as evidence changes.</item>
+    </string-array>
+    <string-array name="case_sequence">
+        <item>Before asking pupils to defend a conclusion, a teacher has them distinguish observation from opinion, then select supporting facts. Which planning decision does this illustrate?</item>
+        <item>Changing the grading scale</item>
+        <item>Reducing the final learning target</item>
+        <item>Sequencing prerequisite skills before a complex task</item>
+        <item>Grouping learners by preferred activity</item>
+        <item>Each step prepares learners to justify a conclusion. The final demand remains intact, so this is a sequence of skills rather than a reduced goal.</item>
+    </string-array>
+    <string-array name="case_access">
+        <item>Some families cannot stream a video at home. The lesson asks learners to compare two explanations of a local event and cite evidence. What alternative keeps the task comparable?</item>
+        <item>Offer printed transcripts of both accounts with the same comparison prompts.</item>
+        <item>Give a summary of one account and ask for a personal reaction.</item>
+        <item>Provide a vocabulary list and ask pupils to define each word.</item>
+        <item>Send the completed comparison for pupils to translate.</item>
+        <item>Both accounts and the same prompts preserve the evidence and reasoning required. A single summary removes the opportunity to compare.</item>
+    </string-array>
+</resources>

@@ -1,8 +1,8 @@
 <resources>
     <string name="study_by_subject">Lessons by subject</string>
     <string name="study_browse">Choose a subject to read offline lessons and practice at your own pace.</string>
-    <string name="study_count">%1$d questions</string>
-    <string name="study_whole">Practice the whole subject (%1$d)</string>
+    <string name="study_count">%1$d discussions · %2$d practice questions</string>
+    <string name="study_whole">Practice all available sets (%1$d)</string>
     <string name="study_lesson">Practice this lesson (%1$d)</string>
     <string name="study_review">Review my answers</string>
     <string name="study_again">Repeat this set</string>

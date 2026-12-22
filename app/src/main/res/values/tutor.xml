@@ -1,0 +1,25 @@
+<resources>
+    <string name="tutor_title">AI tutor</string>
+    <string name="tutor_ask_topic">Ask the AI tutor</string>
+    <string name="tutor_lesson">Lesson · %1$s</string>
+    <string name="tutor_sample">Show offline lesson example</string>
+    <string name="tutor_close">Hide example</string>
+    <string name="tutor_local">From the offline lesson · AI draft awaiting educator review</string>
+    <string name="tutor_example">Explain “%1$s” with a classroom example and one question I can try.</string>
+    <string name="tutor_use">Use suggested question</string>
+    <string name="tutor_privacy">Only the question below goes to the online tutor via Supabase and NVIDIA. Leave out private details. Each question stands alone. Check AI answers against your sources.</string>
+    <string name="tutor_language">Answer in</string>
+    <string name="tutor_en">English</string>
+    <string name="tutor_fil">Filipino</string>
+    <string name="tutor_taglish">Taglish</string>
+    <string name="tutor_question">Your study question</string>
+    <string name="tutor_count">%1$d / %2$d</string>
+    <string name="tutor_send">Send question</string>
+    <string name="tutor_profile">Sign in from Profile to ask online</string>
+    <string name="tutor_waiting">Preparing an explanation…</string>
+    <string name="tutor_limit">You reached the tutor limit. Try again later.</string>
+    <string name="tutor_offline">Check your connection or try later. Your draft is here. Sending again may use another request.</string>
+    <string name="tutor_failed">No usable answer arrived. Check your question before sending again.</string>
+    <string name="tutor_clear">Clear draft and answers</string>
+    <string name="tutor_recent">Last four answers on this device until sign-out or app restart · Unverified AI</string>
+</resources>

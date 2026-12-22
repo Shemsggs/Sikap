@@ -29,13 +29,17 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sikap.reviewer.R
 import com.sikap.reviewer.domain.Drill
+import com.sikap.reviewer.domain.ClassroomCase
 import com.sikap.reviewer.domain.ReviewAnswer
 import com.sikap.reviewer.domain.StudySubject
 
-private enum class Section { Home, Subjects, Review }
+private enum class Section { Home, Subjects, Review, Classroom }
 
 @Composable
-internal fun StudyPage(practice: SamplePracticeViewModel, openFlashcards: () -> Unit, openGuide: () -> Unit) {
+internal fun StudyPage(
+    practice: SamplePracticeViewModel, openFlashcards: () -> Unit, openGuide: () -> Unit,
+    openTutor: (Int) -> Unit,
+) {
     val session by practice.state.collectAsStateWithLifecycle()
     var section by rememberSaveable { mutableStateOf(Section.Home) }
     var subject by rememberSaveable { mutableStateOf<StudySubject?>(null) }
@@ -53,12 +57,16 @@ internal fun StudyPage(practice: SamplePracticeViewModel, openFlashcards: () -> 
             SamplePracticeContent(practice, openFlashcards)
         }
         section == Section.Review -> AnswerReview(practice, selected, back)
+        section == Section.Classroom -> Page(R.string.cases_title) {
+            StudyBack(R.string.back_to_study, back)
+            ClassroomRounds(practice)
+        }
         selected != null -> Page(selected.title()) {
             StudyBack(R.string.study_by_subject, back)
             OutlinedButton(onClick = { section = Section.Review }, modifier = Modifier.heightIn(min = 48.dp)) {
                 Text(stringResource(R.string.study_review))
             }
-            SubjectLessons(selected, practice)
+            SubjectLessons(selected, practice, openTutor)
         }
         section == Section.Subjects -> Page(R.string.study_by_subject) {
             StudyBack(R.string.back_to_study, back)
@@ -68,6 +76,9 @@ internal fun StudyPage(practice: SamplePracticeViewModel, openFlashcards: () -> 
             val wide = Modifier.fillMaxWidth().heightIn(min = 48.dp)
             Button(onClick = { section = Section.Subjects }, modifier = wide) {
                 Text(stringResource(R.string.study_by_subject))
+            }
+            OutlinedButton(onClick = { section = Section.Classroom }, modifier = wide) {
+                Text(stringResource(R.string.cases_title))
             }
             OutlinedButton(onClick = { section = Section.Review }, modifier = wide) {
                 Text(stringResource(R.string.study_review))
@@ -152,13 +163,17 @@ private fun AnswerReview(practice: SamplePracticeViewModel, subject: StudySubjec
 }
 
 @Composable
-private fun AnswerCard(answer: ReviewAnswer) {
+internal fun AnswerCard(answer: ReviewAnswer) {
     val item = answer.question
     val copy = LocalResources.current.questionCopy(item)
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(stringResource(if (item is Drill) item.set.topicTitle() else R.string.study_quick),
-                color = MaterialTheme.colorScheme.primary)
+            val label = when (item) {
+                is Drill -> item.set.topicTitle()
+                is ClassroomCase -> item.round.title()
+                else -> R.string.study_quick
+            }
+            Text(stringResource(label), color = MaterialTheme.colorScheme.primary)
             Text(copy.prompt, style = MaterialTheme.typography.titleMedium)
             Text(stringResource(R.string.study_yours, copy.options[answer.selected]))
             Text(
@@ -168,6 +183,7 @@ private fun AnswerCard(answer: ReviewAnswer) {
             if (!answer.correct) Text(stringResource(R.string.drill_correct, copy.options[item.correctOption]))
             Text(copy.explanation)
             if (item is Drill) DrillReference(item)
+            if (item is ClassroomCase) CaseReference(item)
         }
     }
 }

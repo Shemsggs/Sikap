@@ -1,8 +1,8 @@
 <resources>
     <string name="study_by_subject">Mga aralin bawat asignatura</string>
     <string name="study_browse">Pumili ng asignatura para magbasa at magsanay offline sa sarili mong oras.</string>
-    <string name="study_count">%1$d tanong</string>
-    <string name="study_whole">Sagutan ang buong asignatura (%1$d)</string>
+    <string name="study_count">%1$d talakayan · %2$d tanong sa pagsasanay</string>
+    <string name="study_whole">Sagutan ang lahat ng set (%1$d)</string>
     <string name="study_lesson">Sagutan ang araling ito (%1$d)</string>
     <string name="study_review">Balikan ang mga sagot</string>
     <string name="study_again">Ulitin ang set</string>

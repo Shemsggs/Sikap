@@ -9,6 +9,9 @@ import com.sikap.reviewer.domain.AccountFailure.Reason
 import com.sikap.reviewer.domain.Accounts
 import com.sikap.reviewer.domain.StudyAccount
 import com.sikap.reviewer.domain.StudyProfile
+import com.sikap.reviewer.domain.Tutor
+import com.sikap.reviewer.domain.TutorLanguage
+import com.sikap.reviewer.domain.TutorRequest
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -18,8 +21,20 @@ import kotlinx.coroutines.launch
 
 enum class AccountForm { SignIn, SignUp, Confirm, Recovery, Reset }
 
+data class TutorTurn(val question: String, val answer: String)
+
+data class TutorState(
+    val draft: String = "",
+    val language: TutorLanguage = TutorLanguage.Taglish,
+    val topic: Int? = null,
+    val sending: Boolean = false,
+    @field:StringRes val error: Int? = null,
+    val turns: List<TutorTurn> = emptyList(),
+)
+
 data class AccountState(
     val configured: Boolean,
+    val tutor: TutorState = TutorState(),
     val account: StudyAccount? = null,
     val form: AccountForm = AccountForm.SignIn,
     val profile: StudyProfileState = StudyProfileState(),
@@ -30,7 +45,7 @@ data class AccountState(
 )
 
 @HiltViewModel
-class AccountViewModel @Inject constructor(private val accounts: Accounts) : ViewModel() {
+class AccountViewModel @Inject constructor(private val accounts: Accounts, private val tutor: Tutor) : ViewModel() {
     private val stateFlow = MutableStateFlow(AccountState(accounts.configured))
     val state = stateFlow.asStateFlow()
 
@@ -85,6 +100,44 @@ class AccountViewModel @Inject constructor(private val accounts: Accounts) : Vie
     }
 
     fun retryProfile() = execute { loadProfile() }
+
+    fun setTutorDraft(text: String) {
+        if (text.length <= TutorRequest.MAX_PROMPT) editTutor { copy(draft = text, error = null) }
+    }
+
+    fun setTutorLanguage(language: TutorLanguage) = editTutor { copy(language = language) }
+
+    fun selectTopic(topic: Int?) = editTutor { copy(topic = topic, error = null) }
+
+    fun clearTutor() = editTutor { TutorState(language = language) }
+
+    private fun editTutor(change: TutorState.() -> TutorState) {
+        stateFlow.update { if (it.tutor.sending) it else it.copy(tutor = it.tutor.change()) }
+    }
+
+    fun askTutor() {
+        val current = state.value
+        val draft = current.tutor
+        if (current.account == null || current.busy || draft.draft.isBlank()) return
+        val request = TutorRequest(draft.draft.trim(), draft.language)
+        stateFlow.update { it.copy(tutor = draft.copy(sending = true, error = null)) }
+        execute(onFailure = { failure ->
+            if (failure.reason == Reason.Expired) {
+                showFailure(failure)
+            } else {
+                val error = when (failure.reason) {
+                    Reason.RateLimited -> R.string.tutor_limit
+                    Reason.Unavailable -> R.string.tutor_offline
+                    else -> R.string.tutor_failed
+                }
+                stateFlow.update { it.copy(tutor = draft.copy(error = error)) }
+            }
+        }) {
+            val answer = tutor.ask(request)
+            val turns = listOf(TutorTurn(request.prompt, answer)) + draft.turns.take(3)
+            stateFlow.update { it.copy(tutor = draft.copy(draft = "", turns = turns, error = null)) }
+        }
+    }
 
     fun saveProfile(profile: StudyProfile) = execute(onFailure = { failure ->
         if (failure.reason == Reason.Expired) showFailure(failure)

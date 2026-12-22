@@ -2,10 +2,24 @@ import { handleTutorChat } from "./gateway.ts";
 
 const endpoint = "https://integrate.api.nvidia.com/v1/chat/completions";
 
+function projectKey(dictionary: string, prefix: string, legacy: string): string | undefined {
+  const raw = Deno.env.get(dictionary);
+  if (raw) {
+    try {
+      const keys = JSON.parse(raw);
+      const key = keys.default ?? Object.values(keys)[0];
+      if (typeof key === "string" && key.startsWith(prefix)) return key;
+    } catch {
+      // Fall back to the hosted legacy key during key rotation.
+    }
+  }
+  return Deno.env.get(legacy);
+}
+
 function configure() {
   const supabaseUrl = Deno.env.get("SUPABASE_URL");
-  const anonKey = Deno.env.get("SUPABASE_ANON_KEY");
-  const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+  const anonKey = projectKey("SUPABASE_PUBLISHABLE_KEYS", "sb_publishable_", "SUPABASE_ANON_KEY");
+  const serviceKey = projectKey("SUPABASE_SECRET_KEYS", "sb_secret_", "SUPABASE_SERVICE_ROLE_KEY");
   const nvidiaKey = Deno.env.get("NVIDIA_API_KEY");
   const model = Deno.env.get("NVIDIA_MODEL");
   const dailyLimit = Number(Deno.env.get("AI_TUTOR_DAILY_LIMIT"));
@@ -33,7 +47,7 @@ function configure() {
         method: "POST",
         headers: {
           apikey: serviceKey,
-          Authorization: `Bearer ${serviceKey}`,
+          ...(serviceKey.startsWith("sb_secret_") ? {} : { Authorization: `Bearer ${serviceKey}` }),
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
@@ -56,13 +70,18 @@ function configure() {
           messages: [{ role: "system", content: system }, { role: "user", content: prompt }],
           temperature: 0.25,
           max_tokens: 1200,
+          ...(model === "nvidia/nemotron-3.5-lightning-30b-a3b"
+            ? { chat_template_kwargs: { enable_thinking: false } }
+            : {}),
           stream: false,
         }),
         signal: AbortSignal.timeout(45_000),
       });
       if (!response.ok) throw new Error("Tutor provider unavailable");
       const completion = await response.json();
-      return completion?.choices?.[0]?.message?.content;
+      const choice = completion?.choices?.[0];
+      if (choice?.finish_reason !== "stop") return null;
+      return choice.message?.content;
     },
   };
 }

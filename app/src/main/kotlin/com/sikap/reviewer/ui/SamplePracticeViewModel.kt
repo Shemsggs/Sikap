@@ -5,6 +5,10 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.sikap.reviewer.domain.PracticeSummary
+import com.sikap.reviewer.domain.ClassroomCase
+import com.sikap.reviewer.domain.ClassroomRound
+import com.sikap.reviewer.domain.RoundProgress
+import kotlinx.coroutines.flow.combine
 import com.sikap.reviewer.domain.PracticeTopic
 import com.sikap.reviewer.domain.DrillSet
 import com.sikap.reviewer.domain.Drill
@@ -35,7 +39,10 @@ data class SamplePracticeState(
     val position get() = submitted.size - if (showRationale) 1 else 0
     val item get() = items.getOrNull(position)
     val correct get() = submitted.indices.count { items[it].isCorrect(submitted[it]) }
+    val round get() = ClassroomRound.entries.firstOrNull { runId?.startsWith(it.prefix) == true }
 }
+
+data class ClassroomState(val rounds: List<RoundProgress>? = null, val failed: Boolean = false)
 
 data class PracticeProgressState(
     val summary: PracticeSummary? = null,
@@ -49,7 +56,7 @@ data class AnswerReviewState(
     fun forSubject(subject: StudySubject?): List<ReviewAnswer>? =
         if (subject == null) answers else answers?.filter { answer ->
             val item = answer.question
-            item is Drill && item.set in subject.lessons
+            (item is Drill && item.set in subject.lessons) || (item is ClassroomCase && item.subject == subject)
         }
 }
 
@@ -79,6 +86,33 @@ class SamplePracticeViewModel @Inject constructor(
     private val mutableReview = MutableStateFlow(AnswerReviewState())
     val review = mutableReview.asStateFlow()
     private var reviewJob: Job? = null
+    private val mutableClassroom = MutableStateFlow(ClassroomState())
+    val classroom = mutableClassroom.asStateFlow()
+    private var roundJob: Job? = null
+
+    fun loadRounds() {
+        roundJob?.cancel()
+        mutableClassroom.value = ClassroomState()
+        roundJob = viewModelScope.launch {
+            try {
+                combine(ClassroomRound.entries.map(history::roundProgress)) { it.toList() }
+                    .collect { mutableClassroom.value = ClassroomState(rounds = it) }
+            } catch (_: SQLException) {
+                mutableClassroom.value = ClassroomState(failed = true)
+            }
+        }
+    }
+
+    fun openRound(progress: RoundProgress) {
+        if (state.value.runId != null) return
+        updateSession(
+            SamplePracticeState(
+                runId = progress.runId ?: progress.round.prefix + UUID.randomUUID(),
+                items = progress.round.questions,
+                submitted = progress.answers,
+            ),
+        )
+    }
 
     fun loadReview() {
         if (reviewJob?.isActive == true) return
@@ -122,7 +156,8 @@ class SamplePracticeViewModel @Inject constructor(
     fun repeatSet() {
         val current = state.value
         if (current.runId != null && current.item == null && !current.saving) {
-            updateSession(SamplePracticeState(runId = UUID.randomUUID().toString(), items = current.items))
+            val id = current.round?.prefix.orEmpty() + UUID.randomUUID()
+            updateSession(SamplePracticeState(runId = id, items = current.items))
         }
     }
 

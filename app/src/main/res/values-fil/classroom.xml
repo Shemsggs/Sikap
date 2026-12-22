@@ -1,0 +1,178 @@
+<resources>
+    <string name="cases_title">ProfEd • Mga pasya sa klase</string>
+    <string name="cases_intro">Pumili ng round. Bawat isa ay may 10 tanong, kabilang ang pitong sitwasyon sa klase. Pagkatapos suriin ang sagot, puwedeng lumabas at magpatuloy sa device na ito.</string>
+    <string name="cases_assessment">1 · Pagtataya at puna</string>
+    <string name="cases_inclusion">2 · Pagpaplano at pakikilahok</string>
+    <string name="cases_begin">Simulan ang round</string>
+    <string name="cases_continue">Ituloy sa tanong %1$d</string>
+    <string name="cases_review">Balikan ang round</string>
+    <string name="cases_hide">Itago ang mga sagot</string>
+    <string name="cases_score">Tapos na • %1$d sa %2$d ang tama</string>
+    <string name="cases_source">DepEd • Pagtataya sa klase (DO 8, s. 2015)</string>
+    <string name="cases_standards">DepEd • PPST (DO 42, s. 2017)</string>
+    <string name="cases_concept">Pagsuri ng konsepto</string>
+    <string name="cases_principle">Tukuyin ang prinsipyo</string>
+    <string name="cases_action">Piliin ang susunod na hakbang</string>
+
+    <!-- Each question is followed by four choices in key order and a rationale. -->
+    <string-array name="case_use">
+        <item>Ano ang nagbibigay ng layuning pormatibo sa isang maikling pagsusulit?</item>
+        <item>Magkakaklase ang nagwawasto ng sagot.</item>
+        <item>Ginagamit ng guro ang sagot upang iangkop ang pagtuturo.</item>
+        <item>Iisang aralin ang saklaw ng pagsusulit.</item>
+        <item>Ibinibigay ito bago tumunog ang kampana.</item>
+        <item>Nagiging pormatibo ang pagsusulit kapag ginamit ang resulta sa susunod na hakbang sa pagtuturo. Hindi sapat ang haba, oras o paraan ng pagwawasto para matukoy ang layunin.</item>
+    </string-array>
+    <string-array name="case_scale">
+        <item>Tama ang pagbasa ng mga bata sa graph kapag tig-iisa ang pagitan ng mga guhit. Kapag tiglilima, paisa-isa pa rin ang bilang ng karamihan. Pinalitan ng guro ang panimulang gawain upang ituro ang pagbasa ng iskala. Aling PPST domain ang tuwirang tumutukoy sa paggamit ng resulta upang baguhin ang pagtuturo?</item>
+        <item>Content Knowledge and Pedagogy</item>
+        <item>Learning Environment</item>
+        <item>Curriculum and Planning</item>
+        <item>Assessment and Reporting</item>
+        <item>Sa strand 5.5 ng PPST, ginagamit ang datos ng pagtataya sa pagbabago ng pagtuturo. May pagpaplano rin, ngunit ang mahalagang palatandaan ay ang paggamit ng guro sa padron ng mga mali.</item>
+    </string-array>
+    <string-array name="case_decimals">
+        <item>Ayon sa ilang bata, mas malaki ang 0.35 kaysa 0.4 dahil mas malaki ang 35 kaysa 4. Limang minuto na lang ang natitira. Paano matutugunan at masusuri ng guro ang pangangatwirang ito?</item>
+        <item>Ipakita sa grid ang 0.4 bilang 40 sa 100, saka ipahambing ang 0.6 at 0.58.</item>
+        <item>Isulat ang tamang paghahambing, saka ipakopya at ipabasa ito nang malakas.</item>
+        <item>Magpasagot ng mga decimal na pareho ang dami ng digit pagkatapos ng tuldok.</item>
+        <item>Balikan ang simbolo ng mas malaki, saka ipahambing ang 35 at 4.</item>
+        <item>Makikita ang laki ng bawat bilang kapag parehong mula sa sandaan ang binibilang. Sinusubok ng bagong pares kung nailalapat ang ideya. Maaaring matakpan ang mali sa magkaparehong haba ng decimal. Kaunti ang makikita sa pagkopya lang.</item>
+    </string-array>
+    <string-array name="case_criteria">
+        <item>Ano ang batayan ng pagtatayang nakabatay sa pamantayan?</item>
+        <item>Inihahambing ang bata sa karaniwang marka ng klase.</item>
+        <item>Inaayos ang mga marka ayon sa ranggo.</item>
+        <item>Inihahambing ang gawa sa itinakdang pamantayan.</item>
+        <item>Inihahambing ang marka ngayon sa nauna.</item>
+        <item>Tinutukoy ng pamantayan ang inaasahang pagganap. Ang ranggo at karaniwang marka ay batay sa ibang mag-aaral. Ang dating marka ay ginagamit sa pagtingin ng sariling pagbabago.</item>
+    </string-array>
+    <string-array name="case_writing">
+        <item>Malinaw ang opinyon ng bata ngunit walang ebidensiya. Hinihingi ng rubrik ang isang detalye mula sa teksto bilang suporta. Aling puna ang pinakamakatutulong sa pagrebisa?</item>
+        <item>Malinaw ang pananaw mo. Gumamit ng mas pormal na mga salita sa talata.</item>
+        <item>Malinaw ang paninindigan mo. Magdagdag ng detalye sa teksto at ipaliwanag kung paano nito sinusuportahan ang pananaw mo.</item>
+        <item>Kawili-wili ang opinyon mo. Basahin muli ang teksto at pagbutihin ang talata.</item>
+        <item>Malakas ang pahayag mo. Ulitin ito sa pangwakas na pangungusap.</item>
+        <item>Tinukoy sa puna ang kalakasan, pamantayang kulang at gagawin. Kung muling pagbasa lang ang payo, huhulaan pa ng bata kung ano ang dapat baguhin.</item>
+    </string-array>
+    <string-array name="case_journal">
+        <item>Bago ipasa ang ulat sa eksperimento, sinusuri ng bawat bata ang sariling gawa gamit ang rubrik. Tinutukoy niya ang mahinang bahagi at isinusulat ang plano upang mapabuti ito. Anong proseso ang makikita rito?</item>
+        <item>Pagtataya sa sarili</item>
+        <item>Pagtataya ng kapwa mag-aaral</item>
+        <item>Pagkakasundo ng mga guro sa pagmamarka</item>
+        <item>Pagraranggo ng klase</item>
+        <item>Ang bata mismo ang naglalapat ng pamantayan sa sariling gawa at pumipili ng susunod na hakbang. Sa pagtataya ng kapwa, ibang mag-aaral ang sumusuri.</item>
+    </string-array>
+    <string-array name="case_units">
+        <item>Isinulat ng bata na 24 cm ang lawak ng kard na 6 cm por 4 cm. Kailangang malaman kung nagkamali lang siya ng simbolo o nalilito sa lawak. Ano ang unang itatanong ng guro?</item>
+        <item>Magkano ang anim na beses na apat?</item>
+        <item>Ano ang palibot ng kard?</item>
+        <item>Makokopya mo ba ang yunit sa pisara?</item>
+        <item>Maiguguhit mo ba kung ano ang kinakatawan ng bawat isa sa 24 na yunit?</item>
+        <item>Makikita sa guhit kung parisukat o haba ang tinutukoy. Ang pag-ulit ng multiplikasyon ay sumusuri lang sa aritmetika at hindi nagpapakita ng kahulugan ng yunit.</item>
+    </string-array>
+    <string-array name="case_rubric">
+        <item>Ano ang pangunahing katangian ng analitikong rubrik?</item>
+        <item>Isang pangkalahatang hatol para sa buong gawain</item>
+        <item>Listahang nagtatala lang kung mayroon o wala</item>
+        <item>Hiwalay na antas ng pagganap para sa bawat pamantayan</item>
+        <item>Listahan ng mga bata ayon sa kabuuang marka</item>
+        <item>Sa analitikong rubrik, bawat pamantayan ay may sariling antas ng pagganap. Sa holistikong rubrik, iisa ang pangkalahatang hatol sa gawa.</item>
+    </string-array>
+    <string-array name="case_portfolio">
+        <item>Nagtabi ang guro ng mga rekording ng talumpati noong Hunyo, Agosto at Oktubre. Ginamit niya ang parehong pamantayan upang masundan ang pagbabago sa linaw ng pagsasalita ng bawat bata. Ano ang pangunahing layunin?</item>
+        <item>Pumili ng kinatawan ng klase</item>
+        <item>Subaybayan ang pag-unlad sa paglipas ng panahon</item>
+        <item>Magtalaga ng pangkat bago magsimula ang pagtuturo</item>
+        <item>Ihambing ang hirap ng tatlong gawain</item>
+        <item>Makikita ang sariling pagbabago sa paulit-ulit na obserbasyong may iisang pamantayan. Ang unang pagtataya lamang ay nagbibigay ng panimulang batayan.</item>
+    </string-array>
+    <string-array name="case_transfer">
+        <item>Pagkatapos ng aralin sa pagkiling, naipaliwanag ng lahat ang patalastas na ginamit sa klase. Alin ang pinakamalinaw na patunay na kayang ilapat ng bawat bata ang kasanayan nang mag-isa?</item>
+        <item>Sabay-sabay na ipaulit sa klase ang kahulugan ng pagkiling.</item>
+        <item>Ipasalaysay sa boluntaryo ang naunang patalastas.</item>
+        <item>Ipaayos nang pares ang paliwanag sa pisara.</item>
+        <item>Bigyan ang bawat bata ng bagong patalastas at ipatukoy ang pariralang may pagkiling at ang dahilan.</item>
+        <item>Sinusuri ng bagong halimbawa at sariling paliwanag ang malayang paglalapat. Maaaring hindi makita sa sagot ng pangkat kung sino pa ang nangangailangan ng tulong.</item>
+    </string-array>
+    <string-array name="case_alignment">
+        <item>Aling tanong ang pinakamahusay na pagsusuri kung tugma ang layunin at pagtataya?</item>
+        <item>Kasya ba ang gawain sa isang papel?</item>
+        <item>Pareho ba ang kagamitan ng lahat ng pangkat?</item>
+        <item>Naipakikita ba sa gawain ang kasanayang hinihingi ng layunin?</item>
+        <item>Mabilis bang mamarkahan ng guro ang gawain?</item>
+        <item>Nakasalalay ang pagtutugma sa dapat maipakita ng mga bata. Kahit maginhawa ang gawain, maaaring ibang kasanayan ang nasusukat.</item>
+    </string-array>
+    <string-array name="case_voices">
+        <item>Sa talakayan, tatlong bata lang ang laging unang sumasagot. Naglaan ang guro ng oras para makapagsulat ang lahat, makapagsanay nang pares at makapagbahagi nang salitan. Aling bahagi ng PPST Domain 2 ang tinutugunan?</item>
+        <item>Suporta sa pakikilahok ng mag-aaral</item>
+        <item>Kaligtasang pisikal sa silid</item>
+        <item>Pamamahala ng magulong kilos</item>
+        <item>Pagsasaayos ng kagamitan sa eksperimento</item>
+        <item>Nagbibigay ang gawain ng pagkakataon sa mas maraming bata. Hindi pantay ang pagkakataong magsalita at walang palatandaan ng panggugulo.</item>
+    </string-array>
+    <string-array name="case_map">
+        <item>Hindi mabasa ng batang mahina ang paningin ang maliliit na pangalan sa mapa. Layunin ng aralin na gamitin ang pananda ng mapa sa pagpaplano ng ruta. Aling pagbabago ang nagpapanatili sa layunin?</item>
+        <item>Magbigay ng nakasulat na rutang kokopyahin.</item>
+        <item>Iplano sa kapareha ang ruta at ipaliwanag ito pagkatapos.</item>
+        <item>Palitan ang gawain ng listahan ng mga pangalan ng lugar.</item>
+        <item>Magbigay ng pinalaking mapa at pananda na malinaw ang pagkakaiba ng mga kulay para magamit nang mag-isa.</item>
+        <item>Binabawasan ng pinalaking mapa ang hadlang sa paningin at ang bata pa rin ang magpapasya sa ruta. Hindi makikita ang kasanayan niya kung kapareha ang gagawa nito.</item>
+    </string-array>
+    <string-array name="case_support">
+        <item>Ano ang katangian ng scaffolding sa pagtuturo?</item>
+        <item>Pagpapalit ng target sa mas madaling kasanayan</item>
+        <item>Unti-unting pag-alis ng pansamantalang tulong habang humuhusay ang bata</item>
+        <item>Pagpapanatili ng bawat pahiwatig sa buong markahan</item>
+        <item>Pagbibigay ng parehong dami ng pagsasanay araw-araw</item>
+        <item>Tumutulong ang scaffolding upang magawa ng bata ang orihinal na gawain nang mag-isa. Kapag palaging naroon ang pahiwatig, di malalaman kung kaya na niyang mag-isa.</item>
+    </string-array>
+    <string-array name="case_group">
+        <item>Sa pangkatang pagsisiyasat, iisang bata ang humahawak sa lahat ng kagamitan. Kailangang maipakita ng bawat kasapi kung paano sumusukat ng bolyum. Paano aayusin ng guro ang susunod na pagsubok?</item>
+        <item>Panatilihing tagasukat ang pinakamabilis at pasulatin ang iba.</item>
+        <item>Magtalaga ng permanenteng tungkulin ayon sa kasalukuyang lakas.</item>
+        <item>Pagpalitin ang mga tagasukat at obserbahan ang bawat bata sa pagbasa ng iskala.</item>
+        <item>Ipaulat sa lider ang pamamaraan sa buong pangkat.</item>
+        <item>Sa pagpapalitan, masusubukan ng bawat bata ang pagsukat. Maaaring wasto ang ulat kahit hindi pa lahat ay marunong sumukat kung iisa ang laging gagawa.</item>
+    </string-array>
+    <string-array name="case_context">
+        <item>Sa pagtuturo ng ratio sa pamayanang naghahabi, ginamit ng guro ang padron ng mga lokal na banig. Ipinapaliwanag pa rin ng mga bata ang magkatumbas na ratio gamit ang dating pamantayan. Ano ang nagbago?</item>
+        <item>Pamantayan ng pagganap</item>
+        <item>Kinakailangang operasyong matematikal</item>
+        <item>Bigat ng pagtataya</item>
+        <item>Kontekstong ginamit sa pagtuturo ng konsepto</item>
+        <item>Naging pamilyar ang halimbawa dahil sa lokal na kagamitan. Pareho pa rin ang hinihinging pangangatwiran at pamantayan ng tagumpay.</item>
+    </string-array>
+    <string-array name="case_language">
+        <item>Naipapaliwanag ng bata ang pagsingaw sa wikang gamay niya ngunit hirap siya sa mga terminong Ingles. Layunin ngayon ang pagpapaliwanag ng pagbabago ng estado ng materya. Ano ang pinakamainam na tugon?</item>
+        <item>Tanggapin ang guhit na may paliwanag at iugnay ang mga tawag sa mga terminong Ingles.</item>
+        <item>Ipagpaliban ang gawain hanggang mabigkas niya ang mga depinisyon sa Ingles.</item>
+        <item>Ipaubaya sa kaklaseng mahusay sa Ingles ang pagpapaliwanag para sa kanya.</item>
+        <item>Markahan lamang ang baybay ng mga terminong Ingles sa listahan.</item>
+        <item>Makikita sa guhit at paliwanag ang konsepto sa agham. Makatutulong sa wika ang pag-uugnay ng termino. Ibang kasanayan ang nasusukat sa baybay lamang.</item>
+    </string-array>
+    <string-array name="case_readiness">
+        <item>Ano ang pinakamainam na batayan sa pagpapangkat ayon sa kahandaan para sa isang tiyak na gawain?</item>
+        <item>Permanenteng ayos ng upuan</item>
+        <item>Bagong ebidensiya ng kasanayang kailangan muna</item>
+        <item>Kabuuang ranggo sa lahat ng asignatura</item>
+        <item>Pagkakasunod ng pagpasok sa klase</item>
+        <item>Nakasalalay ang kahandaan sa kasanayang kailangan ngayon. Maaaring matakpan ng ranggo ang tiyak na lakas o kakulangan. Suriing muli ang pangkat kapag may bagong ebidensiya.</item>
+    </string-array>
+    <string-array name="case_sequence">
+        <item>Bago ipagtanggol ng mga bata ang konklusyon, ipinahiwalay muna ng guro ang obserbasyon sa opinyon at saka ipinapili ang suportang datos. Anong pasya sa pagpaplano ang ipinakikita?</item>
+        <item>Pagbabago ng iskala ng marka</item>
+        <item>Pagpapababa ng huling layunin</item>
+        <item>Pag-una sa kailangang kasanayan bago ang mas masalimuot na gawain</item>
+        <item>Pagpapangkat ayon sa gustong gawain</item>
+        <item>Inihahanda ng bawat hakbang ang mga bata sa pagbibigay-katwiran sa konklusyon. Nananatili ang huling layunin habang inaayos ang pagkakasunod ng kasanayan.</item>
+    </string-array>
+    <string-array name="case_access">
+        <item>Hindi kayang manood online ng ilang pamilya. Kailangang ihambing ng mga bata ang dalawang paliwanag sa isang lokal na pangyayari at magbigay ng ebidensiya. Anong alternatibo ang nagpapanatili sa gawain?</item>
+        <item>Magbigay ng nakalimbag na kopya ng dalawang salaysay at parehong gabay sa paghahambing.</item>
+        <item>Ibigay ang buod ng isang salaysay at humingi ng sariling reaksiyon.</item>
+        <item>Magbigay ng listahan ng salita at ipasulat ang kahulugan ng bawat isa.</item>
+        <item>Ipadala ang tapos nang paghahambing upang maisalin ng mga bata.</item>
+        <item>Sa dalawang salaysay at parehong gabay, magagamit pa rin ang ebidensiya at pangangatwiran. Walang maihahambing kung iisa ang ibinigay na buod.</item>
+    </string-array>
+</resources>

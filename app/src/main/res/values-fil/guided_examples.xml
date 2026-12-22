@@ -1,0 +1,22 @@
+<resources>
+    <string name="guided_examples">Mga sitwasyong susuriin</string>
+    <string name="guided_note">Subukang sumagot bago buksan ang paliwanag. Walang marka at puwedeng ulitin kahit offline.</string>
+    <string name="guided_show">Tingnan ang paliwanag</string>
+    <string name="guided_hide">Itago at subukan muli</string>
+    <string name="guided_audience_title">Purposive Communication</string>
+    <string name="guided_audience_prompt">Isinulat ng guro, “Ipasa agad ang mga dokumento.” Kailangang ibalik ng mga magulang ang pinirmahang pahintulot sa field trip sa gurong tagapayo sa Biyernes. Paano mo lilinawin ang mensahe?</string>
+    <string name="guided_audience_answer">“Pakipirmahan ang pahintulot sa field trip at ibalik ito sa gurong tagapayo sa o bago ang Biyernes.” Malinaw ang gagawin, dokumento, tatanggap at takdang araw. Kahit magalang ang paalala, mahirap sundin kung kulang ang detalye.</string>
+    <string name="guided_audience_reading">Purdue OWL • Pagsulat para sa mambabasa</string>
+    <string name="guided_inquiry_title">Pananaliksik-Aksyon</string>
+    <string name="guided_inquiry_prompt">Iilang bata lang ang nakikilahok sa talakayan sa agham. Susubukan ng guro ang pagsasanay nang pares sa loob ng dalawang linggo. Anong tanong sa pananaliksik ang masasagot sa bilang ng nakikilahok?</string>
+    <string name="guided_inquiry_answer">“Paano nagbago ang bahagdan ng mga batang nagsalita kahit minsan sa bawat talakayan mula sa linggo bago ang pagsasanay hanggang sa ikalawang linggo nito?” Bilangin nang isang beses ang bawat nagsalita at hatiin sa bilang ng dumalo. Ipinapakita nito ang paglahok. Kailangan pa ng ibang datos upang malaman ang dahilan.</string>
+    <string name="guided_inquiry_reading">DepEd • Gabay sa pananaliksik, Annex 2</string>
+    <string name="guided_matheval_title">Pagtataya at Ebalwasyon sa Matematika</string>
+    <string name="guided_matheval_prompt">Sabi ng bata, kapag magkapareho ang palibot ng dalawang parihaba, pareho rin ang lawak. Anong maikling gawain ang magpapakita kung nauunawaan niya ang pagkakaiba ng dalawang sukat?</string>
+    <string name="guided_matheval_answer">Ipaguhit sa grid ang mga parihabang 2 × 6 at 3 × 5. Parehong 16 na yunit ang palibot ngunit 12 at 15 kuwadradong yunit ang lawak. Ipapaliwanag sa bata ang pagkakaiba at ipaguhit ang isa pang parihaba na ganoon din ang palibot upang masuri kung mailalapat niya ang natutuhan.</string>
+    <string name="guided_matheval_reading">DepEd • Pagtataya sa klase</string>
+    <string name="guided_paired_title">Estadistika • Magkapares na marka</string>
+    <string name="guided_paired_prompt">Bago ang workshop, 5, 8 at 6 ang marka ng tatlong mag-aaral. Pagkatapos, 8, 7 at 10 ang marka sa parehong pagkakasunod. Ano ang karaniwang pagbabago? Tumaas ba ang marka ng lahat?</string>
+    <string name="guided_paired_answer">Itapat ang dalawang marka ng bawat mag-aaral. Ibawas ang una sa ikalawa upang makuha ang +3, −1 at +4. Ang karaniwang pagbabago ay (3 − 1 + 4) ÷ 3 = +2 puntos. Bumaba ng isang puntos ang ikalawang mag-aaral kahit tumaas ang average.</string>
+    <string name="guided_paired_reading">OpenStax • Magkapares na sampol</string>
+</resources>

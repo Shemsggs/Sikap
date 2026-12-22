@@ -1,0 +1,22 @@
+<resources>
+    <string name="guided_examples">Worked scenarios</string>
+    <string name="guided_note">Try answering before revealing the explanation. These unscored examples work offline and can be repeated.</string>
+    <string name="guided_show">Show explanation</string>
+    <string name="guided_hide">Hide and try again</string>
+    <string name="guided_audience_title">Purposive Communication</string>
+    <string name="guided_audience_prompt">A teacher writes “Submit the required documentation ASAP.” Families need to return a signed trip form to the class adviser by Friday. How would you rewrite the message?</string>
+    <string name="guided_audience_answer">“Please sign the field trip form and return it to the class adviser by Friday.” The reader can identify the action, document, recipient and deadline. A polite but vague reminder still leaves families guessing.</string>
+    <string name="guided_audience_reading">Purdue OWL • Writing for your audience</string>
+    <string name="guided_inquiry_title">Action Research</string>
+    <string name="guided_inquiry_prompt">Only a few pupils contribute during science discussions. A teacher wants to try paired rehearsal for two weeks. What research question could the teacher answer with a participation tally?</string>
+    <string name="guided_inquiry_answer">“How does the share of pupils who speak at least once per discussion change from the baseline week to the second week of paired rehearsal?” Count each speaker once per session and divide by attendance. This tracks participation. A tally alone cannot explain why pupils spoke.</string>
+    <string name="guided_inquiry_reading">DepEd • Research guidelines, Annex 2</string>
+    <string name="guided_matheval_title">Assessment and Evaluation in Mathematics</string>
+    <string name="guided_matheval_prompt">A pupil says that two rectangles with the same perimeter must have the same area. What quick task would reveal whether the pupil can distinguish the two measures?</string>
+    <string name="guided_matheval_answer">Ask the pupil to draw a 2 × 6 rectangle and a 3 × 5 rectangle on a unit grid. Both have a perimeter of 16 units. Their areas are 12 and 15 square units. Ask the pupil to explain the difference, then draw another rectangle with the same perimeter to check transfer.</string>
+    <string name="guided_matheval_reading">DepEd • Classroom assessment</string>
+    <string name="guided_paired_title">Statistics • Paired scores</string>
+    <string name="guided_paired_prompt">Three learners scored 5, 8 and 6 before a workshop. In the same order, they scored 8, 7 and 10 afterward. What was the mean change? Did everyone improve?</string>
+    <string name="guided_paired_answer">Match each learner’s scores. Subtract the earlier score from the later one to get +3, −1 and +4. The mean change is (3 − 1 + 4) ÷ 3 = +2 points. The second learner dropped one point. A positive average can hide individual declines.</string>
+    <string name="guided_paired_reading">OpenStax • Paired samples</string>
+</resources>

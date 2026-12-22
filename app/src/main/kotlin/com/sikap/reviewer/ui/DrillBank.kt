@@ -19,6 +19,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.sikap.reviewer.R
 import com.sikap.reviewer.domain.Drill
+import com.sikap.reviewer.domain.ClassroomCase
 import com.sikap.reviewer.domain.DrillSet
 import com.sikap.reviewer.domain.Level
 import com.sikap.reviewer.domain.PracticeQuestion
@@ -28,6 +29,10 @@ import com.sikap.reviewer.domain.StudySubject
 internal data class QuestionCopy(val prompt: String, val options: List<String>, val explanation: String)
 
 internal fun Resources.questionCopy(item: PracticeQuestion): QuestionCopy = when (item) {
+    is ClassroomCase -> {
+        val parts = getStringArray(item.content())
+        QuestionCopy(parts.first(), parts.slice(1..4), parts.last())
+    }
     is SampleItem -> {
         val (prompt, options, why) = sampleCopy(item)
         QuestionCopy(getString(prompt), getStringArray(options).toList(), getString(why))
@@ -68,7 +73,8 @@ internal fun SubjectList(select: (StudySubject) -> Unit) {
             Card(onClick = { select(subject) }, modifier = Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(stringResource(subject.title()), style = MaterialTheme.typography.titleMedium)
-                    Text(stringResource(R.string.study_count, subject.questionCount), color = MaterialTheme.colorScheme.primary)
+                    Text(stringResource(R.string.study_count, subject.discussions().size, subject.questionCount),
+                        color = MaterialTheme.colorScheme.primary)
                 }
             }
         }
@@ -76,8 +82,9 @@ internal fun SubjectList(select: (StudySubject) -> Unit) {
 }
 
 @Composable
-internal fun SubjectLessons(subject: StudySubject, practice: SamplePracticeViewModel) {
+internal fun SubjectLessons(subject: StudySubject, practice: SamplePracticeViewModel, openTutor: (Int) -> Unit) {
     Text(stringResource(R.string.study_source_note), color = MaterialTheme.colorScheme.onSurfaceVariant)
+    TosDiscussions(subject, openTutor)
     if (subject.lessons.size > 1) {
         Button(onClick = { practice.startSubject(subject) }, modifier = Modifier.heightIn(min = 48.dp)) {
             Text(stringResource(R.string.study_whole, subject.questionCount))

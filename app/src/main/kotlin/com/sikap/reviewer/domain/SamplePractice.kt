@@ -23,7 +23,8 @@ enum class SampleItem(override val key: String, override val correctOption: Int,
 
         private val catalog by lazy { entries.associateBy { it.key } }
 
-        fun find(key: String): PracticeQuestion? = catalog[key] ?: DrillSet.find(key)
+        fun find(key: String): PracticeQuestion? =
+            catalog[key] ?: ClassroomCase.entries.firstOrNull { it.key == key } ?: DrillSet.find(key)
 
         fun restore(keys: List<String>?): List<PracticeQuestion> {
             // Sessions created before topic practice used the original four items.
@@ -44,6 +45,7 @@ data class SampleAttempt(
 data class PracticeSummary(val answered: Int, val correct: Int)
 
 interface SamplePracticeHistory {
+    fun roundProgress(round: ClassroomRound): Flow<RoundProgress>
     val latestAnswers: Flow<List<ReviewAnswer>>
     val summary: Flow<PracticeSummary>
     suspend fun record(attempt: SampleAttempt): Int

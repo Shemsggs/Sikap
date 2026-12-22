@@ -1,6 +1,11 @@
 package com.sikap.reviewer.ui
 
 import androidx.annotation.StringRes
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -187,6 +192,10 @@ fun SikapApp(
                             practice,
                             openFlashcards = { navController.navigate(flashcardRoute) { launchSingleTop = true } },
                             openGuide = { navController.navigate(guideRoute) { launchSingleTop = true } },
+                            openTutor = { topic ->
+                                accounts.selectTopic(topic)
+                                navigate(Destination.Ai)
+                            },
                         )
                     }
                     composable(guideRoute) {
@@ -209,11 +218,8 @@ fun SikapApp(
                         }
                     }
                     composable(Destination.Ai.route) {
-                        Page(R.string.nav_ai) {
-                            Text(
-                                stringResource(R.string.ai_unavailable),
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
+                        Page(R.string.nav_ai, resetScrollOn = account.tutor.topic) {
+                            TutorPanel(account, accounts) { navigate(Destination.Profile) }
                             Text(
                                 stringResource(R.string.documents),
                                 style = MaterialTheme.typography.headlineSmall,
@@ -261,13 +267,30 @@ internal fun Page(@StringRes title: Int, resetScrollOn: Any? = null, content: @C
                 .padding(horizontal = 24.dp, vertical = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            Text(
-                text = stringResource(title),
-                style = MaterialTheme.typography.titleLarge,
-                modifier = Modifier.semantics { heading() },
-            )
+            if (title == R.string.app_name) {
+                SikapBrand()
+            } else {
+                Text(
+                    text = stringResource(title),
+                    style = MaterialTheme.typography.titleLarge,
+                    modifier = Modifier.semantics { heading() },
+                )
+            }
             Spacer(Modifier.height(8.dp))
             content()
+        }
+    }
+}
+
+@Composable
+private fun SikapBrand() {
+    val ink = if (MaterialTheme.colorScheme.background.red > 0.5f) Color(0xFF14315E) else Color.White
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+        Image(painterResource(R.drawable.ic_sikap), null, Modifier.size(88.dp))
+        Column {
+            Icon(painterResource(R.drawable.sikap_wordmark), stringResource(R.string.app_name),
+                Modifier.size(150.dp, 56.dp).semantics { heading() }, tint = ink)
+            Text(stringResource(R.string.brand_subtitle), color = ink, fontSize = 12.sp, letterSpacing = 3.sp)
         }
     }
 }

@@ -1,5 +1,18 @@
 # Curriculum sources
 
+## Worked scenarios · draft v1
+
+Study → LEPT review guide → Worked scenarios offers four original, bilingual self-checks. The reader can reveal and hide each explanation independently. These examples have no saved answers, grades or mastery credit. They are supplemental topics pending educator review. They do not define subject eligibility or official coverage.
+
+| Topic | What to check | Background reading |
+| --- | --- | --- |
+| Purposive communication | Revise a notice so a family can act on it | [Purdue OWL on writing for an audience](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/business_writing_for_administrative_and_clerical_staff/general_guidelines.html) |
+| Action research | Match a research question to an observable participation measure | [DepEd Order 16, s. 2017, Annex 2](https://www.deped.gov.ph/wp-content/uploads/2018/10/DO_s2017_016.pdf#page=23) |
+| Assessment in mathematics | Use a counterexample to check understanding of area and perimeter | [DepEd Order 8, s. 2015](https://www.deped.gov.ph/wp-content/uploads/2015/04/DO_s2015_08.pdf) |
+| Statistics | Compare paired observations and interpret the direction of change | [OpenStax, Matched or Paired Samples](https://openstax.org/books/introductory-statistics-2e/pages/10-4-matched-or-paired-samples) |
+
+Editorial checks for future scored sets should include solving each numerical question independently, verifying that exactly one displayed option matches, and checking that the rationale supports that option. Comparing key letters alone misses missing or misplaced choices. Use fresh situations for post-tests and check for repeated answer patterns.
+
 The initial profile catalog uses the classification in [PRC Resolution No. 2053(A), series of 2025](https://www.prc.gov.ph/prc-resolution-no-2053a-s-2025). Its first applicable sitting was the September 2025 LEPT, originally scheduled for September 21 in the [PRC examination schedule](https://prc.gov.ph/2025-schedule-examination). The catalog uses the degree and specialization options corroborated by the [PRC application announcement](https://www.prc.gov.ph/article/prc-announces-opening-applications-september-2025-lept).
 
 [PRB Resolution No. 11, series of 2025](https://www.prc.gov.ph/sites/default/files/2025-11%20published%20PROFESSIONAL%20TEACHERS.pdf) amends the enhanced Table of Specifications. The publication stamp records March 25, 2025, with immediate effect. Competencies and allocations still need structured editorial verification before they can drive question selection.

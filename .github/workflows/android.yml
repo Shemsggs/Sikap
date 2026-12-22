@@ -27,4 +27,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: node --test supabase/functions/ai-chat/gateway.test.mjs
+      - run: node --test supabase/functions/ai-chat/*.test.mjs

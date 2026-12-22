@@ -1,0 +1,25 @@
+<resources>
+    <string name="tutor_title">AI tutor</string>
+    <string name="tutor_ask_topic">Magtanong sa AI tutor</string>
+    <string name="tutor_lesson">Aralin · %1$s</string>
+    <string name="tutor_sample">Tingnan ang offline na halimbawa</string>
+    <string name="tutor_close">Itago ang halimbawa</string>
+    <string name="tutor_local">Mula sa offline na aralin · Gawa ng AI at susuriin pa ng guro</string>
+    <string name="tutor_example">Ipaliwanag ang “%1$s” gamit ang sitwasyon sa klase at bigyan ako ng isang tanong na susubukan ko.</string>
+    <string name="tutor_use">Gamitin ang mungkahing tanong</string>
+    <string name="tutor_privacy">Ang tanong lang sa ibaba ang ipapadala sa online tutor gamit ang Supabase at NVIDIA. Iwasan ang pribadong detalye. Hiwalay ang bawat tanong. Suriin ang sagot ng AI gamit ang mga sanggunian.</string>
+    <string name="tutor_language">Wika ng sagot</string>
+    <string name="tutor_en">English</string>
+    <string name="tutor_fil">Filipino</string>
+    <string name="tutor_taglish">Taglish</string>
+    <string name="tutor_question">Tanong mo sa aralin</string>
+    <string name="tutor_count">%1$d / %2$d</string>
+    <string name="tutor_send">Ipadala ang tanong</string>
+    <string name="tutor_profile">Mag-sign in sa Profile para makapagtanong online</string>
+    <string name="tutor_waiting">Inihahanda ang paliwanag…</string>
+    <string name="tutor_limit">Naabot mo na ang limit ng tutor. Subukan ulit mamaya.</string>
+    <string name="tutor_offline">Suriin ang koneksyon o subukan mamaya. Narito pa ang tanong mo. Maaaring mabilang ulit ang bagong pagpapadala.</string>
+    <string name="tutor_failed">Walang magamit na sagot. Suriin ang tanong bago muling ipadala.</string>
+    <string name="tutor_clear">Burahin ang tanong at mga sagot</string>
+    <string name="tutor_recent">Huling apat na sagot sa device hanggang mag-sign out o mag-restart ang app · Hindi beripikadong AI</string>
+</resources>

@@ -39,6 +39,63 @@ class MainActivityTest {
     }
 
     @Test
+    fun workedScenariosRevealAndResetIndependently() {
+        val res = compose.activity.resources
+        compose.onNodeWithText(res.getString(R.string.open_study)).performClick()
+        compose.onNodeWithText(res.getString(R.string.guide_title)).performScrollTo().performClick()
+        val answers = listOf(
+            R.string.guided_audience_answer, R.string.guided_inquiry_answer,
+            R.string.guided_matheval_answer, R.string.guided_paired_answer,
+        )
+        answers.forEachIndexed { index, answer ->
+            val explanation = compose.onNodeWithText(res.getString(answer))
+            explanation.assertDoesNotExist()
+            compose.onAllNodesWithText(res.getString(R.string.guided_show))[index].performScrollTo().performClick()
+            explanation.performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText(res.getString(R.string.guided_hide)).performScrollTo().performClick()
+            explanation.assertDoesNotExist()
+        }
+    }
+
+    @Test
+    fun lessonOffersOfflineExampleAndEditableTutorDraft() {
+        val res = compose.activity.resources
+        fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
+        click(R.string.open_study)
+        click(R.string.study_by_subject)
+        click(R.string.subject_self)
+        click(R.string.tutor_ask_topic)
+        val topic = res.getStringArray(R.array.tos_10_1)
+        click(R.string.tutor_sample)
+        compose.onNodeWithText(topic[3]).performScrollTo().assertIsDisplayed()
+        click(R.string.tutor_close)
+        click(R.string.tutor_use)
+        compose.onNodeWithText(res.getString(R.string.tutor_example, topic[0])).performScrollTo().assertIsDisplayed()
+        click(R.string.tutor_fil)
+        click(R.string.tutor_clear)
+        compose.onNodeWithText(res.getString(R.string.tutor_send)).assertDoesNotExist()
+        compose.onNodeWithText(res.getString(R.string.documents)).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun discussionsSwitchTopicsAndHidePreviousAnswer() {
+        val res = compose.activity.resources
+        fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()
+        click(R.string.open_study)
+        click(R.string.study_by_subject)
+        click(R.string.subject_self)
+        val first = res.getStringArray(R.array.tos_10_1)
+        val second = res.getStringArray(R.array.tos_10_2)
+        compose.onNodeWithText(first[1]).performScrollTo().assertIsDisplayed()
+        click(R.string.tos_show)
+        compose.onNodeWithText(first[3]).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText(res.getString(R.string.tos_topic, "10.2", second[0])).performScrollTo().performClick()
+        compose.onNodeWithText(second[2]).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText(first[3]).assertDoesNotExist()
+        compose.onNodeWithText(second[3]).assertDoesNotExist()
+    }
+
+    @Test
     fun practiceBankShowsSourceAfterCheckingAnAnswer() {
         val res = compose.activity.resources
         fun click(id: Int) = compose.onNodeWithText(res.getString(id)).performScrollTo().performClick()

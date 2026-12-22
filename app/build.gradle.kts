@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -18,16 +20,31 @@ android {
         applicationId = "com.sikap.reviewer"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 3
+        versionName = "0.5.0-beta.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        val supabaseUrl = providers.environmentVariable("SIKAP_SUPABASE_URL").orElse("").get().trim()
-        val supabaseKey = providers.environmentVariable("SIKAP_SUPABASE_PUBLISHABLE_KEY").orElse("").get().trim()
+        val urlEnv = providers.environmentVariable("SIKAP_SUPABASE_URL")
+        val keyEnv = providers.environmentVariable("SIKAP_SUPABASE_PUBLISHABLE_KEY")
+        // Never combine a CI project URL with a local project's key.
+        val local = Properties()
+        if (!urlEnv.isPresent && !keyEnv.isPresent) {
+            val file = rootProject.file("local.properties")
+            if (file.isFile) file.inputStream().use { local.load(it) }
+        }
+        val supabaseUrl = (urlEnv.orNull ?: local.getProperty("SIKAP_SUPABASE_URL", "")).trim()
+        val supabaseKey = (keyEnv.orNull ?: local.getProperty("SIKAP_SUPABASE_PUBLISHABLE_KEY", "")).trim()
         require(supabaseKey.isEmpty() || supabaseKey.startsWith("sb_publishable_")) {
             "Use a Supabase publishable key. Keep server credentials off the Android build."
         }
         buildConfigField("String", "SUPABASE_URL", buildConfigString(supabaseUrl))
         buildConfigField("String", "SUPABASE_PUBLISHABLE_KEY", buildConfigString(supabaseKey))
+    }
+
+    buildTypes {
+        release {
+            // Keep the release-signed beta alongside debug-signed alpha installs.
+            applicationIdSuffix = ".beta"
+        }
     }
 
     buildFeatures {

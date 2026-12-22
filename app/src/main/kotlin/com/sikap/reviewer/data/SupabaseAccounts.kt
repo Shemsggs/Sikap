@@ -7,6 +7,8 @@ import com.sikap.reviewer.domain.Accounts
 import com.sikap.reviewer.domain.ExamProfile
 import com.sikap.reviewer.domain.StudyAccount
 import com.sikap.reviewer.domain.StudyProfile
+import com.sikap.reviewer.domain.Tutor
+import com.sikap.reviewer.domain.TutorRequest
 import com.sikap.reviewer.domain.parseStudyDate
 import dagger.Binds
 import dagger.Module
@@ -15,6 +17,7 @@ import dagger.hilt.components.SingletonComponent
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.android.Android
 import io.ktor.client.plugins.HttpTimeout
+import io.ktor.client.plugins.timeout
 import io.ktor.client.request.header
 import io.ktor.client.request.request
 import io.ktor.client.request.setBody
@@ -67,7 +70,17 @@ internal fun supabaseOrigin(input: String): String? {
     return input.trimEnd('/')
 }
 
-internal class SupabaseAccounts @Inject constructor(private val store: AccountSessionStore) : Accounts {
+private const val tutorPath = "/functions/v1/ai-chat"
+
+internal fun parseTutorReply(value: JSONObject): String {
+    val reply = (value.opt("reply") as? String)?.trim()
+    if (reply.isNullOrEmpty() || reply.length > TutorRequest.MAX_REPLY ||
+        value.optJSONArray("citations")?.length() != 0) throw AccountFailure(Reason.Rejected)
+    return reply
+}
+
+@Singleton
+internal class SupabaseAccounts @Inject constructor(private val store: AccountSessionStore) : Accounts, Tutor {
     private val origin = supabaseOrigin(BuildConfig.SUPABASE_URL)
     private val key = BuildConfig.SUPABASE_PUBLISHABLE_KEY
     override val configured = origin != null && key.startsWith("sb_publishable_")
@@ -134,6 +147,15 @@ internal class SupabaseAccounts @Inject constructor(private val store: AccountSe
         call("/auth/v1/user", json("password" to password), verified.access, HttpMethod.Put)
         recovery = null
         revoke(verified)
+    }
+
+    override suspend fun ask(request: TutorRequest): String {
+        val payload = json(
+            "requestId" to request.requestId,
+            "language" to request.language.code,
+            "prompt" to request.prompt,
+        )
+        return parseTutorReply(objectBody(signedRequest(tutorPath, payload)))
     }
 
     override suspend fun loadProfile(): StudyProfile? {
@@ -246,6 +268,10 @@ internal class SupabaseAccounts @Inject constructor(private val store: AccountSe
         val (status, text) = try {
             val response = client.request("${checkNotNull(origin)}$path") {
                 method = verb
+                if (path == tutorPath) timeout {
+                    requestTimeoutMillis = 65_000
+                    socketTimeoutMillis = 60_000
+                }
                 header("apikey", key)
                 if (token != null) header("Authorization", "Bearer $token")
                 if (payload != null) {
@@ -280,6 +306,8 @@ internal class SupabaseAccounts @Inject constructor(private val store: AccountSe
 @InstallIn(SingletonComponent::class)
 internal abstract class AccountsModule {
     @Binds
-    @Singleton
     abstract fun accounts(implementation: SupabaseAccounts): Accounts
+
+    @Binds
+    abstract fun tutor(implementation: SupabaseAccounts): Tutor
 }

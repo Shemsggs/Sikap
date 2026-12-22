@@ -1,0 +1,286 @@
+<resources>
+    <string name="tos_general">General Education · TOS 2025</string>
+    <string name="tos_prof">Elementary Professional Education · TOS 2025</string>
+    <string name="tos_topic">%1$s · %2$s</string>
+    <string name="tos_show">Show answer</string>
+    <string name="tos_hide">Hide answer</string>
+    <string name="tos_reading">Further reading</string>
+    <string name="tos_practice">Practice sets for selected topics</string>
+
+    <string-array name="tos_1_1">
+        <item>Repair a misunderstanding</item>
+        <item>Good communication includes checking what the listener understood. “Send it after class” leaves the file, time and destination open to interpretation. A learner who asks “Do you mean the revised outline in the class folder by 4 p.m.?” gives the sender a chance to correct all three details.</item>
+        <item>Why might “Do you understand?” miss the problem?</item>
+        <item>A yes can hide two different interpretations. Ask the listener to restate the task.</item>
+    </string-array>
+    <string-array name="tos_1_2">
+        <item>Write for a specific audience</item>
+        <item>The same event calls for different details in different documents. A report to the principal might begin, “Attendance fell from 42 to 35 after the schedule change.” A message to families should lead with the action they can take, such as confirming the new meeting time.</item>
+        <item>Does the report prove the schedule caused the drop?</item>
+        <item>No. “After” marks sequence. A causal claim needs evidence about other possible reasons.</item>
+    </string-array>
+    <string-array name="tos_2_1">
+        <item>Evidence in academic Filipino</item>
+        <item>In academic Filipino, distinguish the measured result from your interpretation. “Labingwalo sa 24 ang nakatapos” reports a count. “Nakatulong ang bagong gabay” offers an explanation. A stronger report identifies the group, the task and the comparison behind the explanation.</item>
+        <item>How could you report the count as a percentage?</item>
+        <item>“Tatlo sa bawat apat, o 75 porsiyento, ang nakatapos.” Keep the original group size available.</item>
+    </string-array>
+    <string-array name="tos_2_2">
+        <item>Minutes, notices and proposals</item>
+        <item>Minutes document decisions. A notice tells affected people what to do. A proposal asks for approval and explains a need. If a class votes to start a library, the minutes record the vote, the notice announces collection dates and a proposal might request shelving.</item>
+        <item>Which document would resolve a dispute about who agreed to collect books?</item>
+        <item>Check the approved minutes for the assignment and decision.</item>
+    </string-array>
+    <string-array name="tos_3_1">
+        <item>From declaration to republic</item>
+        <item>The declaration of independence in June 1898, the work of the Malolos Congress and the inauguration of the First Philippine Republic in January 1899 answered distinct questions. The declaration asserted independence. The constitution set out how public power would be organized. Inauguration marked the start of government under that framework.</item>
+        <item>Which event would you study to explain how laws were to be made?</item>
+        <item>Examine the constitution and the proceedings that shaped it.</item>
+    </string-array>
+    <string-array name="tos_3_2">
+        <item>How political change affects society</item>
+        <item>A change of government can alter who makes decisions and how citizens make claims. To study the transition from colonial rule to a republic, compare an institutional rule with evidence of everyday participation. A constitution describes a formal arrangement. A petition can show how particular residents tried to use it.</item>
+        <item>Can one petition establish that every resident had a voice?</item>
+        <item>Check who signed, who was absent and how officials responded before generalizing.</item>
+    </string-array>
+    <string-array name="tos_4_1">
+        <item>How fiction can influence a nation</item>
+        <item>Rizal used fiction to examine life under colonial rule. In reading Noli Me Tangere and El Filibusterismo, connect a character’s experience to the institution shaping it. A conflict over schooling, for example, can lead readers to ask who controls knowledge and whose interests a school serves.</item>
+        <item>How could you support a claim about influence?</item>
+        <item>Pair a passage with a reader’s letter or published response showing how the idea was received.</item>
+    </string-array>
+    <string-array name="tos_4_2">
+        <item>Rizal, Bonifacio and translation</item>
+        <item>Andrés Bonifacio translated Rizal’s farewell poem into Tagalog as Pahimakas. Translation offers concrete evidence that another historical figure engaged with Rizal’s work. It also made a reflection on sacrifice accessible to readers who could read Tagalog but did not read Spanish.</item>
+        <item>Does translation prove both men agreed on every strategy?</item>
+        <item>It shows engagement with the poem. Compare their other writings before making a wider claim.</item>
+    </string-array>
+    <string-array name="tos_5_1">
+        <item>Trace a global issue locally</item>
+        <item>Map a link from a global event to a local household. An increase in world fuel prices can raise delivery costs. A vendor might absorb the cost, raise prices or reduce trips. These alternatives explain why two towns can feel the same event differently.</item>
+        <item>What local evidence would distinguish these responses?</item>
+        <item>Compare delivery frequency, receipts and selling prices before and after the change.</item>
+    </string-array>
+    <string-array name="tos_5_2">
+        <item>Connect a Philippine project to a global goal</item>
+        <item>A school can contribute to responsible consumption by measuring discarded food and changing serving sizes. Decide how to measure the result before launching the project. Total waste may fall simply because fewer pupils attend. Waste per meal makes comparisons more informative.</item>
+        <item>Waste falls from 10 kg for 100 meals to 8 kg for 80 meals. Has waste per meal improved?</item>
+        <item>Both equal 100 g per meal.</item>
+    </string-array>
+    <string-array name="tos_6_1">
+        <item>From a visual detail to an interpretation</item>
+        <item>Start with a detail another viewer can locate. In a painting of a busy market, a lone seated figure surrounded by empty space may seem isolated. The contrast between crowded stalls and the open space supports that reading. A different interpretation needs its own visual evidence.</item>
+        <item>What if the figure is smiling and looking toward a friend?</item>
+        <item>The open space might suggest a moment of rest. Revise the reading when new details matter.</item>
+    </string-array>
+    <string-array name="tos_6_2">
+        <item>Compare art forms on their own terms</item>
+        <item>A painting can draw attention through contrast, a dance through movement and stillness, a song through rhythm and silence. Compare how two works convey the same idea. A painted procession may use repeated shapes while a dance uses repeated steps to suggest unity.</item>
+        <item>Why is realistic likeness a poor sole criterion for a dance?</item>
+        <item>It overlooks timing, gesture and the relationships among performers.</item>
+    </string-array>
+    <string-array name="tos_7_1">
+        <item>Rainfall, runoff and soil protection</item>
+        <item>Rain can soak into soil or flow over the surface. Paving reduces the area available for infiltration. Fast runoff can carry exposed soil into streams. A school might compare runoff from trays of bare and grass-covered soil to investigate how plant cover affects erosion.</item>
+        <item>Which factors should stay the same?</item>
+        <item>Match the slope, soil type, starting moisture, water volume and pouring time. Change only the cover.</item>
+    </string-array>
+    <string-array name="tos_7_2">
+        <item>How sunlight becomes electricity</item>
+        <item>A photovoltaic cell contains a semiconductor. Light transfers energy to charges in the material, and the structure directs their movement to produce current through a connected circuit. A solar study lamp also needs storage if learners will use it after sunset.</item>
+        <item>Which component supplies the lamp at night?</item>
+        <item>A charged battery stores energy collected during daylight. The panel converts light when available.</item>
+    </string-array>
+    <string-array name="tos_8_1">
+        <item>Ratios, fractions and the reference whole</item>
+        <item>A ratio of two red tiles to three blue tiles compares parts. The fraction of all tiles that are red is 2/5 because the whole contains five parts. Scaling both counts by four gives eight red and twelve blue, preserving both the ratio and fraction.</item>
+        <item>A class has 30 tiles in the same ratio. How many are blue?</item>
+        <item>Each part is 30 ÷ 5 = 6. Three parts give 18 blue tiles.</item>
+    </string-array>
+    <string-array name="tos_8_2">
+        <item>Break-even decisions in daily life</item>
+        <item>A printing shop charges ₱40 plus ₱2 per sheet. Another charges ₱4 per sheet. Separate the fixed fee from the cost that changes with quantity. Equating 40 + 2n and 4n gives n = 20. At that point both cost ₱80.</item>
+        <item>When is the first shop cheaper?</item>
+        <item>At 21 sheets the totals are ₱82 and ₱84. Each extra sheet increases the saving by ₱2.</item>
+    </string-array>
+    <string-array name="tos_9_1">
+        <item>Fairness and shared resources</item>
+        <item>A school has fewer tablets than pupils. Equal turns give everyone the same time. Giving extra access to learners without a device at home responds to a difference in opportunity. Compare the underlying principles and consider whose learning would otherwise be constrained.</item>
+        <item>How might a teacher combine both aims?</item>
+        <item>Guarantee a basic turn for everyone, then assign extra slots using a clear need-based rule without publicly labeling pupils.</item>
+    </string-array>
+    <string-array name="tos_9_2">
+        <item>Test the reasoning in a moral dilemma</item>
+        <item>A friend asks for an exception to a submission deadline. Separate the facts, the rule and the reason for an exception. If the reason is a documented disruption, consider how the same rule would apply to another learner with comparable circumstances.</item>
+        <item>What would make the decision inconsistent?</item>
+        <item>Granting the exception solely because of friendship while denying it to someone with the same need.</item>
+    </string-array>
+    <string-array name="tos_10_1">
+        <item>Freud’s model of conflicting motives</item>
+        <item>In Freud’s theory, the id seeks immediate satisfaction, the superego represents internalized standards and the ego negotiates with reality. Imagine wanting to abandon a difficult task, feeling bound by a promise and choosing a short break before finishing. These are roles in a historical model of personality, not anatomical structures.</item>
+        <item>Which role finds a workable compromise?</item>
+        <item>The ego weighs the impulse, the commitment and the available time. One act alone cannot diagnose personality.</item>
+    </string-array>
+    <string-array name="tos_10_2">
+        <item>Self-concept and teaching practice</item>
+        <item>Carl Rogers distinguished the self people perceive from the self they hope to become. An intern wants to be a patient listener but notices that she interrupts pupils. The gap can guide a specific growth goal. She can pause after asking a question and ask a mentor to track interruptions.</item>
+        <item>What evidence would help her reflect?</item>
+        <item>Compare interruptions across similar lessons and ask pupils whether they had time to explain their thinking.</item>
+    </string-array>
+    <string-array name="tos_a1_1">
+        <item>Teaching through inquiry</item>
+        <item>A pragmatist teacher starts with a problem pupils can investigate. When the school garden wilts, groups test explanations. A sociological lens adds a second question about whose ideas get heard when groups assign roles.</item>
+        <item>The same pupil always decides. What can change?</item>
+        <item>Rotate leadership and collect a prediction from each member before discussion.</item>
+    </string-array>
+    <string-array name="tos_a1_2">
+        <item>Remove barriers to participation</item>
+        <item>Inclusion starts by separating the target skill from the task format. If pupils must explain a food chain, a tactile diagram and oral response can let a pupil with low vision demonstrate the same reasoning as classmates.</item>
+        <item>What stays constant?</item>
+        <item>Everyone must explain the direction of energy transfer correctly.</item>
+    </string-array>
+    <string-array name="tos_a2_1">
+        <item>Professional judgment online</item>
+        <item>A teacher wants advice about a pupil’s behavior. Even on a personal account, classmates may recognize a story from the date, grade and details. Seek advice privately from the appropriate colleague and share only relevant observations.</item>
+        <item>Is removing the name enough?</item>
+        <item>No. A unique incident can still identify the child.</item>
+    </string-array>
+    <string-array name="tos_a2_2">
+        <item>Teaching students to verify claims</item>
+        <item>An AI summary attributes a claim to a study. The teacher models how to find the original report, check its participants and compare its conclusion with the summary. Learners then document where the accounts differ.</item>
+        <item>What if the report cannot be found?</item>
+        <item>Mark the claim unverified and look for independent evidence.</item>
+    </string-array>
+    <string-array name="tos_a2_3">
+        <item>Community leadership and resources</item>
+        <item>For a local weaving unit, the teacher consults artisans about what they wish to share, works with colleagues to adapt activities and sets a fair schedule for limited equipment. Ethical leadership includes crediting contributors.</item>
+        <item>A donor wants one section to use all the looms. What can the teacher propose?</item>
+        <item>A rotation based on learning needs with transparent criteria.</item>
+    </string-array>
+    <string-array name="tos_b1_1">
+        <item>Evaluate a curriculum revision</item>
+        <item>Work samples reveal that pupils can compute but cannot explain estimates. The team reviews research on worked examples, designs paired examples with prompts, pilots them and compares explanations on equivalent tasks using one rubric.</item>
+        <item>Why use a new problem at the end?</item>
+        <item>It checks whether learners can transfer their reasoning beyond a rehearsed answer.</item>
+    </string-array>
+    <string-array name="tos_b2_1">
+        <item>Read a sponsored post critically</item>
+        <item>A post advertises a bag for twelve payments of ₱100. Pupils identify the sponsor, compare the total with a ₱950 cash price and design a graphic explaining the difference. The task combines media, financial and visual literacy.</item>
+        <item>How much extra is paid before other fees?</item>
+        <item>Twelve payments total ₱1,200, so the difference is ₱250.</item>
+    </string-array>
+    <string-array name="tos_b2_2">
+        <item>Sequence a spiral lesson</item>
+        <item>Pupils who can fold paper into halves revisit fractions by making fourths. They overlay two fourths on one half, draw the match and explain equivalence with symbols. The familiar idea returns at a higher level of reasoning.</item>
+        <item>Which exit task fits the goal?</item>
+        <item>Ask pupils to justify why three sixths also cover half of the same whole.</item>
+    </string-array>
+    <string-array name="tos_b2_3">
+        <item>Connect community practices across subjects</item>
+        <item>Families describe different ways of reusing containers. Pupils ask permission to record stories, classify materials in science and write a multilingual guide. They compare environmental effects without assuming all households follow one custom.</item>
+        <item>What makes the project interdisciplinary?</item>
+        <item>The science classification shapes the recommendations in the writing task.</item>
+    </string-array>
+    <string-array name="tos_b3_1">
+        <item>Choose materials with the community</item>
+        <item>Before projecting a recording of an Indigenous story, consult its custodians about appropriate classroom use. Agree on listening routines, give context and invite voluntary contributions. A child should never have to speak for an entire community.</item>
+        <item>What if classroom sharing is inappropriate?</item>
+        <item>Choose a community-approved public story that supports the same objective.</item>
+    </string-array>
+    <string-array name="tos_b3_2">
+        <item>Match tools to learning needs</item>
+        <item>For a lesson on shadows, one station uses a simulation and another uses a lamp and cardboard. Both groups change one distance at a time and record shadow size. Shared instructions make the observations comparable.</item>
+        <item>The internet fails. What should remain?</item>
+        <item>Keep the prediction, controlled change and observation using the lamp.</item>
+    </string-array>
+    <string-array name="tos_c1_1">
+        <item>Plan, monitor and revise</item>
+        <item>Before reading, pupils choose a goal. At a pause they sketch or say what they understand, mark a confusing detail and choose a repair strategy. This is metacognition because learners monitor and adjust their own thinking.</item>
+        <item>What should follow rereading?</item>
+        <item>Explain the confusing part again and check whether it now fits the passage.</item>
+    </string-array>
+    <string-array name="tos_c1_2">
+        <item>Design for different home situations</item>
+        <item>A family history task assumes everyone has photos and a parent available for an interview. Offer a fictional family record or a school archive as alternatives so everyone can practice ordering events without disclosing personal circumstances.</item>
+        <item>What should the rubric reward?</item>
+        <item>Accurate sequencing and evidence from the chosen record.</item>
+    </string-array>
+    <string-array name="tos_c1_3">
+        <item>Differentiate using evidence</item>
+        <item>An initial task shows that some pupils struggle to read graph scales while others can already compare trends. Give the first group guided scale practice and the second a graph with missing labels. Regroup after a common check.</item>
+        <item>Why change groups?</item>
+        <item>New evidence may show that pupils need different support now.</item>
+    </string-array>
+    <string-array name="tos_c1_4">
+        <item>Apply developmental research carefully</item>
+        <item>Suppose a study finds that younger bilingual pupils explain sequences better after oral rehearsal with a peer. Try paired storytelling with familiar examples, allow drawing if handwriting is tiring and check individual understanding afterward.</item>
+        <item>Can a weak written response alone establish poor reasoning?</item>
+        <item>No. Language demands and motor effort may also affect performance.</item>
+    </string-array>
+    <string-array name="tos_d1_1">
+        <item>Match the assessment to the skill</item>
+        <item>A multiple-choice item can check recognition of a balanced meal. To assess planning within a budget, provide prices and ask learners to justify an actual menu. A rubric can separate nutrition, cost and reasoning.</item>
+        <item>Would naming food groups suffice?</item>
+        <item>No. It leaves the budget decision untested.</item>
+    </string-array>
+    <string-array name="tos_d1_2">
+        <item>Formative and summative uses</item>
+        <item>A short quiz guides tomorrow’s small groups when the teacher uses errors to plan instruction. A similar quiz at the end of a unit can summarize attainment. Purpose and use distinguish these assessments even when the format matches.</item>
+        <item>A teacher changes the next example after a quick poll. Which use is this?</item>
+        <item>Formative, because the response shaped instruction.</item>
+    </string-array>
+    <string-array name="tos_d1_3">
+        <item>Test items, processes and products</item>
+        <item>Map each test item to an objective and check that only one option is defensible for a single-answer question. For an experiment, observe measuring technique separately from the accuracy of the final graph.</item>
+        <item>Can the graph prove correct tool handling?</item>
+        <item>No. Use a process checklist during the experiment.</item>
+    </string-array>
+    <string-array name="tos_d1_4">
+        <item>From an error pattern to reteaching</item>
+        <item>On a quiz, 18 of 24 pupils answer 3 − (−2) with 1. Check the key and ask pupils to explain. If they subtract a positive two, model removing two negative tiles from zero pairs and check again with new numbers.</item>
+        <item>Which PPST domain covers using results to adjust instruction?</item>
+        <item>Domain 5, Assessment and Reporting. The error pattern informed the next lesson.</item>
+    </string-array>
+    <string-array name="tos_d1_5">
+        <item>Equal means, unequal spread</item>
+        <item>The scores 7, 8, 9 and the scores 4, 8, 12 both average 8. Subtract the lowest score from the highest to find each range. The ranges are 2 and 8, so the second group spans more scores.</item>
+        <item>Does the wider range identify a misconception?</item>
+        <item>No. Inspect individual responses to locate the difficulty.</item>
+    </string-array>
+    <string-array name="tos_d1_6">
+        <item>Feedback a family can use</item>
+        <item>After reading a draft, identify a strength, cite a specific gap and agree on a revision before the next submission. Share the same concrete evidence privately with the family so they can support practice.</item>
+        <item>How can you improve “Add detail”?</item>
+        <item>Try “Your claim is clear. Add one sentence from the story that supports it.”</item>
+    </string-array>
+    <string-array name="tos_e1_1">
+        <item>Observe a real classroom routine</item>
+        <item>In immersion, trace a routine from the teacher’s cue to the learners’ response. Record how long a transition takes and what pupils do while waiting. Discuss possible explanations with the mentor before drawing conclusions.</item>
+        <item>Which note is an observation?</item>
+        <item>“Four pupils waited for scissors for two minutes” records behavior without guessing motivation.</item>
+    </string-array>
+    <string-array name="tos_e1_2">
+        <item>Move from assisting to teaching</item>
+        <item>An intern first distributes materials and observes questioning. Next, the mentor and intern plan a short demonstration and agree on what to observe. The intern teaches, receives specific feedback and tries the revised technique.</item>
+        <item>What helps the mentor assess wait time?</item>
+        <item>Record the pause between each question and the first response.</item>
+    </string-array>
+    <string-array name="tos_e1_3">
+        <item>Build a portfolio around a claim</item>
+        <item>For a claim about participation, pair anonymous observation counts with a seating plan, pupil reflections and exit responses. Explain how the routine changed, what pupils said motivated them and whether their answers showed understanding.</item>
+        <item>Do more raised hands prove learning?</item>
+        <item>No. Compare the quality of responses as well.</item>
+    </string-array>
+    <string-array name="tos_e1_4">
+        <item>Reflect and test a change</item>
+        <item>The intern expected everyone to answer, yet only volunteers spoke. A reflection connects this gap to limited thinking time, considers other explanations and proposes silent writing before discussion. The next observation tests that idea.</item>
+        <item>What evidence would help?</item>
+        <item>Compare how many different pupils contribute before and after the change.</item>
+    </string-array>
+    <string-array name="tos_e2_1">
+        <item>Frame an action research question</item>
+        <item>Work samples show missing units in measurement answers. Review relevant studies, try a unit-check prompt and compare the proportion of correct units on comparable tasks before and after. Limit recommendations to what the evidence supports.</item>
+        <item>Does improvement alone prove the prompt caused it?</item>
+        <item>No. Extra practice could also explain the change.</item>
+    </string-array>
+</resources>

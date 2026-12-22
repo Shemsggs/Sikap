@@ -30,6 +30,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sikap.reviewer.R
 import com.sikap.reviewer.domain.SampleItem
 import com.sikap.reviewer.domain.Drill
+import com.sikap.reviewer.domain.ClassroomCase
 
 @Composable
 fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: () -> Unit) {
@@ -37,7 +38,7 @@ fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: ()
     val item = state.item
     BackHandler(enabled = state.runId != null, onBack = viewModel::close)
     Text(
-        stringResource(R.string.sample_practice),
+        stringResource(state.round?.title() ?: R.string.sample_practice),
         style = MaterialTheme.typography.headlineSmall,
         modifier = Modifier.semantics { heading() },
     )
@@ -54,6 +55,7 @@ fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: ()
         item == null -> {
             val correct = state.correct
             Text(stringResource(R.string.practice_result, correct, state.submitted.size))
+            if (state.round != null) RoundReview(state)
             Button(onClick = viewModel::repeatSet, modifier = Modifier.heightIn(min = 48.dp)) {
                 Text(stringResource(R.string.study_again))
             }
@@ -65,6 +67,7 @@ fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: ()
             val copy = LocalResources.current.questionCopy(item)
             val answer = if (state.showRationale) state.submitted.lastOrNull() else state.selected
             Text(stringResource(R.string.question_position, state.position + 1, state.items.size))
+            if (item is ClassroomCase) Text(stringResource(item.kind.label()), color = MaterialTheme.colorScheme.primary)
             Text(stringResource(R.string.practice_disclaimer), style = MaterialTheme.typography.bodySmall)
             Text(copy.prompt, style = MaterialTheme.typography.titleLarge)
             Surface(color = MaterialTheme.colorScheme.surfaceContainer, shape = MaterialTheme.shapes.medium) {
@@ -95,6 +98,7 @@ fun SamplePracticeContent(viewModel: SamplePracticeViewModel, openFlashcards: ()
                 if (!correct) Text(stringResource(R.string.drill_correct, copy.options[item.correctOption]))
                 Text(copy.explanation)
                 if (item is Drill) DrillReference(item)
+                if (item is ClassroomCase) CaseReference(item)
                 Button(onClick = viewModel::next, modifier = Modifier.heightIn(min = 48.dp)) {
                     Text(stringResource(if (state.submitted.size == state.items.size) R.string.view_result else R.string.next_question))
                 }

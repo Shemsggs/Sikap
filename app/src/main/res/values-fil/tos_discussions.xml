@@ -1,0 +1,286 @@
+<resources>
+    <string name="tos_general">Pangkalahatang Edukasyon · TOS 2025</string>
+    <string name="tos_prof">Propesyonal na Edukasyon (Elementary) · TOS 2025</string>
+    <string name="tos_topic">%1$s · %2$s</string>
+    <string name="tos_show">Ipakita ang sagot</string>
+    <string name="tos_hide">Itago ang sagot</string>
+    <string name="tos_reading">Karagdagang babasahin</string>
+    <string name="tos_practice">Mga pagsasanay sa piling paksa</string>
+
+    <string-array name="tos_1_1">
+        <item>Linawin ang hindi pagkakaunawaan</item>
+        <item>Bahagi ng komunikasyon ang pagtiyak sa naunawaan ng nakikinig. Sa “Send it after class,” malabo ang file, oras at padadalhan. Sa tanong na “Do you mean the revised outline in the class folder by 4 p.m.?” maaaring maitama ng nagbigay ng panuto ang tatlong detalye.</item>
+        <item>Bakit maaaring kulang ang “Naintindihan mo ba?”</item>
+        <item>Posibleng oo ang sagot pero magkaiba ang pagkaunawa. Ipasabi muli ang gawain sa sariling salita.</item>
+    </string-array>
+    <string-array name="tos_1_2">
+        <item>Sumulat para sa tiyak na mambabasa</item>
+        <item>Nag-iiba ang detalye ayon sa gagamit ng sulatin. Sa ulat sa punong-guro, maaaring unahin ang “Attendance fell from 42 to 35 after the schedule change.” Sa mensahe sa pamilya, unahin ang magagawa nila, gaya ng pagkumpirma sa bagong oras ng pagpupulong.</item>
+        <item>Patunay ba ang ulat na iskedyul ang sanhi?</item>
+        <item>Hindi. Pagkakasunod ang ipinakikita ng “after.” Suriin din ang iba pang posibleng dahilan.</item>
+    </string-array>
+    <string-array name="tos_2_1">
+        <item>Ebidensiya sa akademikong Filipino</item>
+        <item>Ihiwalay sa akademikong sulatin ang datos sa pagpapakahulugan. Bilang ang “Labingwalo sa 24 ang nakatapos.” Paliwanag naman ang “Nakatulong ang bagong gabay.” Upang maging matibay ang ulat, tukuyin ang pangkat, gawain at batayan ng paghahambing.</item>
+        <item>Paano ito ilalahad bilang porsiyento?</item>
+        <item>“Tatlo sa bawat apat, o 75 porsiyento, ang nakatapos.” Banggitin din na 24 ang kabuuan.</item>
+    </string-array>
+    <string-array name="tos_2_2">
+        <item>Katitikan, paunawa at panukala</item>
+        <item>Itinatala sa katitikan ang napagpasiyahan. Ipinababatid sa paunawa ang dapat gawin. Inilalatag sa panukala ang pangangailangan at hinihinging pahintulot. Sa pagtatayo ng munting aklatan, nasa katitikan ang botohan, nasa paunawa ang araw ng koleksiyon at nasa panukala ang kahilingan para sa estante.</item>
+        <item>Saan aalamin kung sino ang naatasang mangolekta ng aklat?</item>
+        <item>Suriin ang pinagtibay na katitikan para sa atas at pasya.</item>
+    </string-array>
+    <string-array name="tos_3_1">
+        <item>Mula sa deklarasyon tungo sa republika</item>
+        <item>Magkaiba ang tungkulin ng deklarasyon ng kalayaan noong Hunyo 1898, gawain ng Kongreso ng Malolos at pagpapasinaya ng Unang Republika noong Enero 1899. Ipinahayag ang kalayaan, inilatag sa saligang batas ang kaayusan ng kapangyarihan at pinasinayaan ang pamahalaan sa ilalim nito.</item>
+        <item>Alin ang susuriin para malaman kung paano gagawa ng batas?</item>
+        <item>Basahin ang saligang batas at ang mga tala ng pagbuo nito.</item>
+    </string-array>
+    <string-array name="tos_3_2">
+        <item>Pagbabagong pampolitika at lipunan</item>
+        <item>Sa paglipat mula sa kolonyal na pamahalaan tungo sa republika, tanungin kung sino ang nakapagpapasiya at nakapaghahayag ng hinaing. Ipinakikita ng saligang batas ang pormal na kaayusan. Sa petisyon naman, maaaring makita kung paano sinubukang makilahok ng ilang mamamayan.</item>
+        <item>Sapat ba ang isang petisyon upang masabing lahat ay narinig?</item>
+        <item>Suriin ang lumagda, mga hindi kinatawan at tugon ng mga opisyal bago maglahat.</item>
+    </string-array>
+    <string-array name="tos_4_1">
+        <item>Paano nakaaimpluwensiya ang nobela</item>
+        <item>Ginamit ni Rizal ang nobela upang suriin ang buhay sa ilalim ng kolonyalismo. Sa Noli Me Tangere at El Filibusterismo, iugnay ang karanasan ng tauhan sa institusyong humuhubog dito. Sa tunggalian tungkol sa paaralan, itanong kung sino ang may kontrol sa kaalaman at kaninong interes ang pinaglilingkuran.</item>
+        <item>Paano susuportahan ang pahayag tungkol sa impluwensiya?</item>
+        <item>Itapat sa sipi ang liham o nalathalang tugon ng mambabasa upang makita ang pagtanggap sa ideya.</item>
+    </string-array>
+    <string-array name="tos_4_2">
+        <item>Rizal, Bonifacio at pagsasalin</item>
+        <item>Isinalin ni Andrés Bonifacio sa Tagalog ang tulang pamamaalam ni Rizal bilang Pahimakas. Ang pagsasalin ay tiyak na halimbawa ng pakikipag-ugnayan ng isa pang bayani sa akda ni Rizal. Naabot din nito ang mga nagbabasa ng Tagalog na hindi nakababasa ng Espanyol.</item>
+        <item>Patunay ba ito na pareho ang lahat ng estratehiya nila?</item>
+        <item>Makikita rito ang pagtugon sa tula. Ihambing muna ang iba pa nilang akda bago magbigay ng mas malawak na konklusyon.</item>
+    </string-array>
+    <string-array name="tos_5_1">
+        <item>Mula sa pandaigdigang isyu tungo sa lokal</item>
+        <item>Sundan ang ugnayan ng pandaigdigang pangyayari at buhay sa tahanan. Maaaring tumaas ang gastos sa paghahatid kapag nagmahal ang langis sa mundo. Maaaring sagutin ng tindero ang dagdag, magtaas ng presyo o magbawas ng biyahe. Kaya maaaring magkaiba ang epekto sa dalawang bayan.</item>
+        <item>Anong lokal na datos ang makatutulong?</item>
+        <item>Ihambing ang dalas ng paghahatid, mga resibo at presyo bago at matapos ang pagbabago.</item>
+    </string-array>
+    <string-array name="tos_5_2">
+        <item>Iugnay ang lokal na proyekto sa pandaigdigang layunin</item>
+        <item>Maaaring makatulong ang paaralan sa responsableng pagkonsumo sa pagsukat ng nasasayang na pagkain at pag-angkop ng bawat hain. Pumili ng panukat bago magsimula. Maaaring bumaba ang kabuuang basura dahil kaunti ang pumasok. Mas malinaw ang paghahambing kapag bawat hain ang batayan.</item>
+        <item>Bumaba mula 10 kg sa 100 hain tungo sa 8 kg sa 80 hain ang nasayang. Bumuti ba kada hain?</item>
+        <item>Parehong 100 g bawat hain.</item>
+    </string-array>
+    <string-array name="tos_6_1">
+        <item>Mula sa detalye tungo sa kahulugan</item>
+        <item>Magsimula sa detalyeng matutukoy ng ibang tumitingin. Sa larawan ng mataong palengke, maaaring magmukhang nag-iisa ang nakaupong tao sa gitna ng maluwang na espasyo. Sinusuportahan ito ng kaibahan sa siksik na mga puwesto. Kailangan din ng sariling batayan ang ibang pagbasa.</item>
+        <item>Paano kung nakangiti ang tao at nakatingin sa kaibigan?</item>
+        <item>Maaaring pahinga ang ipinahihiwatig ng espasyo. Baguhin ang pagbasa kapag may mahalagang bagong detalye.</item>
+    </string-array>
+    <string-array name="tos_6_2">
+        <item>Paghambingin ang mga anyo ng sining</item>
+        <item>Maaaring gumamit ng kaibahan ng kulay ang pinta, galaw at paghinto ang sayaw, at ritmo at katahimikan ang awit. Ihambing ang paraan ng pagpapakita ng iisang diwa. Sa prusisyon, maaaring ipahiwatig ang pagkakaisa sa pag-uulit ng hugis sa pinta o hakbang sa sayaw.</item>
+        <item>Bakit kulang ang pagkakahawig sa tunay na bagay bilang batayan sa sayaw?</item>
+        <item>Nakakaligtaan nito ang tiyempo, kilos at ugnayan ng mga mananayaw.</item>
+    </string-array>
+    <string-array name="tos_7_1">
+        <item>Ulan, agos at pangangalaga sa lupa</item>
+        <item>Maaaring tumagos sa lupa ang ulan o umagos sa ibabaw. Nababawasan ang lugar na masisipsipan ng tubig kapag sementado ang paligid. Maaaring tangayin ng mabilis na agos ang lupa patungo sa sapa. Ihambing ang agos mula sa lupang may damo at lupang walang takip.</item>
+        <item>Ano ang dapat pareho?</item>
+        <item>Pantayin ang hilig, uri at unang halumigmig ng lupa, dami ng tubig at tagal ng pagbuhos. Takip lang ang baguhin.</item>
+    </string-array>
+    <string-array name="tos_7_2">
+        <item>Mula sa sikat ng araw tungo sa kuryente</item>
+        <item>May semiconductor sa photovoltaic cell. Nagbibigay ng enerhiya ang liwanag sa mga karga sa materyal. Ginagabayan ng estruktura ang paggalaw ng mga ito upang magkaroon ng kuryente sa nakakabit na sirkito. Kailangan din ng imbakan ng enerhiya para magamit ang ilaw pagkagat ng dilim.</item>
+        <item>Ano ang nagbibigay ng enerhiya sa gabi?</item>
+        <item>Iniimbak ng baterya ang enerhiyang nakuha sa araw. Ang panel ang nagko-convert kapag may liwanag.</item>
+    </string-array>
+    <string-array name="tos_8_1">
+        <item>Ratio, fraction at kabuuang batayan</item>
+        <item>Sa ratio na dalawang pulang tile sa tatlong asul, dalawang bahagi ang pinaghahambing. Ang pula ay 2/5 ng lahat dahil lima ang kabuuan. Kapag pinarami nang apat ang bawat bilang, walo ang pula at labindalawa ang asul. Pareho pa rin ang ratio at fraction.</item>
+        <item>Kung 30 ang tile sa parehong ratio, ilan ang asul?</item>
+        <item>Bawat bahagi ay 30 ÷ 5 = 6. Tatlong bahagi ang asul kaya 18 ang sagot.</item>
+    </string-array>
+    <string-array name="tos_8_2">
+        <item>Pagpili batay sa gastos</item>
+        <item>Sa unang tindahan, ₱40 ang paunang bayad at ₱2 kada papel. Sa ikalawa, ₱4 kada papel. Ihiwalay ang nakapirming bayad sa nagbabago ayon sa dami. Kapag pinagpantay ang 40 + 2n at 4n, makukuha ang n = 20. Parehong ₱80 ang gastos.</item>
+        <item>Kailan mas mura ang una?</item>
+        <item>Sa 21 papel, ₱82 at ₱84 ang gastos. Bawat dagdag na papel ay dagdag na ₱2 sa matitipid.</item>
+    </string-array>
+    <string-array name="tos_9_1">
+        <item>Pagiging patas sa limitadong kagamitan</item>
+        <item>Mas kaunti ang tablet kaysa sa mag-aaral. Sa pantay na oras, pare-pareho ang tagal ng paggamit. Sa dagdag na oras para sa walang gamit sa bahay, tinutugunan ang magkaibang pagkakataon. Timbangin kung sino ang mahihirapang matuto sa bawat patakaran.</item>
+        <item>Paano pagsasamahin ang dalawang layunin?</item>
+        <item>Maglaan ng oras para sa lahat at ipamahagi ang natitirang oras ayon sa malinaw na pangangailangan nang hindi inilalantad ang kalagayan ng bata.</item>
+    </string-array>
+    <string-array name="tos_9_2">
+        <item>Suriin ang batayan ng pasyang moral</item>
+        <item>Humingi ng palugit ang kaibigan. Ihiwalay ang pangyayari, tuntunin at dahilan ng paglihis dito. Kung may naitalang pangyayaring nakahadlang, isipin kung ano ang magiging pasya sa ibang mag-aaral na may katulad na kalagayan.</item>
+        <item>Kailan magiging salungat ang pasya?</item>
+        <item>Kapag pinagbigyan dahil kaibigan at tinanggihan ang ibang may parehong pangangailangan.</item>
+    </string-array>
+    <string-array name="tos_10_1">
+        <item>Modelo ni Freud sa tunggalian ng motibo</item>
+        <item>Sa teorya ni Freud, agarang kasiyahan ang hanap ng id, panloob na pamantayan ang kinakatawan ng superego at tinitimbang ng ego ang realidad. Halimbawa, gusto mong iwan ang gawain, naaalala mo ang pangako at nagpasyang magpahinga sandali bago tapusin ito. Mga papel ito sa isang modelo ng pagkatao, hindi bahagi ng katawan.</item>
+        <item>Alin ang naghahanap ng praktikal na paraan?</item>
+        <item>Tinitimbang ng ego ang gusto, pananagutan at oras. Hindi sapat ang isang kilos para matukoy ang pagkatao.</item>
+    </string-array>
+    <string-array name="tos_10_2">
+        <item>Pagkilala sa sarili bilang guro</item>
+        <item>Sa pananaw ni Carl Rogers, maaaring magkaiba ang pagkakilala sa sarili at ang nais maging. Nais ng intern na maging matiyagang tagapakinig ngunit napapansin niyang sinasabat niya ang bata. Maaari niyang gawing layunin ang paghihintay pagkatapos magtanong at ipatala sa mentor ang pagsabat.</item>
+        <item>Anong ebidensiya ang makatutulong?</item>
+        <item>Ihambing ang pagsabat sa magkakatulad na aralin at tanungin ang mga bata kung nagkaroon sila ng oras magpaliwanag.</item>
+    </string-array>
+    <string-array name="tos_a1_1">
+        <item>Pagkatuto sa pagsisiyasat</item>
+        <item>Sa pragmatismo, nagsisimula ang guro sa problemang masisiyasat ng klase. Kapag nalanta ang mga tanim, susubukin ng mga pangkat ang posibleng dahilan. Sa sosyolohiya, susuriin din kung kaninong ideya ang napapakinggan sa pangkat.</item>
+        <item>Iisa ang laging nagpapasya. Ano ang puwedeng baguhin?</item>
+        <item>Pagpalitin ang lider at hingin muna ang hinuha ng bawat kasapi.</item>
+    </string-array>
+    <string-array name="tos_a1_2">
+        <item>Pag-alis ng hadlang sa pakikilahok</item>
+        <item>Sa inklusibong klase, ihiwalay ang kasanayan sa paraan ng pagsagot. Kung pagpapaliwanag ng food chain ang layunin, makatutulong sa batang malabo ang paningin ang diagram na nahahawakan at pasalitang pagsagot.</item>
+        <item>Ano ang pareho para sa lahat?</item>
+        <item>Kailangang maipaliwanag nang tama ang direksiyon ng paglipat ng enerhiya.</item>
+    </string-array>
+    <string-array name="tos_a2_1">
+        <item>Pananagutan ng guro online</item>
+        <item>Nais humingi ng payo ng guro tungkol sa asal ng bata. Kahit sa personal na account, makikilala pa rin siya sa petsa, baitang at detalye. Kausapin nang pribado ang angkop na kasamahan at ibahagi lang ang kailangang obserbasyon.</item>
+        <item>Sapat bang alisin ang pangalan?</item>
+        <item>Hindi. Maaaring makilala ang bata sa mismong pangyayari.</item>
+    </string-array>
+    <string-array name="tos_a2_2">
+        <item>Pagsusuri ng impormasyong online</item>
+        <item>May binanggit na pag-aaral ang buod na gawa ng AI. Ipinakita ng guro kung paano hanapin ang orihinal, kilalanin ang mga kalahok at ihambing ang kongklusyon sa buod. Itinala ng klase ang mga pagkakaiba.</item>
+        <item>Paano kung di makita ang ulat?</item>
+        <item>Markahang hindi pa tiyak ang pahayag at maghanap ng hiwalay na ebidensiya.</item>
+    </string-array>
+    <string-array name="tos_a2_3">
+        <item>Pamumuno at paggamit ng yaman ng komunidad</item>
+        <item>Sa aralin sa paghahabi, tinanong ng guro ang mga manghahabi kung ano ang nais nilang ibahagi. Kasama ng ibang guro, iniangkop niya ang gawain at patas na hinati ang oras sa kagamitan. Kinilala rin niya ang mga nag-ambag.</item>
+        <item>Gusto ng donor na isang seksiyon lang ang gumamit ng mga habihan. Ano ang mungkahi?</item>
+        <item>Salitang paggamit batay sa malinaw na pangangailangan sa aralin.</item>
+    </string-array>
+    <string-array name="tos_b1_1">
+        <item>Pagsusuri ng pagbabago sa kurikulum</item>
+        <item>Marunong magkuwenta ang mga bata pero hirap ipaliwanag ang tantiya. Sinuri ng mga guro ang pananaliksik sa mga halimbawang may solusyon, bumuo ng magkapares na halimbawa at gabay na tanong, at sinubok ang mga ito. Iisang rubrik ang ginamit sa magkatumbas na gawain.</item>
+        <item>Bakit bagong problema ang ibibigay sa dulo?</item>
+        <item>Masusuri kung magagamit ang pangangatwiran kahit hindi kabisado ang sagot.</item>
+    </string-array>
+    <string-array name="tos_b2_1">
+        <item>Mapanuring pagbasa ng patalastas</item>
+        <item>May post tungkol sa bag na hulugan nang labindalawang beses sa halagang ₱100 bawat hulog. Tukuyin ang sponsor, ihambing ang kabuuan sa presyong ₱950 kung cash at iguhit ang paghahambing. Pinagsasama nito ang media, pananalapi at biswal na komunikasyon.</item>
+        <item>Magkano ang dagdag bago ang ibang bayarin?</item>
+        <item>₱1,200 lahat ng hulog kaya ₱250 ang dagdag.</item>
+    </string-array>
+    <string-array name="tos_b2_2">
+        <item>Pagkakasunod ng aralin sa spiral curriculum</item>
+        <item>Mula sa pagtitiklop ng papel sa dalawa, hahatiin naman ito sa apat. Itatapat ng mga bata ang dalawang sangkapat sa kalahati, iguguhit ito at ipaliliwanag sa simbolo. Binalikan ang dating konsepto upang palalimin ang pangangatwiran.</item>
+        <item>Anong gawain ang angkop sa dulo?</item>
+        <item>Ipapaliwanag kung bakit kalahati rin ng parehong kabuuan ang tatlong ikaanim.</item>
+    </string-array>
+    <string-array name="tos_b2_3">
+        <item>Pag-uugnay ng kaugalian sa mga asignatura</item>
+        <item>Nagbahagi ang mga pamilya ng paraan ng muling paggamit ng lalagyan. Humingi ng pahintulot ang klase sa pagtatala, inuri ang materyales sa agham at sumulat ng gabay sa ilang wika. Inihambing nila ang epekto sa kapaligiran nang hindi nilalahat ang kaugalian.</item>
+        <item>Paano nagkaugnay ang mga asignatura?</item>
+        <item>Ang pag-uuri sa agham ang batayan ng rekomendasyon sa sulatin.</item>
+    </string-array>
+    <string-array name="tos_b3_1">
+        <item>Pagpili ng materyales kasama ng komunidad</item>
+        <item>Bago ipalabas ang rekording ng kuwentong katutubo, sumangguni sa mga tagapag-ingat nito tungkol sa angkop na paggamit. Magtakda ng paraan ng pakikinig at magbigay ng konteksto. Boluntaryo ang pagbabahagi at walang batang kakatawan sa buong komunidad nang sapilitan.</item>
+        <item>Paano kung hindi angkop ibahagi ang rekording?</item>
+        <item>Pumili ng pampublikong kuwentong sinang-ayunan ng komunidad para sa parehong layunin.</item>
+    </string-array>
+    <string-array name="tos_b3_2">
+        <item>Pag-angkop ng kagamitan sa pangangailangan</item>
+        <item>Sa pag-aaral ng anino, may pangkat na gumagamit ng simulation at may gumagamit ng ilaw at karton. Iisang distansiya lang ang binabago bawat subok at itinatala ang laki ng anino. Magkapareho ang panuto para maihambing ang obserbasyon.</item>
+        <item>Nawalan ng internet. Ano ang itutuloy?</item>
+        <item>Gamit ang ilaw, ituloy ang paghula, kontroladong pagbabago at pagmamasid.</item>
+    </string-array>
+    <string-array name="tos_c1_1">
+        <item>Pagplano, pagsubaybay at pagbabago</item>
+        <item>Bago magbasa, pumili ng layunin. Sa paghinto, iguhit o sabihin ang naunawaan, tukuyin ang malabong detalye at pumili ng paraan para luminaw ito. Metakognisyon ang pagsubaybay at pag-aangkop sa sariling pag-iisip.</item>
+        <item>Ano ang kasunod ng muling pagbasa?</item>
+        <item>Ipaliwanag muli ang malabong bahagi at tingnan kung tugma na ito sa teksto.</item>
+    </string-array>
+    <string-array name="tos_c1_2">
+        <item>Iba-ibang kalagayan sa tahanan</item>
+        <item>Sa gawain tungkol sa kasaysayan ng pamilya, maaaring walang larawan o magulang na makakapanayam ang ilan. Maglaan ng kathang tala o dokumento ng paaralan para makapagsanay lahat sa pagsasaayos ng pangyayari nang hindi kailangang isiwalat ang sariling kalagayan.</item>
+        <item>Ano ang dapat bigyan ng puntos?</item>
+        <item>Wastong pagkakasunod at ebidensiya mula sa napiling tala.</item>
+    </string-array>
+    <string-array name="tos_c1_3">
+        <item>Pag-iiba ng suporta batay sa ebidensiya</item>
+        <item>Sa unang gawain, hirap ang ilan sa iskala ng grap at kaya na ng iba na maghambing ng mga trend. Gabayan ang una sa pagbasa ng iskala at bigyan ang ikalawa ng grap na kulang ang label. Muling magpangkat matapos ang iisang pagtataya.</item>
+        <item>Bakit magpapalit ng pangkat?</item>
+        <item>Maaaring iba na ang tulong na kailangan ayon sa bagong ebidensiya.</item>
+    </string-array>
+    <string-array name="tos_c1_4">
+        <item>Maingat na paggamit ng pag-aaral sa pag-unlad</item>
+        <item>Ipagpalagay na mas malinaw magpaliwanag ng pagkakasunod ang mga batang bilingguwal matapos magsanay nang pasalita sa kapareha. Subukan ang paresang pagkukuwento gamit ang pamilyar na halimbawa. Payagang gumuhit kung nakapapagod ang pagsulat at suriin ang indibidwal na pag-unawa.</item>
+        <item>Patunay ba ng mahinang pangangatwiran ang mahinang sulat na sagot?</item>
+        <item>Hindi. Maaaring nakaapekto ang wika at hirap sa pagsulat.</item>
+    </string-array>
+    <string-array name="tos_d1_1">
+        <item>Pagtutugma ng pagtataya at kasanayan</item>
+        <item>Masusukat sa pagpipilian kung makikilala ang balanseng pagkain. Para masukat ang pagpaplano ayon sa badyet, magbigay ng presyo at ipaliwanag sa bata ang piniling menu. Ihiwalay sa rubrik ang nutrisyon, gastos at pangangatwiran.</item>
+        <item>Sapat bang pangalanan ang pangkat ng pagkain?</item>
+        <item>Hindi. Hindi pa nasusukat ang pagpapasya ayon sa badyet.</item>
+    </string-array>
+    <string-array name="tos_d1_2">
+        <item>Pormatibo at lagumang pagtataya</item>
+        <item>Pormatibo ang maikling pagsusulit kung gagamitin ang mga mali sa pagplano ng pangkat bukas. Maaaring laguman ang katulad na pagsusulit sa dulo ng yunit kung susukatin ang nakamit. Layunin at gamit ang batayan ng pagkakaiba.</item>
+        <item>Binago ng guro ang susunod na halimbawa matapos ang botohan. Anong gamit ito?</item>
+        <item>Pormatibo dahil ibinatay sa tugon ang susunod na pagtuturo.</item>
+    </string-array>
+    <string-array name="tos_d1_3">
+        <item>Tanong, proseso at produkto</item>
+        <item>Itapat sa layunin ang bawat tanong at tiyaking iisa ang makatwirang sagot kung isa lang ang hinihingi. Sa eksperimento, hiwalay na obserbahan ang paraan ng pagsukat at suriin ang kawastuhan ng natapos na grap.</item>
+        <item>Mapatutunayan ba ng grap ang tamang paggamit ng kagamitan?</item>
+        <item>Hindi. Gumamit ng checklist habang isinasagawa ang eksperimento.</item>
+    </string-array>
+    <string-array name="tos_d1_4">
+        <item>Mula sa karaniwang mali tungo sa muling pagtuturo</item>
+        <item>Sa pagsusulit, 18 sa 24 ang sumagot ng 1 sa 3 − (−2). Suriin ang susi at pakinggan ang paliwanag. Kung positibong dalawa ang ibinawas, ipakitang aalis ng dalawang negatibong tile mula sa mga pares na zero ang suma. Sumubok muli gamit ang ibang bilang.</item>
+        <item>Aling domain ng PPST ang tumutukoy sa paggamit ng resulta para baguhin ang pagtuturo?</item>
+        <item>Domain 5, Assessment and Reporting. Ang mga mali ang naging batayan ng susunod na aralin.</item>
+    </string-array>
+    <string-array name="tos_d1_5">
+        <item>Parehong mean, magkaibang pagkalat</item>
+        <item>Parehong 8 ang mean ng 7, 8, 9 at ng 4, 8, 12. Ibawas ang pinakamababa sa pinakamataas upang makuha ang range. Dahil 2 at 8 ang mga range, mas malayo ang pagitan ng mga dulo sa ikalawang pangkat.</item>
+        <item>Matutukoy ba ng mas malaking range ang maling pagkaunawa?</item>
+        <item>Hindi. Suriin ang bawat sagot para malaman ang pinagmulan ng hirap.</item>
+    </string-array>
+    <string-array name="tos_d1_6">
+        <item>Puna na magagamit ng pamilya</item>
+        <item>Pagkabasa ng burador, tukuyin ang kalakasan, magbanggit ng tiyak na kakulangan at magkasundo sa rebisyon bago ang susunod na pasahan. Ibahagi nang pribado sa pamilya ang ebidensiya upang masuportahan ang pagsasanay.</item>
+        <item>Paano lilinawin ang “Dagdagan mo”?</item>
+        <item>Sabihing “Malinaw ang punto mo. Magdagdag ng isang pangungusap mula sa kuwento na susuporta rito.”</item>
+    </string-array>
+    <string-array name="tos_e1_1">
+        <item>Pagmamasid sa tunay na klase</item>
+        <item>Sa immersion, sundan ang gawain mula sa hudyat ng guro hanggang sa tugon ng klase. Itala ang tagal ng paglipat at ginagawa ng mga bata habang naghihintay. Talakayin sa mentor ang posibleng dahilan bago magpasya.</item>
+        <item>Aling tala ang obserbasyon?</item>
+        <item>“Apat na bata ang naghintay ng gunting nang dalawang minuto” dahil walang hula tungkol sa motibo.</item>
+    </string-array>
+    <string-array name="tos_e1_2">
+        <item>Mula pagtulong tungo sa pagtuturo</item>
+        <item>Namahagi muna ng kagamitan ang intern at nagmasid sa pagtatanong. Nagplano sila ng mentor ng maikling demonstrasyon at nagkasundo sa oobserbahan. Nagturo ang intern, tumanggap ng tiyak na puna at sinubok ang binagong paraan.</item>
+        <item>Ano ang makatutulong sa pagsusuri ng oras ng paghihintay?</item>
+        <item>Itala ang pagitan ng bawat tanong at unang tugon.</item>
+    </string-array>
+    <string-array name="tos_e1_3">
+        <item>Ebidensiya sa portfolio</item>
+        <item>Para sa pahayag tungkol sa pakikilahok, isama ang bilang na walang pangalan, ayos ng upuan, pagninilay ng mga bata at sagot sa dulo. Ipaliwanag ang binagong gawain, iniulat na motibasyon at ebidensiya ng pag-unawa.</item>
+        <item>Patunay ba ng pagkatuto ang mas maraming nakataas na kamay?</item>
+        <item>Hindi. Ihambing din ang kalidad ng sagot.</item>
+    </string-array>
+    <string-array name="tos_e1_4">
+        <item>Pagninilay at pagsubok ng pagbabago</item>
+        <item>Inasahan ng intern na sasagot ang lahat pero mga boluntaryo lang ang nagsalita. Sa pagninilay, isinaalang-alang ang maikling oras ng pag-iisip at iba pang dahilan. Susubukan ang tahimik na pagsulat bago talakayan at oobserbahan ang bunga.</item>
+        <item>Anong ebidensiya ang makatutulong?</item>
+        <item>Ihambing ang bilang ng magkakaibang batang sumagot bago at matapos ang pagbabago.</item>
+    </string-array>
+    <string-array name="tos_e2_1">
+        <item>Pagbuo ng tanong sa action research</item>
+        <item>Madalas kulang ang yunit sa mga sagot sa pagsukat. Suriin ang kaugnay na pag-aaral, subukan ang paalalang tingnan ang yunit at ihambing ang proporsiyon ng wastong yunit sa magkatumbas na gawain bago at pagkatapos. Ibatay ang rekomendasyon sa ebidensiya.</item>
+        <item>Patunay ba ang pagbuti na paalala ang dahilan?</item>
+        <item>Hindi. Maaaring nakatulong din ang dagdag na pagsasanay.</item>
+    </string-array>
+</resources>

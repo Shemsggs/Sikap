@@ -11,6 +11,8 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.Transaction
 import com.sikap.reviewer.domain.PracticeSummary
+import com.sikap.reviewer.domain.ClassroomRound
+import com.sikap.reviewer.domain.RoundProgress
 import com.sikap.reviewer.domain.ReviewAnswer
 import com.sikap.reviewer.domain.SampleItem
 import com.sikap.reviewer.domain.SampleAttempt
@@ -59,6 +61,13 @@ interface SampleAttemptDao {
         ORDER BY rowid DESC
     """)
     fun latestAnswers(): Flow<List<SampleAttemptRow>>
+
+    @Query("""
+        SELECT * FROM sample_attempts WHERE runId = (
+            SELECT runId FROM sample_attempts WHERE runId GLOB :pattern ORDER BY rowid DESC LIMIT 1
+        ) ORDER BY rowid
+    """)
+    fun latestRound(pattern: String): Flow<List<SampleAttemptRow>>
 }
 
 @Database(entities = [SampleAttemptRow::class], version = 1, exportSchema = true)
@@ -71,6 +80,14 @@ class RoomSamplePracticeHistory @Inject constructor(
 ) : SamplePracticeHistory {
     private val attempts = database.sampleAttempts()
     override val summary = attempts.summary()
+    override fun roundProgress(round: ClassroomRound) =
+        attempts.latestRound(round.prefix + "*").map { rows ->
+            val questions = round.questions
+            if (rows.indices.any { rows[it].itemKey != questions.getOrNull(it)?.key || rows[it].chosenOption !in 0..3 }) {
+                throw android.database.SQLException("Invalid saved round")
+            }
+            RoundProgress(round, rows.firstOrNull()?.runId, rows.map { it.chosenOption })
+        }
     override val latestAnswers = attempts.latestAnswers().map { rows ->
         rows.mapNotNull { row ->
             val item = SampleItem.find(row.itemKey) ?: return@mapNotNull null

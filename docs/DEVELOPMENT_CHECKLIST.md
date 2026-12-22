@@ -1,5 +1,7 @@
 # Implementation checklist
 
+The [discussion map](TOS_DISCUSSIONS.md) tracks 20 General Education and 26 Elementary Professional Education examples. Educator review of topic alignment, examples and bilingual answers remains open.
+
 | Phase | Implemented | Still open |
 | --- | --- | --- |
 | 1. Foundation | Android project, pinned Gradle catalog, Hilt, Compose navigation, English and Filipino resources, persistent system/light/dark themes, and CI workflow | Physical device and TalkBack verification |
@@ -7,10 +9,10 @@
 | 3. Curriculum and bank | Versioned catalog with 20 initial study profiles, PRC references, draft and published question schema, private answer-key storage | Full Table of Specifications dataset, editorial review, verified content and in-app catalog |
 | 4. Practice and mocks | Offline subject and lesson practice, quick samples, explanations, repeated sets, latest answers and mistake retries using local Room history | Server-scored practice, timed mocks, bookmarks and account sync |
 | 5. Adaptive and analytics | Sample flashcards with due dates, local practice progress, study goal and target-date countdown | Verified mastery, diagnostic selection, readiness and full study planner |
-| 6. AI | Authenticated tutor gateway with bounded inputs, supported languages and quota reservation | NVIDIA API setup, live calls, Android chat, quiz generation and moderation |
+| 6. AI | Authenticated gateway v1, live Taglish response, quota reservation, Android single-question tutor in three languages, four recent exchanges in memory, TOS prompts and offline examples | Contextual follow-ups, quiz generation and moderation |
 | 7. PDF and RAG | Android PDF picker with external viewer handoff, document ownership and keyword search with page references | Private PDF ingestion and storage, in-app viewer, extraction, consent, AI citations and semantic retrieval |
 | 8. Admin and sync | Server-side roles, version-bound reviewer approval, idempotent bookmark operations and tombstones | Admin UI, entitlements, Android WorkManager queue and account deletion |
-| 9. Testing and release | Debug APK workflow, Android 17 emulator tests, backend gateway and database checks | Physical device runs, performance measurements, full Supabase runtime tests, educator review, release signing and distribution |
+| 9. Testing and release | Debug APK workflow, Android 17 emulator tests, [beta packaging](BETA_RELEASE.md), hosted login and AI smoke checks | Physical device runs, performance measurements, email delivery, cross-account tests and educator review |
 
 Phase 3 now includes a bilingual offline guide with four GenEd and two Elementary ProfEd examples. See [Curriculum sources](CURRICULUM_SOURCES.md) for the mappings and outstanding review before publication.
 
@@ -19,6 +21,16 @@ The sample bank now supplies 12 bilingual flashcards and questions. Both mixed a
 Sample bank v2 debug APK SHA-256 is `7c6161dc3a41a2134caaeb3a749a5c2ee039c647adcb7b7f72648085dd02b4a2`. Both APKs built, 12 unit tests and five simulated gateway tests passed. Direct API 37 instrumentation passed six tests with the hosted account test skipped. All four Compose tests passed again with the Filipino app locale. Lint reported zero errors and 14 warnings, including two new fraction typography suggestions. No hosted or cross-account database checks ran for this local change.
 
 ## Migration and rollback notes
+
+### 0.2.0-alpha.1 · ProfEd classroom decisions
+
+The subsequent local build adds four [worked scenarios](CURRICULUM_SOURCES.md) under the offline review guide. No attempts or database changes are involved. Remove the scenario calls and their resources together to withdraw this material. Updated debug APK SHA-256 is `33b15324784b9186ee9e6d05f710dbcf5a20daadb758553f4c5b969b424cedbf`. Both debug APKs built. Eighteen unit tests, 12 API 37 tests and five simulated gateway tests passed. The new guide test also passed in Filipino. The hosted account test skipped. Lint reported zero errors and 21 warnings. Educator review and hosted database checks remain pending.
+
+Debug APK SHA-256 is `4da27478b239f1ff78fee22fe948757ecc3f9a6aad4f7f1a29a3be0e7ee6c359`. Both APKs built. Eighteen unit tests, eleven API 37 emulator tests and five simulated gateway tests passed. Both classroom tests passed again in Filipino. Lint reported zero errors and 21 warnings, including a plural suggestion for the score. The hosted account test skipped. Cross-account database checks, physical device testing and educator review remain pending.
+
+Two independent rounds add 20 bilingual offline questions to Study. Each round has three concept checks, three principle identification cases and four teaching decisions. See the [pilot](CONTENT_PILOT.md) and [editorial sheet](../content/validation-reports/classroom-v1-draft.csv). The links to Elementary ProfEd outcomes are proposed for review. These drafts are excluded from verified scoring.
+
+Room schema 1 is unchanged. A versioned run prefix separates each round from general practice and mistake retries. The latest run with a checked answer supplies its resume point and result. Repeating a round uses a new ID. Reopening a result writes no attempt. Old sample and drill keys are unchanged. To withdraw the feature, hide its Study entry and retain key decoding and stored attempts. No backend migration or deployment is needed.
 
 ### Subject lessons and repeat review
 
